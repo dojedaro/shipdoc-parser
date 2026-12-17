@@ -8,3 +8,6 @@ out/
 eval/heldout*/_work/
 eval/heldout*/_preview/
 vlm/data/
+eval/test2/_work/
+eval/test2/_preview/
+vlm/adapter/
