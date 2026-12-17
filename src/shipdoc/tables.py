@@ -93,7 +93,7 @@ def reading_order(words: list[Word]) -> list[Word]:
         line.sort(key=lambda w: w.x0)
         prev: Word | None = None
         for w in line:
-            w.space_before = prev is None or w.x0 - prev.x1 > 0.12 * max(w.size, 1)
+            w.space_before = prev is None or w.spaced or w.x0 - prev.x1 > 0.12 * max(w.size, 1)
             prev = w
         out += line
     return out
@@ -206,19 +206,26 @@ def _spilled(cell: list[Word], gutters: list[Gutter]) -> bool:
     return any(w.x0 < a and w.x1 > z for w in cell for a, z in gutters)
 
 
-def is_header_of(line: list[Word], first_row: list[Word], gutters: list[Gutter]) -> bool:
-    """True when a tightly spaced line of text is really the header above `first_row`."""
-    parts = [c for c in cut(line, gutters) if c]
-    size = median(w.size for w in line)
+def is_header_of(lines: list[list[Word]], first_row: list[Word], gutters: list[Gutter]) -> bool:
+    """True when tightly spaced lines of text are really the header above `first_row`."""
+    parts = [c for c in cut(lines[0], gutters) if c]
+    words = [w for line in lines for w in line]
+    size = median(w.size for w in words)
     if len(parts) < max(2, len(gutters)) or size > median(w.size for w in first_row) + 0.6:
         return False
-    gap = min(w.top for w in first_row) - max(w.bottom for w in line)
+    if len({w.bold for w in words}) > 1:
+        return False
+    gap = min(w.top for w in first_row) - max(w.bottom for w in lines[-1])
+    between = [
+        min(w.top for w in b) - max(w.bottom for w in a) for a, b in zip(lines, lines[1:], strict=False)
+    ]
     edges = [min(w.x0 for w in first_row), *(z for _, z in gutters)]
     ends = [a for a, _ in gutters]
     placed = sum(
         any(abs(p[0].x0 - e) < 3 for e in edges) or any(abs(p[-1].x1 - e) < 3 for e in ends) for p in parts
     )
-    return -1 <= gap < 1.3 * size and placed >= 0.6 * len(parts)
+    close = -2 <= gap < 2 * size and all(-2 <= b < 0.6 * size for b in between)
+    return close and placed >= 0.6 * len(parts)
 
 
 def aligned_table(

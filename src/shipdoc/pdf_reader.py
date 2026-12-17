@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from itertools import pairwise
 from pathlib import Path
 from typing import Any
 
@@ -43,8 +44,11 @@ def read_pdf(path: str | Path) -> list[Page]:
             page = Page(number, float(raw.width), float(raw.height))
             # Some producers fake bold by printing a glyph twice, slightly offset.
             clean = raw.dedupe_chars(tolerance=1)
+            after_space = {
+                id(c) for b, c in pairwise(clean.chars) if b["text"].isspace() and abs(b["top"] - c["top"]) < 2
+            }
             for w in clean.extract_words(
-                x_tolerance_ratio=0.15, y_tolerance=2, extra_attrs=["fontname", "size"]
+                x_tolerance_ratio=0.15, y_tolerance=2, extra_attrs=["fontname", "size"], return_chars=True
             ):
                 if not w["upright"]:
                     continue  # rotated stamps and margin notes are not body text
@@ -54,6 +58,7 @@ def read_pdf(path: str | Path) -> list[Page]:
                         # A bullet glyph without a Unicode name comes out as "(cid:127)".
                         text="•" if re.fullmatch(r"\(cid:\d+\)", w["text"]) else w["text"],
                         source={"page": number, "bbox": box},
+                        spaced=id(w["chars"][0]) in after_space,
                         bold=bool(_BOLD.search(w["fontname"])),
                         italic=bool(_ITALIC.search(w["fontname"])),
                         page=number,

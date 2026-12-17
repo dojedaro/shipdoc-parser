@@ -112,7 +112,7 @@ def fragments(words: list[Word]) -> list[Line]:
         row[0].space_before = True
         for prev, w in itertools.pairwise(row):
             gap = w.x0 - prev.x1
-            w.space_before = gap > 0.12 * max(w.size, 1)
+            w.space_before = w.spaced or gap > 0.12 * max(w.size, 1)
             after_marker = len(current) == 1 and _is_marker(prev) and gap < 4.5 * w.size
             if gap > max(w.size, prev.size) and not after_marker:
                 out.append(Line(current, w.page))
@@ -129,6 +129,14 @@ def fragments(words: list[Word]) -> list[Line]:
 
 def _signature(f: Line) -> tuple[str, int]:
     return re.sub(r"\d+", "#", f.text).strip().lower(), round(f.top / 12)
+
+
+def _is_page_number(f: Line, lines: list[Line]) -> bool:
+    """A number in the margin, unless it shares its printed line with other text (a table cell)."""
+    if not PAGE_NUMBER.match(f.text):
+        return False
+    bare = f.text.strip("- ").isdigit()
+    return not (bare and any(o.words[0] is not f.words[0] and _same_row(o, f) for o in lines))
 
 
 def _in_margin(f: Line, lines: list[Line], page: Page) -> bool:
@@ -159,7 +167,7 @@ def drop_furniture(pages: list[Page]) -> None:
         lines = fragments(p.words)
         for f in edge[p.number]:
             repeated = len(pages) > 1 and len(seen[_signature(f)]) > len(pages) / 2
-            if repeated or PAGE_NUMBER.match(f.text) or _in_margin(f, lines, p):
+            if repeated or _is_page_number(f, lines) or _in_margin(f, lines, p):
                 bad |= {id(w) for w in f.words}
         p.words = [w for w in p.words if id(w) not in bad]
 
@@ -245,7 +253,7 @@ def build_paras(flow: Flow, page: Page, leading: dict[float, float]) -> list[Par
             # A header whose labels sit close together was read as ordinary lines of text.
             for n in (1, 2, 3):
                 above = pending[-n:]
-                if gutters and len(above) == n and is_header_of(above[0].words, body[0], gutters):
+                if gutters and len(above) == n and is_header_of([line.words for line in above], body[0], gutters):
                     body[:0] = [line.words for line in above]
                     del pending[-n:]
                     break
@@ -265,7 +273,7 @@ def _table_extent(rows: list[list[Line] | TableRegion], start: int) -> int:
     """How far an unruled table that starts at row `start` reaches."""
     prev = rows[start]
     assert isinstance(prev, list)
-    starts = {f.x0 for f in prev}
+    gaps: list[float] = []
     end = start + 1
     while end < len(rows):
         row = rows[end]
@@ -273,28 +281,30 @@ def _table_extent(rows: list[list[Line] | TableRegion], start: int) -> int:
             break
         size = row[0].size
         gap = min(f.top for f in row) - max(f.bottom for f in prev)
-        if gap > 1.8 * size:
+        if gap > 1.8 * size or (len(gaps) >= 2 and gap > max(gaps) + 0.35 * size):
+            break  # more air than between the rows so far
+        if len(row) == 1 and not _belongs(row[0], rows, start, end, gap):
             break
-        if len(row) == 1 and not _belongs(row[0], rows, end, gap, starts):
-            break
-        starts |= {f.x0 for f in row}
+        gaps.append(gap)
         prev = row
         end += 1
     return end
 
 
-def _belongs(
-    line: Line, rows: list[list[Line] | TableRegion], at: int, gap: float, starts: set[float]
-) -> bool:
-    """Is a lone piece of text between table rows part of the table?"""
-    left = min(starts)
-    if any(abs(line.x0 - x) < 3 for x in starts if x > left + 3):
-        return gap < 0.6 * line.size  # a wrapped cell under a later column
-    if abs(line.x0 - left) > 3:
+def _belongs(line: Line, rows: list[list[Line] | TableRegion], start: int, at: int, gap: float) -> bool:
+    """Is a lone piece of text at row `at` part of the table that began at row `start`?"""
+    above = [[w for f in r for w in f.words] for r in rows[start:at] if isinstance(r, list)]
+    left = min(w.x0 for r in above for w in r)
+    if line.x0 > left + 3:
+        # A wrapped cell sits exactly under the start of a word in a later column.
+        under = sum(any(abs(w.x0 - line.x0) < 1.5 for w in r) for r in above)
+        return gap < 0.6 * line.size and (under >= 2 or (under == 1 and len(above) == 1))
+    if line.x0 < left - 3:
         return False
     after = rows[at + 1] if at + 1 < len(rows) else None
     if isinstance(after, list) and len(after) >= 2 and abs(after[0].x0 - left) < 3:
         # A section title or a wrapped first cell, when the same columns go on below it.
+        starts = [f.x0 for r in rows[start:at] if isinstance(r, list) for f in r]
         same = sum(any(abs(f.x0 - x) < 3 for x in starts) for f in after)
         return same >= 2 and after[0].top - line.bottom < 1.3 * line.size
     return gap < 0.25 * line.size and line.x1 - line.x0 < 12 * line.size

@@ -21,6 +21,7 @@ class Word:
     bold: bool = False
     italic: bool = False
     space_before: bool = True
+    spaced: bool = False  # the file itself has a space character before this word
     # Geometry is only set for PDF and OCR words; DOCX has no fixed layout.
     page: int = 0
     x0: float = 0.0
