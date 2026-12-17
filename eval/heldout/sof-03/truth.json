@@ -1,0 +1,566 @@
+{
+ "id": "sof-03",
+ "kind": "statement of facts",
+ "origin": "docx",
+ "furniture": [
+  "Helmsley Quay Agencies",
+  "Port Agent SOF",
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "STATEMENT OF FACTS - DISCHARGE",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Vessel name:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Idun Meridian",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO No.:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 8950249",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voyage:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 068/26",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 25.10.2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of discharge:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Newcastle, Australia",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Berth:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Berth 6, Container terminal",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Arrival",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0335 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Arrived pilot station; terminal advised berth available",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0526 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Pilot on board",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0655 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - First line ashore; gang change at shift end",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0809 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - All fast",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "1008 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Gangway down, free pratique granted; awaiting cargo documents from the shipper, delay of about two hours before commencing",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "1200 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Customs and immigration cleared; surveyor and chief officer agreed the figures",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "1419 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Notice of readiness tendered; gang change at shift end",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Cargo discharge",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "1609 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Notice of readiness accepted; terminal advised berth available",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "1624 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Surveyor on board",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "1805 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Initial draft survey commenced",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "2001 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Initial draft survey completed; heavy rain; hatches closed",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "2053 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Hoses connected",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "2152 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Commenced cargo operations; surveyor and chief officer agreed the figures",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "2253 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 1) - Rain stoppage",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0059 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 2) - Resumed cargo operations",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0238 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 2) - Shifting of gang; surveyor and chief officer agreed the figures",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0457 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 2) - Completed cargo operations",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Departure",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0555 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 2) - Final draft survey commenced; surveyor and chief officer agreed the figures",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0732 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 2) - Final draft survey completed; gang change at shift end",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0748 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 2) - Documents on board; surveyor and chief officer agreed the figures",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "0937 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 2) - Hoses disconnected; surveyor and chief officer agreed the figures",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "1137 hrs",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (Day 2) - Pilot on board for departure; gang change at shift end",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Remarks",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Discharge was performed with ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "shore cranes",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " at an average rate of 1,150 MT per hour. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "The vessel's cargo gear was not used",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " because the terminal's equipment was available throughout.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Delays were limited to a ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "gang change",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " at shift end and a short stoppage when the shore crane was repositioned between hatches. No damage to the cargo was observed by the surveyor.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Idun Meridian",
+  "imo_number": "8950249",
+  "voyage_number": "068/26",
+  "report_date": "2026-10-25",
+  "port_of_discharge": "Newcastle, Australia"
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "id": "nor-02",
+ "kind": "notice of readiness",
+ "origin": "reportlab",
+ "furniture": [
+  "M/V Ambrose Falcon",
+  "Notice of Readiness",
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Notice of Readiness to Load",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "To:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Wexcombe Port Services (Charterers) and Ostrander Lines GmbH (Terminal)",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "From:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Capt. Astrid Lindqvist, Master of the vessel",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 27th December 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voyage:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 014/26",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Loading port:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Santos, Brazil",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Notice of Readiness",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Dear Sirs, please be advised that the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "M/V Ambrose Falcon",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (IMO number 9258478) arrived at the customary anchorage at Santos at 0408 hours local time and is, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "in all respects, ready to load",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " in accordance with the terms of the charter party.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The vessel's holds are clean, dry and free from residues of previous cargoes, and the vessel has all documents, certificates and free pratique in place. This notice is tendered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "whether in berth or not, whether in port or not, whether in free pratique or not",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", and whether customs cleared or not.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Reservations",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Laytime shall commence in accordance with the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "charter party terms",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and not otherwise.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Owners reserve all rights in respect of any delay to berthing caused by the terminal or Charterers.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "This notice is given ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "without prejudice",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and shall not be taken to waive any claim for demurrage or detention.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Please acknowledge receipt by signing and returning a copy of this notice ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "within office hours",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Vessel particulars",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Length overall",
+     "244.0 m",
+     "Beam",
+     "43.3 m"
+    ],
+    [
+     "Summer deadweight",
+     "53,600 MT",
+     "Flag",
+     "Panama"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Yours faithfully, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Capt. Astrid Lindqvist",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", Master",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Received and accepted",
+     "Time",
+     "Name",
+     "Signature"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Notice accepted subject to the terms of the charter party.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Ambrose Falcon",
+  "imo_number": "9258478",
+  "voyage_number": "014/26",
+  "report_date": "2026-12-27",
+  "port_of_loading": "Santos, Brazil"
+ }
+}

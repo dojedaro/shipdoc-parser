@@ -1,0 +1,428 @@
+{
+ "id": "bol-02",
+ "kind": "bill of lading",
+ "origin": "docx",
+ "furniture": [
+  "Atlas-Rowe Chartering",
+  "Original - Negotiable",
+  "Page 1 of 2",
+  "Page 2 of 2"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Combined Transport Bill of Lading",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Shipper Tidewell Paper Mills, 69 Harbour Road",
+     "",
+     "Bill of Lading No. KBC26095141",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Export references SC-16586",
+     ""
+    ],
+    [
+     "Consignee (to order of) Ferrous Trade Holdings, 58 Dock Street",
+     "",
+     "Notify party Alder Row Distribution",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Forwarding agent Lunaris Ship Management",
+     ""
+    ],
+    [
+     "Vessel Corbin Star",
+     "Voyage No. 2642S",
+     "Port of loading Newcastle, Australia",
+     "Port of discharge Houston, USA"
+    ],
+    [
+     "IMO number 9252606",
+     "Place of receipt Newcastle",
+     "Place of delivery Houston",
+     "Freight payable at Origin"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Particulars furnished by the shipper",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Marks and numbers",
+     "No. of packages",
+     "Description of goods",
+     "Gross weight (kg)",
+     "Measurement (m3)"
+    ],
+    [
+     "TID/976 No. 1-40",
+     "423",
+     "Sawn timber bundles Shipper's load, stow and count",
+     "14,000",
+     "212.94"
+    ],
+    [
+     "TID/648 No. 41-80",
+     "311",
+     "Cold-rolled steel coils Shipper's load, stow and count",
+     "38,040",
+     "198.28"
+    ],
+    [
+     "TID/902 No. 81-120",
+     "331",
+     "Paper reels Shipper's load, stow and count",
+     "20,060",
+     "115.10"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "SHIPPED on board in apparent good order and condition, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "unless otherwise stated",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", the goods or packages specified above to be transported to the port of discharge named above, or so near thereto as the vessel can safely get and lie always afloat, and there to be delivered in the like good order and condition.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Freight:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " prepaid, as arranged. Number of original bills of lading: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "three (3)",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". Place and date of issue: Newcastle, October 23, 2026.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "In witness whereof the Master or agent has signed the number of original bills of lading stated above, one of which being accomplished the others to stand void.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Signed for the Carrier",
+     ""
+    ],
+    [
+     "Name",
+     "G. Whitcombe"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Conditions of carriage (continued)",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Lien.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier shall have a lien on the goods and any documents relating thereto for freight, deadfreight, demurrage, detention and all other charges whatsoever.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Heavy lifts.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The weight of any single piece exceeding two tonnes must be declared by the shipper and stated on the face hereof.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Packing and marks.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The shipper warrants that the goods are properly packed, marked and labelled for the voyage and that the particulars furnished by the shipper are correct.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Deck cargo.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Goods stowed on deck, and live animals, are carried at the Merchant's risk and the Carrier shall not be liable for any loss, damage or delay arising from such carriage.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Notification and delivery.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Any mention in this bill of lading of parties to be notified is solely for information, and failure to give notice shall not involve the Carrier in any liability.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Law and jurisdiction.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Disputes arising under this bill of lading shall be determined by the courts of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "the place named on the face hereof",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", to the exclusion of the courts of any other country.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Inspection.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier may open any package or container at any time, and if necessary scan or fumigate it, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "at the Merchant's risk and expense",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Definitions.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " In this bill of lading the Carrier means the party on whose behalf it is signed and Merchant includes the shipper, holder, consignee and receiver of the goods and any person owning or entitled to the possession of them.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Containers.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Where the goods are packed into a container by the Merchant, the Carrier shall not be responsible for the condition of the contents, nor for the accuracy of the seal numbers recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Strikes and war.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " If the performance of the carriage is likely to expose the vessel or cargo to the risk of capture or seizure, or ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "to be affected by strike or lock-out",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", the Carrier may discharge the goods at any safe port.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Notice of loss.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Unless notice of loss or damage and its general nature is given in writing at the time of removal of the goods, such removal shall be prima facie evidence of delivery as described in this bill of lading.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Time bar.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier shall be discharged from all liability unless suit is brought within ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "one year",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " after delivery of the goods or the date when they should have been delivered.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Corbin Star",
+  "imo_number": "9252606",
+  "voyage_number": "2642S",
+  "report_date": "2026-10-23",
+  "port_of_loading": "Newcastle, Australia",
+  "port_of_discharge": "Houston, USA"
+ }
+}

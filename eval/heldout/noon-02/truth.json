@@ -1,0 +1,321 @@
+{
+ "id": "noon-02",
+ "kind": "noon report",
+ "origin": "docx",
+ "furniture": [
+  "1 / 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "DAILY NOON POSITION REPORT",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Velmora Shipping S.A.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " - Fleet Operations Department",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "VESSEL AND VOYAGE",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Vessel name",
+     "MISTRAL HARBOUR",
+     "IMO No.",
+     "8952895"
+    ],
+    [
+     "Voyage",
+     "86A",
+     "Date",
+     "December 18, 2026"
+    ],
+    [
+     "Master",
+     "Capt. Dmitri Halloran",
+     "Chief Engineer",
+     "C/E Rohan Pillai"
+    ],
+    [
+     "Load port",
+     "Yokohama, Japan",
+     "Discharge port",
+     "Houston, USA"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "POSITION AND PASSAGE",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Latitude",
+     "06-44.2S",
+     "Longitude",
+     "130-53.3E"
+    ],
+    [
+     "Distance since last report",
+     "263.6 NM",
+     "Average speed",
+     "11.5 kts"
+    ],
+    [
+     "Main engine RPM",
+     "68",
+     "Course (true)",
+     "127°"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "FUEL REMAINING ON BOARD",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Grade",
+     "Cons. 24 h",
+     "Sulphur % m/m",
+     "ROB (tonnes)"
+    ],
+    [
+     "ULSMGO",
+     "8.0",
+     "2.80",
+     "391.7"
+    ],
+    [
+     "HSFO",
+     "16.8",
+     "2.80",
+     "741.5"
+    ],
+    [
+     "IFO 380",
+     "30.7",
+     "0.08",
+     "161.1"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "WEATHER AND REMARKS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Main engine load was held at 81% MCR with average RPM ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "78",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". Turbocharger exhaust gas temperatures were balanced and within the maker's limits throughout.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The vessel is making good progress in ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "moderate seas",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " conditions; wind E force 3, sea state 3. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "No adverse effect on speed",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " was observed during the period.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "At 0330 LT the vessel altered course 16 degrees to starboard to pass clear of a fishing fleet, resuming the planned track at 0415 LT after the traffic had cleared.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "A ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "strong head current of about 1.5 knots",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " was experienced between 0100 and 0600 LT, which reduced the speed over ground compared with the speed through the water.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Crew drill held at 1030 LT: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "fire and abandon ship",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", all participants accounted for.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Garbage log updated and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "no discharge overboard",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " within special areas.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Voyage plan reviewed; ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "updated ETA",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " sent to the agent and charterers.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "MISTRAL HARBOUR",
+  "imo_number": "8952895",
+  "voyage_number": "86A",
+  "report_date": "2026-12-18",
+  "latitude": "06-44.2S",
+  "longitude": "130-53.3E",
+  "distance_nm": 263.6,
+  "average_speed_kn": 11.5,
+  "port_of_loading": "Yokohama, Japan",
+  "port_of_discharge": "Houston, USA",
+  "fuel_rob": {
+   "ULSMGO": 391.7,
+   "HSFO": 741.5,
+   "IFO 380": 161.1
+  }
+ }
+}

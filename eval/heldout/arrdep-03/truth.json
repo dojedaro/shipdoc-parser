@@ -1,0 +1,555 @@
+{
+ "id": "arrdep-03",
+ "kind": "arrival/departure report",
+ "origin": "docx",
+ "furniture": [
+  "Kaldera Navigation Co.",
+  "Port Call Report",
+  "Page 1 of 2",
+  "Page 2 of 2"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "ARRIVAL AND DEPARTURE REPORT",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Kaldera Navigation Co. - ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Operations report to office, charterers and port agent",
+     "b": false,
+     "i": true
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "PARTICULARS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Name of vessel:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Valdrin Express",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO Number:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 8079306",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voyage number:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 031/26",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date of issue:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 16 Oct 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Mombasa, Kenya",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Master:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Capt. Astrid Lindqvist",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of loading:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Rotterdam, Netherlands",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of discharge:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Mombasa, Kenya",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "PASSAGE SUMMARY",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Distance steamed since the last port was ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "2836.2 nm",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " with an average speed of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "12.0 kn",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". The main engine was operated at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "constant RPM",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " except for the manoeuvring periods, and no machinery defects were reported.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "TIMES (LOCAL TIME)",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Event",
+     "Time (LT)",
+     "Draft fwd / aft (m)",
+     "Remarks"
+    ],
+    [
+     "Pilot on board",
+     "0546",
+     "7.32 / 10.10",
+     "Tugs: two, forward and aft"
+    ],
+    [
+     "All fast alongside",
+     "0842",
+     "7.07 / 11.12",
+     "Wind NE 18 kn, fair"
+    ],
+    [
+     "Free pratique granted",
+     "1135",
+     "9.26 / 9.16",
+     "Agent attended with officials"
+    ],
+    [
+     "Port formalities (agent attending)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Commenced cargo operations",
+     "1358",
+     "8.91 / 9.01",
+     "Tugs: two, forward and aft"
+    ],
+    [
+     "Completed cargo operations",
+     "1431",
+     "",
+     ""
+    ],
+    [
+     "Last line let go",
+     "1535",
+     "",
+     ""
+    ],
+    [
+     "Full away on passage",
+     "1627",
+     "10.47 / 7.88",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "BUNKERS ON BOARD",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Grade",
+     "ROB (mt)"
+    ],
+    [
+     "ULSFO",
+     "497.4"
+    ],
+    [
+     "LSFO 0.5%S",
+     "732.1"
+    ],
+    [
+     "ULSMGO",
+     "104.4"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "PORT FORMALITIES AND CHECKS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Pre-arrival checklist completed; ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "all items signed by the chief officer",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and filed in the bridge.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Ballast water exchange record and exchange report handed to the port state officer on request.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Garbage and sludge quantities declared; the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "reception facility request",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " was passed to the agent.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Ship's agent ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "boarded after free pratique",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and collected crew list, stores list and the last port clearance.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Immigration and customs cleared without remarks.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "REMARKS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "At 0330 LT the vessel altered course 20 degrees to starboard to pass clear of a fishing fleet, resuming the planned track at 0415 LT after the traffic had cleared.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The vessel is making good progress in ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "overcast",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " conditions; wind NE force 3, sea state 5. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "No adverse effect on speed",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " was observed during the period.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Fresh water production was 26 m3 against a consumption of 12 m3. The bilge holding tank was sounded and found at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "9.0 m3",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " at 0800 LT.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Main engine load was held at 84% MCR with average RPM ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "77",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". Turbocharger exhaust gas temperatures were balanced and within the maker's limits throughout.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The deck crew carried out routine safety rounds and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "hatch cover seal checks",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " were completed with no findings. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "All hold bilges were dry",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " at the time of sounding.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Valdrin Express",
+  "imo_number": "8079306",
+  "voyage_number": "031/26",
+  "report_date": "2026-10-16",
+  "distance_nm": 2836.2,
+  "average_speed_kn": 12.0,
+  "port_of_loading": "Rotterdam, Netherlands",
+  "port_of_discharge": "Mombasa, Kenya",
+  "fuel_rob": {
+   "ULSFO": 497.4,
+   "LSFO 0.5%S": 732.1,
+   "ULSMGO": 104.4
+  }
+ }
+}

@@ -1,0 +1,533 @@
+{
+ "id": "cprecap-02",
+ "kind": "charter-party recap",
+ "origin": "reportlab",
+ "furniture": [
+  "Oakhaven Marine Surveyors",
+  "Page 1 of 2",
+  "Page 2 of 2"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Charter Party Recap",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Recap issued by Oakhaven Marine Surveyors on 17 September 2026. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Subject to the terms and conditions of the main charter party",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", the following fixture has been agreed between Owners and Charterers.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Main terms",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Item",
+     "Agreed term"
+    ],
+    [
+     "Vessel",
+     "Odalys Bay"
+    ],
+    [
+     "IMO number",
+     "8204341"
+    ],
+    [
+     "Load port",
+     "Durban, South Africa"
+    ],
+    [
+     "Discharge port",
+     "Dalian, China"
+    ],
+    [
+     "Cargo",
+     "Cold-rolled steel coils, 60,000 MT, 5% more or less in Owners' option"
+    ],
+    [
+     "Freight",
+     "USD 19.90 per MT FIOST, paid within 3 banking days of completion of loading"
+    ],
+    [
+     "Laytime",
+     "As per the Clauses below, SHINC; reversible"
+    ],
+    [
+     "Law and arbitration",
+     "English law, London arbitration"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Clauses",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Bunkers.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Bunkers on delivery and redelivery to be as on board, and the vessel to be redelivered with ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "about 632 MT",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " of fuel oil and 61 MT of marine gas oil.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Demurrage.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Demurrage at the rate of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "USD 9,000 per day",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " or pro rata, payable within 15 banking days of receipt of the invoice with supporting statement of facts and time sheets.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Notices.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Owners shall give Charterers ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "7 / 5 / 3 / 2 / 1 days",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " approximate and definite notice of the vessel's expected arrival at the loading port.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Arbitration.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Any dispute arising out of this charter shall be referred to arbitration in London in accordance with the Arbitration Act, each party appointing one arbitrator.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Stevedores.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Stevedores to be appointed and paid by Charterers but to be ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "considered as Owners' servants",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " as regards the stowage of the cargo, which is always at Charterers' risk.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Overlap.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Any overlap in time spent at port shall be shared for Charterers' account unless the delay is caused by the vessel, in which event Owners will bear the associated port charges.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Sanctions.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Neither party shall be required to perform any obligation that would breach applicable sanctions. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "The parties will cooperate in good faith",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " to find a compliant alternative.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Commission.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Address commission of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "1.25%",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and brokerage commission of 1.25% on freight, deadfreight and demurrage are payable to the brokers named in this recap.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Cargo.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Charterers shall load a full and complete cargo of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "packaged lubricants (imdg class 3)",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", always within the vessel's deadweight, stability and draft limits at the loading port.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Ice.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The vessel shall not be required to force ice nor to follow icebreakers. If the port is inaccessible by reason of ice, Owners may ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "cancel",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " this fixture without liability.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Laytime.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Laytime shall commence 24 hours after Notice of Readiness is tendered within office hours, whether in berth or not, and shall ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "continue until hoses are disconnected",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Lien.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Owners shall have a lien on the cargo and all sub-freights for amounts due under this charter, and Charterers shall have a lien on the vessel for all monies paid in advance and not earned.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Rate summary",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Cost item",
+     "Rate",
+     "Basis",
+     "Payable by"
+    ],
+    [
+     "Freight",
+     "USD 31.50 / MT",
+     "Per MT loaded, no discount",
+     "Charterers"
+    ],
+    [
+     "Demurrage",
+     "USD 18,000 / day",
+     "Pro rata, per laytime statement",
+     "Charterers"
+    ],
+    [
+     "Despatch",
+     "USD 9,000 / day",
+     "Half demurrage rate on laytime saved",
+     "Owners"
+    ],
+    [
+     "Port costs, load",
+     "At cost",
+     "As per port disbursement account",
+     "Owners"
+    ],
+    [
+     "Port costs, discharge",
+     "At cost",
+     "As per port disbursement account",
+     "Owners"
+    ],
+    [
+     "Bunker surcharge",
+     "USD 2.10 / MT",
+     "If VLSFO price exceeds the base index for the full voyage",
+     "Charterers"
+    ],
+    [
+     "Canal and strait dues",
+     "At cost",
+     "Actual tolls on the shortest route",
+     "Charterers"
+    ],
+    [
+     "Cargo claims",
+     "n/a",
+     "Per Inter-Club New York Produce Exchange Agreement",
+     "As agreed"
+    ],
+    [
+     "Freight (option B)",
+     "USD 31.50 / MT",
+     "Per MT loaded, no discount",
+     "Charterers"
+    ],
+    [
+     "Demurrage (option B)",
+     "USD 18,000 / day",
+     "Pro rata, per laytime statement",
+     "Charterers"
+    ],
+    [
+     "Despatch (option B)",
+     "USD 9,000 / day",
+     "Half demurrage rate on laytime saved",
+     "Owners"
+    ],
+    [
+     "Port costs, load (option B)",
+     "At cost",
+     "As per port disbursement account",
+     "Owners"
+    ],
+    [
+     "Port costs, discharge (option B)",
+     "At cost",
+     "As per port disbursement account",
+     "Owners"
+    ],
+    [
+     "Bunker surcharge (option B)",
+     "USD 2.10 / MT",
+     "If VLSFO price exceeds the base index for the full voyage",
+     "Charterers"
+    ],
+    [
+     "Canal and strait dues (option B)",
+     "At cost",
+     "Actual tolls on the shortest route",
+     "Charterers"
+    ],
+    [
+     "Cargo claims (option B)",
+     "n/a",
+     "Per Inter-Club New York Produce Exchange Agreement",
+     "As agreed"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Brokers:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " as per the main terms; recap prepared by the brokers' chartering desk. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Please confirm receipt and that all terms are correctly recorded.",
+     "b": false,
+     "i": true
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Odalys Bay",
+  "imo_number": "8204341",
+  "report_date": "2026-09-17",
+  "port_of_loading": "Durban, South Africa",
+  "port_of_discharge": "Dalian, China"
+ }
+}

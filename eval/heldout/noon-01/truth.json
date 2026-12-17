@@ -1,0 +1,352 @@
+{
+ "id": "noon-01",
+ "kind": "noon report",
+ "origin": "docx",
+ "furniture": [
+  "Tarnwick Marine Services - Fleet Operations",
+  "Form FO-12 Rev 3",
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "NOON REPORT",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Tarnwick Marine Services",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " - Fleet Operations Department",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Vessel and voyage",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Vessel:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Calder Venture",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO number:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 8857083",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voyage No.:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " SGP-26-36",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Report date:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 15 Nov 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Master:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Capt. Renata Okafor",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Chief Engineer:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " C/E Lars Eidsvold",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Position and passage",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Latitude:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 52°34.5'N",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Longitude:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 122°50.5'E",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Distance since last report:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 286.2 nm",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Average speed:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 11.5 kn",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Main engine RPM:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 79",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Course (true):",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 240°",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Fuel remaining on board",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Grade",
+     "Cons. 24 h",
+     "ROB (MT)"
+    ],
+    [
+     "ULSFO",
+     "24.0",
+     "651.4"
+    ],
+    [
+     "MGO",
+     "32.8",
+     "345.5"
+    ],
+    [
+     "HSFO",
+     "29.9",
+     "287.6"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Weather and remarks",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Main engine load was held at 62% MCR with average RPM ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "91",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". Turbocharger exhaust gas temperatures were balanced and within the maker's limits throughout.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The deck crew carried out routine safety rounds and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "hatch cover seal checks",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " were completed with no findings. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "All hold bilges were dry",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " at the time of sounding.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Calder Venture",
+  "imo_number": "8857083",
+  "voyage_number": "SGP-26-36",
+  "report_date": "2026-11-15",
+  "latitude": "52°34.5'N",
+  "longitude": "122°50.5'E",
+  "distance_nm": 286.2,
+  "average_speed_kn": 11.5,
+  "fuel_rob": {
+   "ULSFO": 651.4,
+   "MGO": 345.5,
+   "HSFO": 287.6
+  }
+ }
+}

@@ -5,3 +5,5 @@ __pycache__/
 .ruff_cache/
 out/
 ~$*
+eval/heldout*/_work/
+eval/heldout*/_preview/

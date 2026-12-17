@@ -1,0 +1,425 @@
+{
+ "id": "noon-03",
+ "kind": "noon report",
+ "origin": "docx",
+ "furniture": [
+  "- 1 -"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Noon Report (Position, Consumption, Remarks)",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Quillon Bulk Carriers Ltd - Fleet Operations Department",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Vessel and voyage",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "This report is submitted by Capt. Renata Okafor for the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Orvane Spirit",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (IMO number 9319167) on voyage V-0456, covering the 24 hours to noon on 20th September 2026. The chief engineer is C/E Karl Henning.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Position and passage",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "At noon ship's time the vessel was in position ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "41°33'24\"N",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "106°55'54\"W",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", having steamed 222.9 n.miles since the last report at an ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "average speed of 12.9 kn",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". The main engine ran at 68 rpm on a true course of 189 degrees.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Fuel remaining on board",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Remaining on board at noon: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "MGO",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 928,900 kg, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "ULSMGO",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 619,300 kg and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "LSFO 0.5%S",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 483,600 kg. Consumption figures are as logged by C/E Karl Henning.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Weather and remarks",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Fresh water production was 30 m3 against a consumption of 15 m3. The bilge holding tank was sounded and found at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "8.4 m3",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " at 0800 LT.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The slop tank content stands at 11.2 m3. Discharge ashore is planned at the next port, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "subject to terminal and agent confirmation",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " of a suitable reception facility.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "A ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "strong head current of about 1.1 knots",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " was experienced between 0100 and 0600 LT, which reduced the speed over ground compared with the speed through the water.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Main engine load was held at 69% MCR with average RPM ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "83",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". Turbocharger exhaust gas temperatures were balanced and within the maker's limits throughout.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "At 0330 LT the vessel altered course 18 degrees to starboard to pass clear of a fishing fleet, resuming the planned track at 0415 LT after the traffic had cleared.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The deck crew carried out routine safety rounds and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "hatch cover seal checks",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " were completed with no findings. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "All hold bilges were dry",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " at the time of sounding.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The vessel is making good progress in ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "rough",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " conditions; wind NW force 3, sea state 4. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "No adverse effect on speed",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " was observed during the period.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "runs": [
+    {
+     "t": "Items for attention",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Request fresh provisions and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "two cylinders",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " of acetylene at the next port call.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "starboard anchor windlass brake band",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " shows wear and is to be inspected on arrival.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Confirm the pilot boarding arrangements and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "berthing window",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " with the agent by 1600 LT.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Renew the expired fire-hose nozzle certificates before the next statutory survey.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Orvane Spirit",
+  "imo_number": "9319167",
+  "voyage_number": "V-0456",
+  "report_date": "2026-09-20",
+  "latitude": "41°33'24\"N",
+  "longitude": "106°55'54\"W",
+  "distance_nm": 222.9,
+  "average_speed_kn": 12.9,
+  "fuel_rob": {
+   "MGO": 928.9,
+   "ULSMGO": 619.3,
+   "LSFO 0.5%S": 483.6
+  }
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "id": "nor-01",
+ "kind": "notice of readiness",
+ "origin": "docx",
+ "furniture": [
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "NOTICE OF READINESS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "To:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Corvane Maritime GmbH (Charterers) and Saltmarsh & Pike Ltd (Terminal)",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "From:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Capt. Astrid Lindqvist, Master of the vessel",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " October 24, 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voyage:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " SGP-26-60",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Discharge port:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Houston, USA",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "NOTICE OF READINESS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Dear Sirs, please be advised that the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "M/V Thessaly Crown",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (IMO number 8980177) arrived at the customary anchorage at Houston at 2240 hours local time and is, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "in all respects, ready to discharge",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " in accordance with the terms of the charter party.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The vessel's holds are clean, dry and free from residues of previous cargoes, and the vessel has all documents, certificates and free pratique in place. This notice is tendered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "whether in berth or not, whether in port or not, whether in free pratique or not",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", and whether customs cleared or not.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "RESERVATIONS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Laytime shall commence in accordance with the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "charter party terms",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and not otherwise.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Owners reserve all rights in respect of any delay to berthing caused by the terminal or Charterers.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "This notice is given ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "without prejudice",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and shall not be taken to waive any claim for demurrage or detention.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Please acknowledge receipt by signing and returning a copy of this notice ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "within office hours",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Yours faithfully, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Capt. Astrid Lindqvist",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", Master",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Received and accepted",
+     "Time",
+     "Name",
+     "Signature"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Notice accepted subject to the terms of the charter party.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Thessaly Crown",
+  "imo_number": "8980177",
+  "voyage_number": "SGP-26-60",
+  "report_date": "2026-10-24",
+  "port_of_discharge": "Houston, USA"
+ }
+}

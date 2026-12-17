@@ -1,0 +1,432 @@
+{
+ "id": "sof-02",
+ "kind": "statement of facts",
+ "origin": "reportlab",
+ "furniture": [
+  "Page 1 of 2",
+  "Page 2 of 2"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Statement of Facts",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of call: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Newcastle",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Name of vessel:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Norwick Trader",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO Number:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 9166481",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voyage number:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " SGP-26-45",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Statement date:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 28 Oct 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Cargo:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Frozen squid in master cartons",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Quantity:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 21,900 MT",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of discharge:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Newcastle, Australia",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Chronology of events",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Event",
+     "Day",
+     "Time (LT)",
+     "Remarks"
+    ],
+    [
+     "Arrived pilot station",
+     "Day 1",
+     "0315",
+     ""
+    ],
+    [
+     "Pilot on board",
+     "Day 1",
+     "0450",
+     "Agent attended"
+    ],
+    [
+     "First line ashore",
+     "Day 1",
+     "0601",
+     "Agent attended"
+    ],
+    [
+     "All fast",
+     "Day 1",
+     "0742",
+     "Heavy rain; hatches closed"
+    ],
+    [
+     "Gangway down, free pratique granted",
+     "Day 1",
+     "0904",
+     ""
+    ],
+    [
+     "Customs and immigration cleared",
+     "Day 1",
+     "0934",
+     ""
+    ],
+    [
+     "Notice of readiness tendered",
+     "Day 1",
+     "1124",
+     ""
+    ],
+    [
+     "Notice of readiness accepted",
+     "Day 1",
+     "1251",
+     "Heavy rain; hatches closed"
+    ],
+    [
+     "Surveyor on board",
+     "Day 1",
+     "1342",
+     "Surveyor and chief officer agreed the figures"
+    ],
+    [
+     "Initial draft survey commenced",
+     "Day 1",
+     "1443",
+     "Surveyor and chief officer agreed the figures"
+    ],
+    [
+     "Initial draft survey completed",
+     "Day 1",
+     "1526",
+     "Agent attended"
+    ],
+    [
+     "Hoses connected",
+     "Day 1",
+     "1704",
+     ""
+    ],
+    [
+     "Commenced cargo operations",
+     "Day 1",
+     "1844",
+     "Terminal advised berth available"
+    ],
+    [
+     "Rain stoppage",
+     "Day 1",
+     "2038",
+     ""
+    ],
+    [
+     "Resumed cargo operations",
+     "Day 1",
+     "2147",
+     ""
+    ],
+    [
+     "Shifting of gang",
+     "Day 1",
+     "2345",
+     "Terminal advised berth available"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Remarks",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Weather during the stay was ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "fine with occasional showers",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": "; one rain stoppage is recorded above and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "no time is claimed",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " by Owners in respect of other weather interruptions.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The terminal confirmed that ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "all hoses and loading arms were tested",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " prior to the commencement of operations, with the chief officer and the terminal representative present.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Cargo documents were delivered to the master after completion, and the vessel was cleared by port officials ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "without remarks",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "runs": [
+    {
+     "t": "Notes",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Times are recorded in ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "local time",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " as logged by the vessel and the terminal.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "This statement is signed ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "without prejudice",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " to any claims of either party.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Copies were given to the master, the agent and the terminal representative.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Master",
+     "Agent",
+     "Terminal representative"
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "Capt. Sunil Varghese",
+     "M. Lindgren",
+     "J. Alvarez"
+    ]
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Norwick Trader",
+  "imo_number": "9166481",
+  "voyage_number": "SGP-26-45",
+  "report_date": "2026-10-28",
+  "port_of_discharge": "Newcastle, Australia"
+ }
+}

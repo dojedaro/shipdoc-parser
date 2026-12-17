@@ -1,0 +1,415 @@
+{
+ "id": "bunker-02",
+ "kind": "bunker delivery note",
+ "origin": "docx",
+ "furniture": [
+  "Form BDN/2  -  keep on board for three years",
+  "1/1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Bunker Delivery Receipt",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Issued by ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Fenwick-Dale Charterers",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " in accordance with MARPOL Annex VI, Regulation 18.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Delivery details",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Name of receiving vessel:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Hollis Tern",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO number:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 9730660",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of delivery:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Tubarao, Brazil",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date of delivery:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Sep 17, 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Barge / delivery truck:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Aster Bunker II",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Delivery note no.:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " BDN-48013",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Product delivered",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Product",
+     "Quantity (MT)",
+     "Density @15 C (kg/m3)",
+     "Viscosity @50 C (cSt)",
+     "Sulphur (% m/m)",
+     "Flash point (C)"
+    ],
+    [
+     "HFO 380 cSt",
+     "433.299",
+     "938.4",
+     "278.1",
+     "0.49",
+     "65"
+    ],
+    [
+     "LSFO",
+     "721.334",
+     "869.4",
+     "112.3",
+     "0.10",
+     "80"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Declaration",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "We hereby declare that the fuel oil supplied to the above vessel ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "conforms to the requirements of MARPOL Annex VI",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", Regulation 18.3, and that the sulphur content, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "as determined by the supplier's laboratory",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", does not exceed the applicable limit.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The vessel's representative signed this note ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "under protest",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " if quantities or quality are disputed; any dispute must be notified to the supplier in writing within 14 days of delivery.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Sampling and sealing",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "A continuous-drip sample was drawn at the vessel's bunker manifold throughout the delivery.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Four sealed samples were prepared: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "one for the vessel",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", one for the supplier, one for the MARPOL authority, and one retained by the barge.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The seal numbers were recorded on the sample labels and in ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "the vessel's oil record book",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The vessel's sample is to be retained on board for ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "not less than 12 months",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from the date of delivery.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Acknowledgement",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Supplier's representative",
+     "",
+     "Chief Engineer of the receiving vessel",
+     ""
+    ],
+    [
+     "Name",
+     "P. Oyelaran",
+     "Name",
+     "C/E Pavel Nowak"
+    ],
+    [
+     "Signature",
+     "",
+     "Signature",
+     ""
+    ],
+    [
+     "Vessel stamp",
+     "",
+     "Supplier stamp",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Notes",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Delivery temperature, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "quantity corrections",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and the tank sounding records of the receiving vessel are attached to the supplier's copy of this note. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "No free-water was observed",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " at the manifold sample point during delivery.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Hollis Tern",
+  "imo_number": "9730660",
+  "report_date": "2026-09-17"
+ }
+}

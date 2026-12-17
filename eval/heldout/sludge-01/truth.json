@@ -1,0 +1,457 @@
+{
+ "id": "sludge-01",
+ "kind": "sludge disposal note",
+ "origin": "reportlab",
+ "furniture": [
+  "Lunaris Ship Management",
+  "Engine Department",
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "OILY RESIDUE (SLUDGE) DISPOSAL NOTE",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Vessel: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Vesper Anchorage",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO number: 9671929",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date: 27th November 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "TANK STATUS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Soundings were taken at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "0800 LT",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " by the second engineer. Tank capacities are at 100% and contents are corrected for trim and list.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Tank",
+     "Capacity (m3)",
+     "Content (m3)",
+     "Filled (%)"
+    ],
+    [
+     "Sludge tank",
+     "14.0",
+     "7.8",
+     "56"
+    ],
+    [
+     "Bilge holding tank",
+     "22.5",
+     "18.1",
+     "80"
+    ],
+    [
+     "Oily bilge tank",
+     "18.0",
+     "13.8",
+     "77"
+    ],
+    [
+     "Incinerator waste oil tank",
+     "3.2",
+     "1.4",
+     "44"
+    ],
+    [
+     "Leak oil tank",
+     "1.8",
+     "0.7",
+     "39"
+    ],
+    [
+     "Used lube oil tank",
+     "8.4",
+     "3.7",
+     "44"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "DISPOSAL DURING THE STAY",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "6.0 m3",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " of sludge was transferred to a licensed shore reception barge, receipt number 420994.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "The bilge water was processed through the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "oily water separator",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", and no overboard discharge occurred in port.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "The oil record book Part I was updated under code ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "C",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", item 12.1, and signed by the chief engineer.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "The incinerator remained ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "out of service",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " in port, as required by the local regulations.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "OIL RECORD BOOK ENTRIES",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Code",
+     "Item",
+     "Description",
+     "Quantity (m3)"
+    ],
+    [
+     "C",
+     "12.1",
+     "Transfer of sludge to shore reception facility",
+     "1.7"
+    ],
+    [
+     "C",
+     "11.1",
+     "Internal transfer to the sludge tank",
+     "6.5"
+    ],
+    [
+     "D",
+     "15.2",
+     "Processing of bilge water through the oily water separator",
+     "3.6"
+    ],
+    [
+     "E",
+     "17.1",
+     "Collection of leak oil",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "EQUIPMENT STATUS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "The ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "oily water separator",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and the 15 ppm alarm were tested before arrival and found satisfactory.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "The sludge pump was operated for 20 minutes against the shore connection; ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "no leakage at the flange",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "The drip trays under the bunker manifold were emptied into the leak oil tank.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "The incinerator burner was cleaned, and the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "stack temperature alarm",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " was verified by the electrician.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "STATEMENT",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The undersigned confirms that the quantities recorded above are correct ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "to the best of his knowledge",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and are consistent with the entries in the oil record book. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "No oily residues were discharged to the sea",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " during the period covered by this note.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The facility's receipt and the sludge transfer log are attached to the vessel's copy of this note and will be retained on board for three years.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "NEXT PLANNED DISPOSAL",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The next disposal is planned at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "the next port of call",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", where the agent has been asked to arrange a barge for approximately 8 m3 of sludge and 14 m3 of bilge water. The confirmation is awaited and will be communicated to the office when received.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Chief Engineer",
+     ""
+    ],
+    [
+     "Name",
+     "C/E Karl Henning"
+    ]
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Vesper Anchorage",
+  "imo_number": "9671929",
+  "report_date": "2026-11-27"
+ }
+}

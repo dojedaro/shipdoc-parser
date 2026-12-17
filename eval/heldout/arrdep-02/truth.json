@@ -1,0 +1,289 @@
+{
+ "id": "arrdep-02",
+ "kind": "departure report",
+ "origin": "reportlab",
+ "furniture": [
+  "Brevik-Sol Maritime AS",
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Departure Report",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Brevik-Sol Maritime AS - ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Operations report to office, charterers and port agent",
+     "b": false,
+     "i": true
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Particulars",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Kestrel Meridian",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", IMO 9763368, sailed from Jebel Ali, UAE on voyage V-0236 on December 20, 2026. Master: Capt. Mateo Quiroga. Cargo was loaded at Algeciras, Spain for discharge at Jebel Ali, UAE.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Passage summary",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Distance steamed since the last port was ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "1978.4 nm",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " with an average speed of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "10.7 kn",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". The main engine was operated at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "constant RPM",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " except for the manoeuvring periods, and no machinery defects were reported.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Times (local time)",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Event",
+     "Time (LT)",
+     "Draft fwd / aft (m)",
+     "Remarks"
+    ],
+    [
+     "Commenced cargo operations",
+     "0529",
+     "",
+     "Tugs: two, forward and aft"
+    ],
+    [
+     "Completed cargo operations",
+     "0743",
+     "10.79 / 8.74",
+     ""
+    ],
+    [
+     "Pilot on board",
+     "0848",
+     "",
+     ""
+    ],
+    [
+     "Last line let go",
+     "0917",
+     "7.05 / 8.49",
+     ""
+    ],
+    [
+     "Pilot away",
+     "1008",
+     "10.87 / 10.49",
+     "Agent attended with officials"
+    ],
+    [
+     "Full away on passage",
+     "1118",
+     "8.05 / 11.36",
+     "Tugs: two, forward and aft"
+    ],
+    [
+     "Documents on board",
+     "1227",
+     "8.48 / 9.53",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Bunkers on board",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Grade",
+     "ROB (MT)"
+    ],
+    [
+     "IFO 380",
+     "614.5"
+    ],
+    [
+     "VLSFO",
+     "784.0"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Port formalities and checks",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Ballast water exchange record and exchange report handed to the port state officer on request.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Garbage and sludge quantities declared; the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "reception facility request",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " was passed to the agent.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Pre-arrival checklist completed; ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "all items signed by the chief officer",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and filed in the bridge.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Kestrel Meridian",
+  "imo_number": "9763368",
+  "voyage_number": "V-0236",
+  "report_date": "2026-12-20",
+  "distance_nm": 1978.4,
+  "average_speed_kn": 10.7,
+  "port_of_loading": "Algeciras, Spain",
+  "port_of_discharge": "Jebel Ali, UAE",
+  "fuel_rob": {
+   "IFO 380": 614.5,
+   "VLSFO": 784.0
+  }
+ }
+}

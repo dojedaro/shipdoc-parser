@@ -1,0 +1,576 @@
+{
+ "id": "bol-03",
+ "kind": "bill of lading",
+ "origin": "reportlab",
+ "furniture": [
+  "Wexcombe Port Services",
+  "Bill of Lading",
+  "Page 1 of 2",
+  "Page 2 of 2"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "BILL OF LADING FOR OCEAN TRANSPORT",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Shipper Mirabel Ceramics SA, 55 Quay Street",
+     "",
+     "Bill of Lading No. TLB26626021",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Export references REF-74015",
+     ""
+    ],
+    [
+     "Consignee (to order of) Nakamura-Reyes Co., 19 Marina Way",
+     "",
+     "Notify party Port Meridian Wholesale",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Forwarding agent Pelagia Tern Ltd",
+     ""
+    ],
+    [
+     "Vessel Marisol Reach",
+     "Voyage No. 2609E",
+     "Port of loading Dalian, China",
+     "Port of discharge Busan, South Korea"
+    ],
+    [
+     "IMO number 8253641",
+     "Place of receipt Dalian",
+     "Place of delivery Busan",
+     "Freight payable at Origin"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Particulars furnished by the shipper",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Marks and numbers",
+     "No. of packages",
+     "Description of goods",
+     "Gross weight (kg)",
+     "Measurement (m3)"
+    ],
+    [
+     "MIR/167 No. 1-40",
+     "433",
+     "Packaged lubricants (IMDG Class 3) Shipper's load, stow and count",
+     "31,020",
+     "15.32"
+    ],
+    [
+     "MIR/590 No. 41-80",
+     "163",
+     "Frozen squid in master cartons Shipper's load, stow and count",
+     "18,050",
+     "43.07"
+    ],
+    [
+     "MIR/594 No. 81-120",
+     "19",
+     "Industrial pumps in wooden cases Shipper's load, stow and count",
+     "27,010",
+     "41.57"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "SHIPPED on board in apparent good order and condition, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "unless otherwise stated",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", the goods or packages specified above to be transported to the port of discharge named above, or so near thereto as the vessel can safely get and lie always afloat, and there to be delivered in the like good order and condition.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Freight:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " collect, as arranged. Number of original bills of lading: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "three (3)",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". Place and date of issue: Dalian, 2026-12-27.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "In witness whereof the Master or agent has signed the number of original bills of lading stated above, one of which being accomplished the others to stand void.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Signed for the Carrier",
+     ""
+    ],
+    [
+     "Name",
+     "L. Haddad"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Conditions of carriage (continued)",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Heavy lifts.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The weight of any single piece exceeding two tonnes must be declared by the shipper and stated on the face hereof.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Time bar.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier shall be discharged from all liability unless suit is brought within ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "one year",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " after delivery of the goods or the date when they should have been delivered.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Notification and delivery.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Any mention in this bill of lading of parties to be notified is solely for information, and failure to give notice shall not involve the Carrier in any liability.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Carrier's responsibility.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier shall be liable for loss of or damage to the goods occurring between the time of receipt and the time of delivery ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "only",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " to the extent provided by the applicable convention or national law.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Strikes and war.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " If the performance of the carriage is likely to expose the vessel or cargo to the risk of capture or seizure, or ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "to be affected by strike or lock-out",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", the Carrier may discharge the goods at any safe port.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Packing and marks.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The shipper warrants that the goods are properly packed, marked and labelled for the voyage and that the particulars furnished by the shipper are correct.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Limitation of liability.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Unless the nature and value of the goods have been declared by the shipper before shipment and inserted in this bill of lading, the Carrier's liability shall not exceed the amount allowed by the Hague-Visby Rules.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Containers.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Where the goods are packed into a container by the Merchant, the Carrier shall not be responsible for the condition of the contents, nor for the accuracy of the seal numbers recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Both-to-blame collision.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " If the vessel comes into collision with another ship as a result of the negligence of the other ship, the Merchant will indemnify the Carrier against all loss or liability to the other ship.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Delay.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier does not undertake that the goods will arrive at the port of discharge at any particular time and shall not be liable for consequential loss caused by delay.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Liberty to deviate.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier shall be at liberty to call at any port, in or out of the customary route, for bunkering, repairs, to save life or property, or for any other reasonable purpose.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Lien.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier shall have a lien on the goods and any documents relating thereto for freight, deadfreight, demurrage, detention and all other charges whatsoever.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Deck cargo.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Goods stowed on deck, and live animals, are carried at the Merchant's risk and the Carrier shall not be liable for any loss, damage or delay arising from such carriage.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Dangerous goods.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " No dangerous goods shall be tendered without prior written notice to the Carrier and proper marking. The Merchant is liable for all consequences of goods not so declared.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Definitions.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " In this bill of lading the Carrier means the party on whose behalf it is signed and Merchant includes the shipper, holder, consignee and receiver of the goods and any person owning or entitled to the possession of them.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Law and jurisdiction.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Disputes arising under this bill of lading shall be determined by the courts of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "the place named on the face hereof",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", to the exclusion of the courts of any other country.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Notice of loss.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Unless notice of loss or damage and its general nature is given in writing at the time of removal of the goods, such removal shall be prima facie evidence of delivery as described in this bill of lading.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Himalaya.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Every servant, agent and subcontractor of the Carrier shall have the benefit of all exceptions and limitations of liability provided for the benefit of the Carrier.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "General average.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " General average shall be adjusted at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "the port of destination",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " according to the York-Antwerp Rules 2016 and settled in the currency of the freight.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Inspection.",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " The Carrier may open any package or container at any time, and if necessary scan or fumigate it, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "at the Merchant's risk and expense",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Marisol Reach",
+  "imo_number": "8253641",
+  "voyage_number": "2609E",
+  "report_date": "2026-12-27",
+  "port_of_loading": "Dalian, China",
+  "port_of_discharge": "Busan, South Korea"
+ }
+}
