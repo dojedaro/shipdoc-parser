@@ -13,7 +13,7 @@ noon-report.pdf ──> document.md       headings, lists, tables, bold and ital
 
 ## Results
 
-Sixteen documents, scored once. They were written by a separate AI model with its own generator, and the parser was frozen at commit `ff0c6c0` before it saw them. Scores run from 0 to 1, and one scorer grades all three parsers.
+Sixteen documents, scored once. They were written by a separate AI model with its own generator, and the parser was frozen at commit `23bae43` before it saw them. Scores run from 0 to 1, and one scorer grades all three parsers.
 
 | Files | Parser | Structure | Headings | Tables | Text | Bold, italic | Headers removed | Seconds |
 |---|---|---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Sixteen documents, scored once. They were written by a separate AI model with it
 | | Docling | 0.832 | **0.967** | 0.857 | 0.972 | none | **1.000** | 26 |
 | | PyMuPDF4LLM | 0.583 | 0.804 | 0.537 | **0.973** | none | **1.000** | 8 |
 
-In short: it matches Docling on PDF structure, leads on Word files, and keeps bold and italic. Five of the nine Word files mark headings with bold text instead of heading styles, which explains Docling's low heading score there. Docling 2.159.1 and PyMuPDF4LLM 2.2 ran with default settings on the same laptop CPU. Seconds are per document and only a rough guide.
+In short: it matches Docling on PDF structure, leads on Word files, and keeps bold and italic. Five of the nine Word files mark headings with bold text instead of heading styles, which explains Docling's low heading score there. Docling 2.159.1 and PyMuPDF4LLM 2.2 ran on the same laptop CPU with default settings, except that PyMuPDF4LLM was told to skip headers and footers. Seconds are per document and only a rough guide.
 
 - **Source map:** 7,773 mapped words from the Word and PDF files were read again from the originals. None differed.
 - **Fields:** from PDFs, 84 of 99 expected values were correct, 2 were wrong and 13 were left out. From scans, 27 of 31 were correct, and from Word files 52 of 60, with none wrong in either. Every fuel-on-board figure in the PDFs was missed, see below.
