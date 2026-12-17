@@ -1,0 +1,984 @@
+{
+ "split": "test2",
+ "parser": "shipdoc",
+ "environment": {
+  "python": "3.11.9",
+  "machine": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "versions": {
+   "pdfplumber": "0.11.11",
+   "python-docx": "1.2.0",
+   "rapidocr": "3.10.1",
+   "pymupdf4llm": "2.2",
+   "docling": "2.159.1"
+  }
+ },
+ "summary": [
+  {
+   "format": "docx",
+   "parser": "shipdoc",
+   "documents": 9,
+   "text": 1.0,
+   "structure": 0.989,
+   "headings": 0.976,
+   "tables": 1.0,
+   "emphasis": 0.988,
+   "furniture": 1.0,
+   "seconds_per_document": 0.74,
+   "errors": 0,
+   "fields": {
+    "correct": 52,
+    "extracted": 52,
+    "expected": 60
+   },
+   "source_map": {
+    "words": 2843,
+    "mismatches": 0
+   }
+  },
+  {
+   "format": "pdf",
+   "parser": "shipdoc",
+   "documents": 16,
+   "text": 0.986,
+   "structure": 0.932,
+   "headings": 0.979,
+   "tables": 0.785,
+   "emphasis": 0.988,
+   "furniture": 0.938,
+   "seconds_per_document": 0.48,
+   "errors": 0,
+   "fields": {
+    "correct": 84,
+    "extracted": 86,
+    "expected": 99
+   },
+   "source_map": {
+    "words": 4930,
+    "mismatches": 0
+   }
+  },
+  {
+   "format": "scan",
+   "parser": "shipdoc",
+   "documents": 6,
+   "text": 0.963,
+   "structure": 0.862,
+   "headings": 0.919,
+   "tables": 0.887,
+   "emphasis": 0.083,
+   "furniture": 1.0,
+   "seconds_per_document": 7.36,
+   "errors": 0,
+   "fields": {
+    "correct": 27,
+    "extracted": 27,
+    "expected": 31
+   }
+  }
+ ],
+ "documents": [
+  {
+   "parser": "shipdoc",
+   "id": "arrival-01",
+   "format": "pdf",
+   "seconds": 0.6775013000005856,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    5,
+    5,
+    9
+   ],
+   "extracted": {
+    "distance_nm": 3633.2,
+    "average_speed_kn": 13.0,
+    "imo_number": "9772319",
+    "vessel_name": "Caldwell Spirit",
+    "voyage_number": "22-246"
+   },
+   "words": 304,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "arrival-01",
+   "format": "docx",
+   "seconds": 0.33206909999717027,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    5,
+    5,
+    9
+   ],
+   "extracted": {
+    "distance_nm": 3633.2,
+    "average_speed_kn": 13.0,
+    "imo_number": "9772319",
+    "vessel_name": "Caldwell Spirit",
+    "voyage_number": "22-246"
+   },
+   "words": 304,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "bunker-01",
+   "format": "pdf",
+   "seconds": 0.14515329999267124,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    3,
+    3
+   ],
+   "extracted": {
+    "vessel_name": "Dorian Marsh",
+    "report_date": "2026-08-23",
+    "imo_number": "9451458"
+   },
+   "words": 158,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "bunker-01",
+   "format": "scan",
+   "seconds": 6.3922462000045925,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8666666666666667,
+    "headings": 0.8571428571428571,
+    "tables": 0.9113924050632911,
+    "emphasis": 0.16216216216216217,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    3,
+    3
+   ],
+   "extracted": {
+    "vessel_name": "Dorian Marsh",
+    "report_date": "2026-08-23",
+    "imo_number": "9451458"
+   },
+   "words": 156
+  },
+  {
+   "parser": "shipdoc",
+   "id": "crew-01",
+   "format": "pdf",
+   "seconds": 0.30926670000189915,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.9090909090909091,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    3,
+    3
+   ],
+   "extracted": {
+    "vessel_name": "Nasrin Venture",
+    "report_date": "2026-11-18",
+    "imo_number": "9779989"
+   },
+   "words": 150,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "crew-01",
+   "format": "scan",
+   "seconds": 4.664660900001763,
+   "scores": {
+    "text": 0.9897610921501706,
+    "structure": 0.7878787878787878,
+    "headings": 0.8571428571428571,
+    "tables": 1.0,
+    "emphasis": 0.16666666666666666,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    3,
+    3
+   ],
+   "extracted": {
+    "vessel_name": "Nasrin Venture",
+    "report_date": "2026-11-18",
+    "imo_number": "9779989"
+   },
+   "words": 148
+  },
+  {
+   "parser": "shipdoc",
+   "id": "draught-01",
+   "format": "pdf",
+   "seconds": 0.5596377000038046,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "Juniper Crest",
+    "port_of_loading": "Santos, Brazil",
+    "report_date": "2026-12-27",
+    "imo_number": "9391062"
+   },
+   "words": 261,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "draught-01",
+   "format": "docx",
+   "seconds": 0.45891289999417495,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "Juniper Crest",
+    "port_of_loading": "Santos, Brazil",
+    "report_date": "2026-12-27",
+    "imo_number": "9391062"
+   },
+   "words": 261,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "draught-01",
+   "format": "scan",
+   "seconds": 8.944057000000612,
+   "scores": {
+    "text": 0.9961389961389961,
+    "structure": 0.9629629629629629,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "Juniper Crest",
+    "port_of_loading": "Santos, Brazil",
+    "report_date": "2026-12-27",
+    "imo_number": "9391062"
+   },
+   "words": 262
+  },
+  {
+   "parser": "shipdoc",
+   "id": "draught-02",
+   "format": "pdf",
+   "seconds": 0.5091458999959286,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "Kestrel Lowe",
+    "port_of_loading": "Gladstone, Australia",
+    "report_date": "2026-11-17",
+    "imo_number": "8352576"
+   },
+   "words": 372,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "laytime-01",
+   "format": "pdf",
+   "seconds": 1.0419874000072014,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "Lorient Trader",
+    "voyage_number": "09-843",
+    "report_date": "2026-09-14",
+    "port_of_loading": "Hamburg, Germany",
+    "port_of_discharge": "Ulsan, South Korea",
+    "imo_number": "9148063"
+   },
+   "words": 663,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "laytime-01",
+   "format": "docx",
+   "seconds": 3.0431391000020085,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "Lorient Trader",
+    "voyage_number": "09-843",
+    "report_date": "2026-09-14",
+    "port_of_loading": "Hamburg, Germany",
+    "port_of_discharge": "Ulsan, South Korea",
+    "imo_number": "9148063"
+   },
+   "words": 663,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "laytime-02",
+   "format": "pdf",
+   "seconds": 0.3625622999970801,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "Merrin Dawn",
+    "voyage_number": "KR26310",
+    "report_date": "2026-12-14",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Santos, Brazil",
+    "imo_number": "8031108"
+   },
+   "words": 357,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "laytime-02",
+   "format": "scan",
+   "seconds": 11.87358439998934,
+   "scores": {
+    "text": 0.9680232558139535,
+    "structure": 0.9230769230769231,
+    "headings": 1.0,
+    "tables": 0.9578313253012049,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "Merrin Dawn",
+    "voyage_number": "KR26310",
+    "report_date": "2026-12-14",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Santos, Brazil",
+    "imo_number": "8031108"
+   },
+   "words": 354
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-01",
+   "format": "pdf",
+   "seconds": 0.4365159000008134,
+   "scores": {
+    "text": 0.96875,
+    "structure": 0.8292682926829268,
+    "headings": 1.0,
+    "tables": 0.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    5,
+    6,
+    11
+   ],
+   "extracted": {
+    "vessel_name": "IMO Reg. No.",
+    "voyage_number": "19-744",
+    "report_date": "2026-11-21",
+    "average_speed_kn": 9.0,
+    "latitude": "06°19.00' S",
+    "longitude": "156°01.60' E"
+   },
+   "words": 198,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-01",
+   "format": "docx",
+   "seconds": 0.1950566000014078,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.9523809523809523,
+    "headings": 0.9230769230769231,
+    "tables": 1.0,
+    "emphasis": 0.926829268292683,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    7,
+    7,
+    11
+   ],
+   "extracted": {
+    "vessel_name": "Aster Valence",
+    "voyage_number": "19-744",
+    "report_date": "2026-11-21",
+    "average_speed_kn": 9.0,
+    "imo_number": "9653226",
+    "latitude": "06°19.00' S",
+    "longitude": "156°01.60' E"
+   },
+   "words": 198,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-02",
+   "format": "pdf",
+   "seconds": 0.11035160000028554,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    7,
+    7,
+    11
+   ],
+   "extracted": {
+    "vessel_name": "BRIGID HARROW",
+    "voyage_number": "NL26319",
+    "report_date": "2026-10-28",
+    "latitude": "39.8383°N",
+    "longitude": "32.0500°W",
+    "distance_nm": 287.9,
+    "imo_number": "9298662"
+   },
+   "words": 100,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-02",
+   "format": "scan",
+   "seconds": 5.6974411999981385,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 0.16666666666666666,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    7,
+    7,
+    11
+   ],
+   "extracted": {
+    "vessel_name": "BRIGID HARROW",
+    "voyage_number": "NL26319",
+    "report_date": "2026-10-28",
+    "latitude": "39.8383°N",
+    "longitude": "32.0500°W",
+    "distance_nm": 287.9,
+    "imo_number": "9298662"
+   },
+   "words": 99
+  },
+  {
+   "parser": "shipdoc",
+   "id": "protest-01",
+   "format": "pdf",
+   "seconds": 0.6184157999960007,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.85,
+    "headings": 0.8571428571428571,
+    "tables": 0.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    5,
+    5
+   ],
+   "extracted": {
+    "report_date": "2026-09-26",
+    "voyage_number": "78-115",
+    "port_of_discharge": "Tallinn, Estonia",
+    "vessel_name": "M/V Fennimore Bay At",
+    "imo_number": "9650731"
+   },
+   "words": 249,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "protest-01",
+   "format": "docx",
+   "seconds": 0.21029029999044724,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.95,
+    "headings": 0.8571428571428571,
+    "tables": 1.0,
+    "emphasis": 0.9629629629629629,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    5,
+    5,
+    5
+   ],
+   "extracted": {
+    "report_date": "2026-09-26",
+    "voyage_number": "78-115",
+    "port_of_discharge": "Tallinn, Estonia",
+    "vessel_name": "M/V Fennimore Bay",
+    "imo_number": "9650731"
+   },
+   "words": 249,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "protest-02",
+   "format": "pdf",
+   "seconds": 0.24979989998973906,
+   "scores": {
+    "text": 0.8126410835214447,
+    "structure": 0.5238095238095238,
+    "headings": 0.8,
+    "tables": 0.4507042253521127,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "Galdor Star",
+    "voyage_number": "T2645",
+    "report_date": "2026-12-28",
+    "imo_number": "8658267"
+   },
+   "words": 215,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "protest-02",
+   "format": "scan",
+   "seconds": 6.6044755000039,
+   "scores": {
+    "text": 0.8256880733944955,
+    "structure": 0.6285714285714286,
+    "headings": 0.8,
+    "tables": 0.4507042253521127,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "Galdor Star",
+    "voyage_number": "T2645",
+    "report_date": "2026-12-28",
+    "imo_number": "8658267"
+   },
+   "words": 215
+  },
+  {
+   "parser": "shipdoc",
+   "id": "sof-01",
+   "format": "pdf",
+   "seconds": 0.6645537000003969,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8695652173913043,
+    "headings": 1.0,
+    "tables": 0.10655737704918032,
+    "emphasis": 0.8,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    5,
+    5,
+    5
+   ],
+   "extracted": {
+    "vessel_name": "Elsinore Pride",
+    "voyage_number": "T2629",
+    "report_date": "2026-09-15",
+    "port_of_discharge": "Ulsan, South Korea",
+    "imo_number": "8148107"
+   },
+   "words": 276,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "sof-01",
+   "format": "docx",
+   "seconds": 0.6994747999997344,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    5,
+    5,
+    5
+   ],
+   "extracted": {
+    "vessel_name": "Elsinore Pride",
+    "voyage_number": "T2629",
+    "report_date": "2026-09-15",
+    "port_of_discharge": "Ulsan, South Korea",
+    "imo_number": "8148107"
+   },
+   "words": 276,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "stowage-01",
+   "format": "pdf",
+   "seconds": 0.4092876999930013,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "Perrin Glory",
+    "voyage_number": "27/N9",
+    "report_date": "2026-10-15",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Corpus Christi, USA",
+    "imo_number": "9480124"
+   },
+   "words": 275,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "stowage-01",
+   "format": "docx",
+   "seconds": 1.1408549999905517,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "Perrin Glory",
+    "voyage_number": "27/N9",
+    "report_date": "2026-10-15",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Corpus Christi, USA",
+    "imo_number": "9480124"
+   },
+   "words": 275,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "voyage-01",
+   "format": "pdf",
+   "seconds": 0.48461699999461416,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.9454545454545454,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "Ostara Harbour",
+    "voyage_number": "T2685",
+    "report_date": "2026-12-14",
+    "port_of_loading": "Ningbo, China",
+    "port_of_discharge": "Singapore.",
+    "imo_number": "9500364"
+   },
+   "words": 309,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "voyage-01",
+   "format": "docx",
+   "seconds": 0.25304580001102295,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "Ostara Harbour",
+    "voyage_number": "T2685",
+    "report_date": "2026-12-14",
+    "port_of_loading": "Ningbo, China",
+    "port_of_discharge": "Singapore.",
+    "imo_number": "9500364"
+   },
+   "words": 310,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "weather-01",
+   "format": "pdf",
+   "seconds": 0.6436704999941867,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    8,
+    8,
+    8
+   ],
+   "extracted": {
+    "vessel_name": "Hesper Quay",
+    "voyage_number": "T2638",
+    "report_date": "2026-08-19",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Kashima, Japan",
+    "imo_number": "8847923",
+    "latitude": "43 20.6S",
+    "longitude": "175 23.3W"
+   },
+   "words": 731,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "weather-02",
+   "format": "pdf",
+   "seconds": 0.3978428999980679,
+   "scores": {
+    "text": 0.9918166939443536,
+    "structure": 0.9777777777777777,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 0.0
+   },
+   "error": null,
+   "fields": [
+    8,
+    8,
+    8
+   ],
+   "extracted": {
+    "vessel_name": "Ivanhoe Reach",
+    "voyage_number": "T2685",
+    "report_date": "2026-08-14",
+    "port_of_loading": "Dunkirk, France",
+    "port_of_discharge": "Mundra, India",
+    "imo_number": "9171981",
+    "latitude": "16°45.5'S",
+    "longitude": "134°36.0'E"
+   },
+   "words": 312,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "weather-02",
+   "format": "docx",
+   "seconds": 0.2855291000014404,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    8,
+    8,
+    8
+   ],
+   "extracted": {
+    "vessel_name": "Ivanhoe Reach",
+    "voyage_number": "T2685",
+    "report_date": "2026-08-14",
+    "port_of_loading": "Dunkirk, France",
+    "port_of_discharge": "Mundra, India",
+    "imo_number": "9171981",
+    "latitude": "16°45.5'S",
+    "longitude": "134°36.0'E"
+   },
+   "words": 307,
+   "source_mismatches": 0
+  }
+ ]
+}

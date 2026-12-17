@@ -1,0 +1,326 @@
+{
+ "id": "noon-01",
+ "kind": "noon report",
+ "origin": "docx",
+ "furniture": [
+  "Aldermoor Ship Management - internal",
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Aldermoor Ship Management",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Technical Department / Fleet Desk",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Position & Consumption Statement",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "1. Identification",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Ship",
+     "Aster Valence"
+    ],
+    [
+     "IMO Reg. No.",
+     "9653226"
+    ],
+    [
+     "Voyage ref.",
+     "19-744"
+    ],
+    [
+     "Statement date",
+     "Saturday 21 November 2026"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "2. Position and run",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Position at 1200 LT",
+     "06°19.00' S, 156°01.60' E"
+    ],
+    [
+     "Run over 24 hours",
+     "282.0 NM"
+    ],
+    [
+     "Average speed",
+     "9.0 knots"
+    ],
+    [
+     "Course made good",
+     "033 degrees true"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "3. Bunkers remaining",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Remaining on board at noon, by grade:",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "ULSFO 0.10%",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ": 121.8 mt",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "HSFO 3.5%",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ": 741.7 mt",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "DMB",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ": 842.2 mt",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "4. Engine room notes",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Main engine running at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "MCR 78%",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", exhaust temperatures balanced.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Generator no. 2 on load; no. 1 on standby after ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "12 hours running",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Fresh water generator producing 22 tons per day.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Inert gas plant not required on this leg.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "runs": [
+    {
+     "t": "4.1 Remarks",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "A fire and boat drill was carried out at 1000 LT. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "All crew mustered within 4 minutes",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", and the lifeboat engines were started and run for five minutes.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The purifier for the heavy fuel was cleaned at 1045 LT and returned to service. Sludge generated: 421 litres.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The auxiliary boiler was in use for 11 hours for fuel heating. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Cylinder oil consumption",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " remains in line with the feed-rate recommendation.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Aster Valence",
+  "imo_number": "9653226",
+  "report_date": "2026-11-21",
+  "voyage_number": "19-744",
+  "latitude": "06°19.00' S",
+  "longitude": "156°01.60' E",
+  "distance_nm": 282.0,
+  "average_speed_kn": 9.0,
+  "fuel_rob": {
+   "ULSFO 0.10%": 121.8,
+   "HSFO 3.5%": 741.7,
+   "DMB": 842.2
+  }
+ }
+}

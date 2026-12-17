@@ -1,0 +1,374 @@
+{
+ "id": "draught-01",
+ "kind": "draught survey report",
+ "origin": "docx",
+ "furniture": [
+  "Tamsin Quay Surveyors",
+  "Survey No. 4471",
+  "Page 1 of 2",
+  "Page 2 of 2"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "DRAUGHT SURVEY REPORT",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Vessel",
+     "Juniper Crest"
+    ],
+    [
+     "IMO number",
+     "9391062"
+    ],
+    [
+     "Port of loading",
+     "Santos, Brazil"
+    ],
+    [
+     "Dated",
+     "27 Dec 2026"
+    ],
+    [
+     "Surveyor",
+     "E. Vargas"
+    ],
+    [
+     "Cargo",
+     "wood pellets"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Draught readings",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Position",
+     "Port side (m)",
+     "Starboard (m)",
+     "Mean (m)"
+    ],
+    [
+     "Forward",
+     "11.82",
+     "10.28",
+     "11.05"
+    ],
+    [
+     "Midship",
+     "8.87",
+     "10.49",
+     "9.68"
+    ],
+    [
+     "Aft",
+     "8.27",
+     "9.35",
+     "8.81"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Calculation",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Item",
+     "Initial survey",
+     "Final survey"
+    ],
+    [
+     "Mean draught",
+     "10.763",
+     "11.483"
+    ],
+    [
+     "Displacement (MT)",
+     "74888.1",
+     "71251.2"
+    ],
+    [
+     "Density of water (t/m3)",
+     "1.0006",
+     "1.0080"
+    ],
+    [
+     "Ballast water (MT)",
+     "2941.9",
+     "3549.4"
+    ],
+    [
+     "Fuel and fresh water (MT)",
+     "525.7",
+     "1154.3"
+    ],
+    [
+     "Constant (MT)",
+     "281.8",
+     "244.5"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The cargo quantity determined by the survey is ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "20,400 MT",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", with an accuracy of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "plus or minus 0.5 percent",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Tank soundings",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Tank",
+     "Sounding (cm)",
+     "Volume (m3)",
+     "Weight (MT)"
+    ],
+    [
+     "WBT No.2 S",
+     "477",
+     "167.7",
+     "1059.7"
+    ],
+    [
+     "Aft peak No.4 S",
+     "98",
+     "427.6",
+     "1225.2"
+    ],
+    [
+     "Aft peak No.2 P",
+     "813",
+     "1404.6",
+     "1241.5"
+    ],
+    [
+     "WBT No.4 S",
+     "58",
+     "2081.5",
+     "253.2"
+    ],
+    [
+     "Aft peak No.1 P",
+     "485",
+     "1974.2",
+     "1390.6"
+    ],
+    [
+     "Fore peak No.4 P",
+     "726",
+     "214.5",
+     "2031.6"
+    ],
+    [
+     "Fore peak No.1 P",
+     "436",
+     "2128.9",
+     "454.2"
+    ],
+    [
+     "WBT No.2 S",
+     "263",
+     "1279.5",
+     "2103.0"
+    ],
+    [
+     "WBT No.3 P",
+     "154",
+     "815.9",
+     "1129.6"
+    ],
+    [
+     "WBT No.3 S",
+     "682",
+     "1380.8",
+     "143.3"
+    ],
+    [
+     "Fore peak No.3 S",
+     "558",
+     "2093.2",
+     "1986.5"
+    ],
+    [
+     "Aft peak No.3 P",
+     "655",
+     "1259.1",
+     "1285.1"
+    ],
+    [
+     "Fore peak No.4 S",
+     "881",
+     "1054.0",
+     "1291.3"
+    ],
+    [
+     "Aft peak No.4 S",
+     "363",
+     "1067.4",
+     "1241.4"
+    ],
+    [
+     "Aft peak No.4 P",
+     "188",
+     "2114.0",
+     "534.0"
+    ],
+    [
+     "Fore peak No.1 S",
+     "385",
+     "1835.0",
+     "959.5"
+    ],
+    [
+     "WBT No.1 S",
+     "693",
+     "104.9",
+     "580.0"
+    ],
+    [
+     "WBT No.4 P",
+     "273",
+     "368.8",
+     "106.6"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Remarks",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Readings were taken from the survey launch in ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "calm water",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "The ship was ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "upright within 0.5 degrees",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " at both surveys.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Hydrostatic tables supplied by the ship were used.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Juniper Crest",
+  "imo_number": "9391062",
+  "report_date": "2026-12-27",
+  "port_of_loading": "Santos, Brazil"
+ }
+}

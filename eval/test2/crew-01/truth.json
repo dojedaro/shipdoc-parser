@@ -1,0 +1,283 @@
+{
+ "id": "crew-01",
+ "kind": "crew change notice",
+ "origin": "reportlab",
+ "furniture": [
+  "Windermere Crew Services",
+  "Manning",
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Crew Change Notice",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Vessel:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Nasrin Venture",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO number:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 9779989",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date of notice:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 18.11.2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of crew change:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Ningbo, China",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Agent:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Tamsin Quay Surveyors",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Signing on",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Rank",
+     "Name",
+     "Nationality",
+     "Certificate ref."
+    ],
+    [
+     "Master",
+     "D. Santos",
+     "Poland",
+     "CoC-24916"
+    ],
+    [
+     "Second Engineer",
+     "K. Ivanov",
+     "Croatia",
+     "CoC-46838"
+    ],
+    [
+     "Electro-Technical Officer",
+     "S. Okonkwo",
+     "Ukraine",
+     "CoC-69239"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Signing off",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Rank",
+     "Name",
+     "Nationality",
+     "Remarks"
+    ],
+    [
+     "Second Officer",
+     "E. Vargas",
+     "Ukraine",
+     "Contract completed"
+    ],
+    [
+     "Third Engineer",
+     "S. Okonkwo",
+     "Romania",
+     "Contract completed"
+    ],
+    [
+     "Chief Officer",
+     "B. Fontaine",
+     "Indonesia",
+     "Medical leave"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Instructions",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Pre-embarkation ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "medical certificates",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " must be sighted by the master before the crew sign on.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Off-signers hand over to their reliefs for ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "at least 24 hours",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The agent arranges ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "transport and hotel",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " if the flight cannot connect the same day.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Crew lists are to be amended and sent to the port authority by the agent.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Questions should be sent to the manning desk. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "No crew member may leave the vessel without a signed relief note.",
+     "b": true,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Nasrin Venture",
+  "imo_number": "9779989",
+  "report_date": "2026-11-18"
+ }
+}

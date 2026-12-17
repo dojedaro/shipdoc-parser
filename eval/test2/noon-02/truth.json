@@ -1,0 +1,219 @@
+{
+ "id": "noon-02",
+ "kind": "noon report",
+ "origin": "reportlab",
+ "furniture": [
+  "Pinnacle-Vale Tankers",
+  "Daily Report No. 2",
+  "1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "DAILY NOON REPORT",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "M/V",
+     "BRIGID HARROW",
+     "IMO no",
+     "9298662"
+    ],
+    [
+     "Voy",
+     "NL26319",
+     "Date",
+     "28OCT2026"
+    ],
+    [
+     "Master",
+     "Capt. Priya Raghunathan",
+     "Chief Eng.",
+     "C/E Sven Ekdahl"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "NOON POSITION",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Lat.:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 39.8383°N",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Long.:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 32.0500°W",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Distance:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 287.9 nm",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Speed:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 9.9 kn",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "FUEL",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Fuel grade",
+     "Burned 24 h",
+     "On board (tonnes)"
+    ],
+    [
+     "LSFO 0.5%",
+     "29.1",
+     "457.9"
+    ],
+    [
+     "MGO 0.1%",
+     "7.1",
+     "61.7"
+    ],
+    [
+     "HSFO 3.5%",
+     "17.1",
+     "694.4"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "NOTES",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Passage conditions were ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "cloudy",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " with the wind NNE 6 Beaufort. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Speed was not affected",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", and the engine log shows steady parameters throughout the watch.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The purifier for the heavy fuel was cleaned at 0845 LT and returned to service. Sludge generated: 395 litres.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "BRIGID HARROW",
+  "imo_number": "9298662",
+  "report_date": "2026-10-28",
+  "voyage_number": "NL26319",
+  "latitude": "39.8383°N",
+  "longitude": "32.0500°W",
+  "distance_nm": 287.9,
+  "average_speed_kn": 9.9,
+  "fuel_rob": {
+   "LSFO 0.5%": 457.9,
+   "MGO 0.1%": 61.7,
+   "HSFO 3.5%": 694.4
+  }
+ }
+}

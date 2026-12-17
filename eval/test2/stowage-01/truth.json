@@ -1,0 +1,447 @@
+{
+ "id": "stowage-01",
+ "kind": "cargo stowage summary",
+ "origin": "docx",
+ "furniture": [
+  "Bexley Anchor Ltd",
+  "Page 1",
+  "Page 2"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Cargo Stowage Summary",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "M/V:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Perrin Glory",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO no:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 9480124",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voy:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 27/N9",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 15OCT2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of loading:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Bremerhaven, Germany",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of discharge:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Corpus Christi, USA",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Distribution by hold",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Hold",
+     "Parcel",
+     "Cargo",
+     "Weight (MT)"
+    ],
+    [
+     "Hold 1",
+     "A",
+     "scrap metal",
+     "8,900"
+    ],
+    [
+     "",
+     "B",
+     "bauxite",
+     "1,300"
+    ],
+    [
+     "",
+     "C",
+     "project cargo (transformers)",
+     "6,900"
+    ],
+    [
+     "Hold 2",
+     "A",
+     "containerised general cargo",
+     "7,100"
+    ],
+    [
+     "",
+     "B",
+     "project cargo (transformers)",
+     "5,900"
+    ],
+    [
+     "Hold 3",
+     "A",
+     "coal",
+     "8,800"
+    ],
+    [
+     "",
+     "B",
+     "bagged cement",
+     "5,200"
+    ],
+    [
+     "Hold 4",
+     "A",
+     "scrap metal",
+     "2,900"
+    ],
+    [
+     "",
+     "B",
+     "bagged cement",
+     "3,400"
+    ],
+    [
+     "",
+     "C",
+     "steel pipes",
+     "8,100"
+    ],
+    [
+     "Hold 5",
+     "A",
+     "scrap metal",
+     "6,900"
+    ],
+    [
+     "",
+     "B",
+     "scrap metal",
+     "1,700"
+    ],
+    [
+     "",
+     "C",
+     "wood pellets",
+     "5,700"
+    ],
+    [
+     "Hold 6",
+     "A",
+     "containerised general cargo",
+     "1,600"
+    ],
+    [
+     "",
+     "B",
+     "iron ore fines",
+     "4,100"
+    ],
+    [
+     "Hold 7",
+     "A",
+     "project cargo (transformers)",
+     "8,100"
+    ],
+    [
+     "",
+     "B",
+     "iron ore fines",
+     "4,700"
+    ],
+    [
+     "",
+     "C",
+     "bagged cement",
+     "900"
+    ],
+    [
+     "Hold 8",
+     "A",
+     "bagged cement",
+     "3,100"
+    ],
+    [
+     "",
+     "B",
+     "coal",
+     "8,300"
+    ],
+    [
+     "Hold 9",
+     "A",
+     "soybean meal",
+     "1,100"
+    ],
+    [
+     "",
+     "B",
+     "iron ore fines",
+     "6,000"
+    ],
+    [
+     "Hold 10",
+     "A",
+     "steel pipes",
+     "5,500"
+    ],
+    [
+     "",
+     "B",
+     "bagged cement",
+     "8,500"
+    ],
+    [
+     "",
+     "C",
+     "iron ore fines",
+     "6,900"
+    ],
+    [
+     "Hold 11",
+     "A",
+     "soybean meal",
+     "5,600"
+    ],
+    [
+     "",
+     "B",
+     "bauxite",
+     "2,500"
+    ],
+    [
+     "",
+     "C",
+     "wood pellets",
+     "3,300"
+    ],
+    [
+     "Hold 12",
+     "A",
+     "steel pipes",
+     "6,400"
+    ],
+    [
+     "",
+     "B",
+     "steel pipes",
+     "6,300"
+    ],
+    [
+     "Hold 13",
+     "A",
+     "project cargo (transformers)",
+     "3,100"
+    ],
+    [
+     "",
+     "B",
+     "iron ore fines",
+     "3,700"
+    ],
+    [
+     "Hold 14",
+     "A",
+     "iron ore fines",
+     "3,600"
+    ],
+    [
+     "",
+     "B",
+     "crude palm oil",
+     "4,200"
+    ],
+    [
+     "",
+     "C",
+     "crude palm oil",
+     "2,900"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Special stowage notes",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Hold 1 cargo is trimmed level and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "separated by tarpaulins",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from the adjacent parcel.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Dunnage placed under ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "all heavy lifts",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " to spread the load.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Cargo gear is stowed and the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "hatch coamings checked",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " before sailing.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The chief officer confirms that the stability condition after loading was ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "approved by the class software",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", and the printed result is held in the cargo office.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Perrin Glory",
+  "imo_number": "9480124",
+  "report_date": "2026-10-15",
+  "voyage_number": "27/N9",
+  "port_of_loading": "Bremerhaven, Germany",
+  "port_of_discharge": "Corpus Christi, USA"
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "id": "protest-01",
+ "kind": "master's protest letter",
+ "origin": "docx",
+ "furniture": [
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "M/V Fennimore Bay",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "At anchor, c/o the ship's agent",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "To:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Bexley Anchor Ltd, Charterers",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Copy:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Garrowby Navigation, Owners",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 26 September 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 9650731",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voyage:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 78-115",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of discharge:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Tallinn, Estonia",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "NOTE OF PROTEST",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "I, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Capt. Marta Wolska",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", Master of the above vessel, hereby give notice that the vessel has been delayed and that I ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "protest against",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " the conditions described below. This letter is written in good faith and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "without prejudice",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " to the rights of the owners.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "FACTS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "On arrival the berth was ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "occupied",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": "; the vessel waited at the anchorage for a period that, in my opinion, exceeded the time reasonably expected.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The terminal advised that the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "shore unloading equipment was out of service",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and that discharge could not begin until repairs were complete.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "No written confirmation of the repair schedule was given to the vessel, despite ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "three requests",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " made through the agent.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The holds were opened and made ready; the crew remained on standby, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "incurring overtime",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " that is recorded in the deck log.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Weather conditions during the waiting period were moderate and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "did not cause",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " any of the delay.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "RESERVATION OF RIGHTS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The Master therefore ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "reserves all rights",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " on behalf of the owners to claim demurrage, additional costs and expenses and any other loss arising from the delay, and requests that ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "this letter be acknowledged and countersigned",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Copies of the deck log extract, the agent's correspondence and the time sheet will be made available on request.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Master",
+     "Received by (Charterers / terminal)"
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "Capt. Marta Wolska",
+     ""
+    ]
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Fennimore Bay",
+  "imo_number": "9650731",
+  "report_date": "2026-09-26",
+  "voyage_number": "78-115",
+  "port_of_discharge": "Tallinn, Estonia"
+ }
+}

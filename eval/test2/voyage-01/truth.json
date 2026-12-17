@@ -1,0 +1,486 @@
+{
+ "id": "voyage-01",
+ "kind": "voyage instructions",
+ "origin": "docx",
+ "furniture": [
+  "Casteel Bulk Pte Ltd",
+  "Operations",
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Voyage Instructions",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Vessel",
+     "Ostara Harbour"
+    ],
+    [
+     "IMO number",
+     "9500364"
+    ],
+    [
+     "Voyage No",
+     "T2685"
+    ],
+    [
+     "Dated",
+     "Monday 14 December 2026"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "1. Itinerary",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Port",
+     "Function",
+     "Window"
+    ],
+    [
+     "Ningbo, China",
+     "Loading",
+     "Day 1 to Day 3"
+    ],
+    [
+     "Singapore",
+     "Discharge",
+     "Day 17 to Day 19"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Port of loading: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Ningbo, China",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": "; port of discharge: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Singapore",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "2. Cargo and stowage",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "runs": [
+    {
+     "t": "2.1 Cargo",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The cargo is ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "wood pellets",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", approximately 19,000 MT, to be loaded in all holds ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "as instructed by the terminal and the chief officer",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "runs": [
+    {
+     "t": "2.2 Draught and trim",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Maximum sailing draught is ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "12.40 m",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " in salt water; the ship must be ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "trimmed by the stern",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " by not more than 0.6 m.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "3. Navigation",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Follow the routing office recommendations; keep clear of the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "traffic separation scheme",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " except where it must be crossed.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Report ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "noon position",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " daily by e-mail.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Maintain an economical speed unless the owners instruct otherwise.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Avoid anchoring in the declared pipeline areas.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "4. Bunkers",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Bunkers are to be ordered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "in good time",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and notified to the technical department at least five days before the supply.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "5. Documents",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Any cargo claim notice received is to be passed to the owners without comment.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "A copy of the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "stowage plan",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " must be sent to the discharge port agent before arrival.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Time sheets and the statement of facts must be signed by the master, the agent and the terminal representative.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Letters of protest are to be issued for any ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "damaged or wet cargo",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " noted at loading.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The vessel's ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "security level",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and any port restrictions must be confirmed with the agent on arrival.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Draught survey results are to be reported to the office ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "within two hours",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " of completion.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "bill of lading",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " must be signed only after the cargo is on board and the mate's receipt is in hand.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Hold cleanliness certificates must be obtained ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "prior to loading",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " at the load port.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Master's acknowledgement:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " please confirm receipt of these instructions.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Ostara Harbour",
+  "imo_number": "9500364",
+  "report_date": "2026-12-14",
+  "voyage_number": "T2685",
+  "port_of_loading": "Ningbo, China",
+  "port_of_discharge": "Singapore"
+ }
+}

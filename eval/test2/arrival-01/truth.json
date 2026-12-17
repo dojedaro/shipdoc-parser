@@ -1,0 +1,407 @@
+{
+ "id": "arrival-01",
+ "kind": "arrival report",
+ "origin": "docx",
+ "furniture": [
+  "Thornbury Maritime Ltd",
+  "- 1 -",
+  "- 2 -"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Port Arrival Advice",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Caldwell Spirit",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " (IMO 9772319) completed her sea passage and arrived at Mundra on 17/Nov/2026, voyage 22-246. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "All times below are local time.",
+     "b": false,
+     "i": true
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Passage figures",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Distance sailed",
+     "3633.2 nautical miles",
+     "Average speed",
+     "13.0 knots"
+    ],
+    [
+     "Master",
+     "Capt. Ivo Petrenko",
+     "Chief Engineer",
+     "C/E Dariusz Mazur"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Arrival timetable",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Event",
+     "Time",
+     "Draught fwd/aft (m)",
+     "Comment"
+    ],
+    [
+     "End of sea passage",
+     "02:00",
+     "",
+     "Agent attended"
+    ],
+    [
+     "Anchored at roads",
+     "03:10",
+     "",
+     "Pilot station ten miles off"
+    ],
+    [
+     "Anchor aweigh",
+     "03:36",
+     "11.4 / 9.8",
+     ""
+    ],
+    [
+     "Pilot boarded",
+     "04:15",
+     "",
+     "Agent attended"
+    ],
+    [
+     "Tugs made fast",
+     "05:16",
+     "",
+     "Pilot station ten miles off"
+    ],
+    [
+     "Berthed, all fast",
+     "06:44",
+     "10.8 / 11.1",
+     "Agent attended"
+    ],
+    [
+     "Formalities",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Gangway rigged",
+     "07:24",
+     "",
+     ""
+    ],
+    [
+     "Port health boarded",
+     "09:02",
+     "",
+     "Waited for the berth to clear after the previous ship had sailed from the quay"
+    ],
+    [
+     "Customs clearance",
+     "09:39",
+     "",
+     "Agent attended"
+    ],
+    [
+     "Cargo surveyor on board",
+     "10:07",
+     "",
+     "Pilot station ten miles off"
+    ],
+    [
+     "Ready for cargo operations",
+     "10:59",
+     "",
+     "Two tugs, bow and stern"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Fuel on board at arrival",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Fuel grade",
+     "On board (metric tons)"
+    ],
+    [
+     "VLSFO 0.50%",
+     "260.8"
+    ],
+    [
+     "LSFO 0.5%",
+     "194.3"
+    ],
+    [
+     "ULSFO 0.10%",
+     "383.1"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Checks completed",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Pre-arrival security declaration sent to the port facility.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Ballast water report",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " handed to the inspector.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Garbage and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "sludge declaration",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " passed to the agent.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Crew list and stores list delivered to ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "immigration",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Gangway watch posted with the ISPS access log.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Remarks",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "A fire and boat drill was carried out at 1245 LT. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "All crew mustered within 5 minutes",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", and the lifeboat engines were started and run for five minutes.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The auxiliary boiler was in use for 10 hours for fuel heating. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Cylinder oil consumption",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " remains in line with the feed-rate recommendation.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Rolling reached 18 degrees during the night; ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "cargo lashings were inspected",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " at 0600 LT with no slack found.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Passage conditions were ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "cloudy",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " with the wind SSW 3 Beaufort. ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Speed was not affected",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", and the engine log shows steady parameters throughout the watch.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Caldwell Spirit",
+  "imo_number": "9772319",
+  "report_date": "2026-11-17",
+  "voyage_number": "22-246",
+  "distance_nm": 3633.2,
+  "average_speed_kn": 13.0,
+  "fuel_rob": {
+   "VLSFO 0.50%": 260.8,
+   "LSFO 0.5%": 194.3,
+   "ULSFO 0.10%": 383.1
+  }
+ }
+}
