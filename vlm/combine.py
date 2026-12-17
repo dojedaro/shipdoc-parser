@@ -16,15 +16,15 @@ from pathlib import Path
 from typing import Any
 
 from shipdoc import parse
-from shipdoc.fields import parse_date, valid_imo
+from shipdoc.fields import GRADES, parse_date, valid_imo
 
 ROOT = Path(__file__).parents[1]
 sys.path.insert(0, str(ROOT / "eval"))
 from score import score_fields
 
-
-def squash(text: str) -> str:
-    return re.sub(r"[\s.,]+", "", text).casefold()
+# On the development documents the model's additions were right 14 of 14 times for these fields,
+# and mostly wrong for ports, positions, speed and distance, where other values look alike.
+TRUSTED = ("vessel_name", "voyage_number", "report_date", "imo_number", "fuel_rob")
 
 
 def printed(value: str, text: str) -> bool:
@@ -46,28 +46,33 @@ def dates(text: str) -> set[str]:
 
 def acceptable(name: str, value: Any, text: str) -> bool:
     if name == "fuel_rob":
-        return isinstance(value, dict)
-    if name in ("distance_nm", "average_speed_kn"):
-        limit = 20000 if name == "distance_nm" else 30
-        return isinstance(value, int | float) and 0 < value <= limit and number_printed(value, text)
+        return isinstance(value, dict) and bool(re.search(r"(?i)\brob\b|remain|on board", text))
     value = str(value)
     if name == "imo_number":
         return bool(re.fullmatch(r"\d{7}", value)) and valid_imo(value) and printed(value, text)
     if name == "report_date":
         return value in dates(text)
-    if name in ("latitude", "longitude"):
-        return bool(re.search(r"\d", value)) and squash(value) in squash(text)
     return len(value) <= 60 and printed(value, text)
+
+
+def fuel(value: dict[str, Any], text: str) -> dict[str, float]:
+    """Known grades only, named as printed: "VLSFO" becomes "VLSFO 0.50%" if the page says so."""
+    out = {}
+    for grade, amount in value.items():
+        if re.fullmatch(GRADES, grade, re.I) and printed(grade, text) and number_printed(amount, text):
+            full = re.search(rf"(?i)(?<!\w){re.escape(grade)}(?: ?\d(?:\.\d+)?%S?)?", text)
+            out[full[0] if full else grade] = amount
+    return out
 
 
 def combine(rules: dict[str, Any], model: dict[str, Any], markdown: str) -> dict[str, Any]:
     text = re.sub(r"[*\\#|]+", " ", markdown)
     out = dict(rules)
     for name, value in model.items():
-        if name in rules or not acceptable(name, value, text):
+        if name in rules or name not in TRUSTED or not acceptable(name, value, text):
             continue
         if name == "fuel_rob":
-            value = {g: v for g, v in value.items() if number_printed(v, text) and printed(g, text)}
+            value = fuel(value, text)
             if not value:
                 continue
         out[name] = value

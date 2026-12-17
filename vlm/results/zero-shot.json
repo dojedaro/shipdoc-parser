@@ -1,0 +1,1617 @@
+{
+ "name": "zero-shot",
+ "model": "Qwen/Qwen2-VL-2B-Instruct",
+ "adapter": false,
+ "minutes": 14.0,
+ "summary": {
+  "heldout/doc.pdf": {
+   "documents": 24,
+   "correct": 117,
+   "extracted": 264,
+   "expected": 158,
+   "precision": 0.443,
+   "recall": 0.741,
+   "f1": 0.555,
+   "unreadable_replies": 2
+  },
+  "heldout/scan.pdf": {
+   "documents": 8,
+   "correct": 29,
+   "extracted": 93,
+   "expected": 49,
+   "precision": 0.312,
+   "recall": 0.592,
+   "f1": 0.408,
+   "unreadable_replies": 1
+  },
+  "test2/doc.pdf": {
+   "documents": 16,
+   "correct": 59,
+   "extracted": 165,
+   "expected": 99,
+   "precision": 0.358,
+   "recall": 0.596,
+   "f1": 0.447,
+   "unreadable_replies": 5
+  },
+  "test2/scan.pdf": {
+   "documents": 6,
+   "correct": 19,
+   "extracted": 65,
+   "expected": 31,
+   "precision": 0.292,
+   "recall": 0.613,
+   "f1": 0.396,
+   "unreadable_replies": 1
+  },
+  "all": {
+   "documents": 54,
+   "correct": 224,
+   "extracted": 587,
+   "expected": 337,
+   "precision": 0.382,
+   "recall": 0.665,
+   "f1": 0.485,
+   "unreadable_replies": 9
+  }
+ },
+ "documents": [
+  {
+   "split": "heldout",
+   "id": "arrdep-01",
+   "file": "doc.pdf",
+   "counts": [
+    10,
+    13,
+    11
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Brannoch Pride",
+    "imo_number": "8560458",
+    "voyage_number": "71B",
+    "report_date": "28-OCT-2026",
+    "port_of_loading": "Colombo, Sri Lanka",
+    "port_of_discharge": "Incheon, South Korea",
+    "latitude": "1609.7",
+    "longitude": "13.1",
+    "distance_nm": 1609.7,
+    "average_speed_kn": 13.1,
+    "fuel_rob": {
+     "VLSFO": 167.0,
+     "MGO": 708.5,
+     "MDO": 270.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Brannoch Pride\",\n  \"imo_number\": \"8560458\",\n  \"voyage_number\": \"71B\",\n  \"report_date\": \"28-OCT-2026\",\n  \"port_of_loading\": \"Colombo, Sri Lanka\",\n  \"port_of_discharge\": \"Incheon, South Korea\",\n  \"latitude\": \"1609.7\",\n  \"longitude\": \"13.1\",\n  \"distance_nm\": 1609.7,\n  \"average_speed_kn\": 13.1,\n  \"fuel_rob\": {\n    \"VLSFO\": 167.0,\n    \"MGO\": 708.5,\n    \"MDO\": 270.0\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Ostrander Lines GmbH\",\n  \"imo_number\": \"A string\",\n  \"voyage_number\": \"A string\",\n  \"report_date\": \"YYYY-MM-DD\",\n  \"port_of_loading\": \"A string\",\n  \"port_of_discharge\": \"A string\",\n  \"latitude\": \"A string\",\n  \"longitude\": \"A string\",\n  \"distance_nm\": \"A number\",\n  \"average_speed_kn\": \"A number\",\n  \"fuel_rob\": {\n    \"fuel_grade\": \"A string\",\n    \"remaining\": \"A number\"\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "arrdep-02",
+   "file": "doc.pdf",
+   "counts": [
+    8,
+    12,
+    10
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Kestrel Meridian",
+    "imo_number": "9763368",
+    "voyage_number": "V-0236",
+    "report_date": "December 20, 2026",
+    "port_of_loading": "Jebel Ali, UAE",
+    "port_of_discharge": "Jebel Ali, UAE",
+    "latitude": "19.784",
+    "longitude": "0.000",
+    "distance_nm": 1978.4,
+    "average_speed_kn": 10.7,
+    "fuel_rob": {
+     "IFO 380": 614.5,
+     "VLSFO": 784.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Kestrel Meridian\",\n  \"imo_number\": \"9763368\",\n  \"voyage_number\": \"V-0236\",\n  \"report_date\": \"December 20, 2026\",\n  \"port_of_loading\": \"Jebel Ali, UAE\",\n  \"port_of_discharge\": \"Jebel Ali, UAE\",\n  \"latitude\": \"19.784\",\n  \"longitude\": \"0.000\",\n  \"distance_nm\": 1978.4,\n  \"average_speed_kn\": 10.7,\n  \"fuel_rob\": {\n    \"IFO 380\": 614.5,\n    \"VLSFO\": 784.0\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "arrdep-02",
+   "file": "scan.pdf",
+   "counts": [
+    7,
+    12,
+    10
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "The Kestrel Meridian",
+    "imo_number": "9763368",
+    "voyage_number": "V-0236",
+    "report_date": "December 20, 2026",
+    "port_of_loading": "Jebel Ali, UAE",
+    "port_of_discharge": "Jebel Ali, UAE",
+    "latitude": "1978.4",
+    "longitude": "10.7",
+    "distance_nm": 1978.4,
+    "average_speed_kn": 10.7,
+    "fuel_rob": {
+     "IFO 380": 614.5,
+     "VLSFO": 784.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"The Kestrel Meridian\",\n  \"imo_number\": \"9763368\",\n  \"voyage_number\": \"V-0236\",\n  \"report_date\": \"December 20, 2026\",\n  \"port_of_loading\": \"Jebel Ali, UAE\",\n  \"port_of_discharge\": \"Jebel Ali, UAE\",\n  \"latitude\": \"1978.4\",\n  \"longitude\": \"10.7\",\n  \"distance_nm\": 1978.4,\n  \"average_speed_kn\": 10.7,\n  \"fuel_rob\": {\n    \"IFO 380\": 614.5,\n    \"VLSFO\": 784.0\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "arrdep-03",
+   "file": "doc.pdf",
+   "counts": [
+    10,
+    13,
+    11
+   ],
+   "unreadable": 1,
+   "fields": {
+    "vessel_name": "Valdrin Express",
+    "imo_number": "8079306",
+    "voyage_number": "031/26",
+    "report_date": "16 Oct 2026",
+    "port_of_loading": "Rotterdam, Netherlands",
+    "port_of_discharge": "Mombasa, Kenya",
+    "latitude": "3.45",
+    "longitude": "36.82",
+    "distance_nm": 2836.2,
+    "average_speed_kn": 12.0,
+    "fuel_rob": {
+     "ULSFO": 497.4,
+     "LSFO 0.5%S": 732.1,
+     "ULSMGO": 104.4
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Valdrin Express\",\n  \"imo_number\": \"8079306\",\n  \"voyage_number\": \"031/26\",\n  \"report_date\": \"16 Oct 2026\",\n  \"port_of_loading\": \"Rotterdam, Netherlands\",\n  \"port_of_discharge\": \"Mombasa, Kenya\",\n  \"latitude\": \"3.45\",\n  \"longitude\": \"36.82\",\n  \"distance_nm\": 2836.2,\n  \"average_speed_kn\": 12.0,\n  \"fuel_rob\": {\n    \"ULSFO\": 497.4,\n    \"LSFO 0.5%S\": 732.1,\n    \"ULSMGO\": 104.4\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Kaldera Navigation Co.\",\n  \"imo_number\": \"12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "bol-01",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    10,
+    6
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Lyra Fenwick",
+    "imo_number": "9535589",
+    "voyage_number": "2624W",
+    "report_date": "24 Dec 2026",
+    "port_of_loading": "Ulsan",
+    "port_of_discharge": "Gdansk",
+    "latitude": "37.50",
+    "longitude": "13.20",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Lyra Fenwick\",\n  \"imo_number\": \"9535589\",\n  \"voyage_number\": \"2624W\",\n  \"report_date\": \"24 Dec 2026\",\n  \"port_of_loading\": \"Ulsan\",\n  \"port_of_discharge\": \"Gdansk\",\n  \"latitude\": \"37.50\",\n  \"longitude\": \"13.20\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15.0\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "bol-01",
+   "file": "scan.pdf",
+   "counts": [
+    3,
+    10,
+    6
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Lyra Fenwick",
+    "imo_number": "9535589",
+    "voyage_number": "2624W",
+    "report_date": "24 Dec 2026",
+    "port_of_loading": "Ulsan",
+    "port_of_discharge": "Gdansk",
+    "latitude": "37.50",
+    "longitude": "13.20",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Lyra Fenwick\",\n  \"imo_number\": \"9535589\",\n  \"voyage_number\": \"2624W\",\n  \"report_date\": \"24 Dec 2026\",\n  \"port_of_loading\": \"Ulsan\",\n  \"port_of_discharge\": \"Gdansk\",\n  \"latitude\": \"37.50\",\n  \"longitude\": \"13.20\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15.0\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "bol-02",
+   "file": "doc.pdf",
+   "counts": [
+    4,
+    11,
+    6
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Corbin Star",
+    "imo_number": "9252606",
+    "voyage_number": "2642S",
+    "report_date": "2026-10-23",
+    "port_of_loading": "Newcastle",
+    "port_of_discharge": "Houston",
+    "latitude": "30.0000",
+    "longitude": "150.0000",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining": 1000.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Corbin Star\",\n  \"imo_number\": \"9252606\",\n  \"voyage_number\": \"2642S\",\n  \"report_date\": \"2026-10-23\",\n  \"port_of_loading\": \"Newcastle\",\n  \"port_of_discharge\": \"Houston\",\n  \"latitude\": \"30.0000\",\n  \"longitude\": \"150.0000\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15.0\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Atlas-Rowe Chartering\",\n  \"imo_number\": \"A123456789\",\n  \"voyage_number\": \"12345\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"New York\",\n  \"port_of_discharge\": \"New York\",\n  \"latitude\": \"40.7128\",\n  \"longitude\": \"74.0000\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 20,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "bol-03",
+   "file": "doc.pdf",
+   "counts": [
+    6,
+    11,
+    6
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Marisol Reach",
+    "imo_number": "8253641",
+    "voyage_number": "2609E",
+    "report_date": "2026-12-27",
+    "port_of_loading": "Dalian, China",
+    "port_of_discharge": "Busan, South Korea",
+    "latitude": "36.88888888888888",
+    "longitude": "123.44444444444444",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining": 10.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Marisol Reach\",\n  \"imo_number\": \"8253641\",\n  \"voyage_number\": \"2609E\",\n  \"report_date\": \"2026-12-27\",\n  \"port_of_loading\": \"Dalian, China\",\n  \"port_of_discharge\": \"Busan, South Korea\",\n  \"latitude\": \"36.88888888888888\",\n  \"longitude\": \"123.44444444444444\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 10\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Himalaya\",\n  \"imo_number\": \"A123456789\",\n  \"voyage_number\": \"12345\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"Antwerp\",\n  \"port_of_discharge\": \"Antwerp\",\n  \"latitude\": \"50.000000\",\n  \"longitude\": \"0.000000\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 20.00,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"remaining\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "bunker-01",
+   "file": "doc.pdf",
+   "counts": [
+    2,
+    13,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "SOLMARA BAY",
+    "imo_number": "9787390",
+    "voyage_number": "22.09.2026",
+    "report_date": "22.09.2026",
+    "port_of_loading": "Algeciras, Spain",
+    "port_of_discharge": "Gannet Bunker II",
+    "latitude": "36.85",
+    "longitude": "14.00",
+    "distance_nm": 1200.0,
+    "average_speed_kn": 12.0,
+    "fuel_rob": {
+     "ulsmgo": 727.63,
+     "lsfo": 295.86,
+     "vlsfo": 808.41
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"SOLMARA BAY\",\n  \"imo_number\": \"9787390\",\n  \"voyage_number\": \"22.09.2026\",\n  \"report_date\": \"22.09.2026\",\n  \"port_of_loading\": \"Algeciras, Spain\",\n  \"port_of_discharge\": \"Gannet Bunker II\",\n  \"latitude\": \"36.85\",\n  \"longitude\": \"14.00\",\n  \"distance_nm\": 1200,\n  \"average_speed_kn\": 12,\n  \"fuel_rob\": {\n    \"ulsmgo\": 727.63,\n    \"lsfo\": 295.86,\n    \"vlsfo\": 808.41\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "bunker-01",
+   "file": "scan.pdf",
+   "counts": [
+    3,
+    13,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "SOLMARA BAY",
+    "imo_number": "9787390",
+    "voyage_number": "22.09.2026",
+    "report_date": "2026-09-22",
+    "port_of_loading": "Algeciras, Spain",
+    "port_of_discharge": "Gannet Bunker II",
+    "latitude": "34.85",
+    "longitude": "14.00",
+    "distance_nm": 1831.9,
+    "average_speed_kn": 12.0,
+    "fuel_rob": {
+     "ulsmgo": 727.63,
+     "lsfo": 295.86,
+     "vlsfo": 808.41
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"SOLMARA BAY\",\n  \"imo_number\": \"9787390\",\n  \"voyage_number\": \"22.09.2026\",\n  \"report_date\": \"2026-09-22\",\n  \"port_of_loading\": \"Algeciras, Spain\",\n  \"port_of_discharge\": \"Gannet Bunker II\",\n  \"latitude\": \"34.85\",\n  \"longitude\": \"14.00\",\n  \"distance_nm\": 1831.90,\n  \"average_speed_kn\": 12.0,\n  \"fuel_rob\": {\n    \"ulsmgo\": 727.63,\n    \"lsfo\": 295.86,\n    \"vlsfo\": 808.41\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "bunker-02",
+   "file": "doc.pdf",
+   "counts": [
+    2,
+    12,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Hollis Tern",
+    "imo_number": "9730660",
+    "voyage_number": "BDN-48013",
+    "report_date": "Sep 17, 2026",
+    "port_of_loading": "Tubarao, Brazil",
+    "port_of_discharge": "Tubarao, Brazil",
+    "latitude": "0000",
+    "longitude": "0000",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0,
+    "fuel_rob": {
+     "HFO 380 cSt": 433.299,
+     "LSFO": 721.334
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Hollis Tern\",\n  \"imo_number\": \"9730660\",\n  \"voyage_number\": \"BDN-48013\",\n  \"report_date\": \"Sep 17, 2026\",\n  \"port_of_loading\": \"Tubarao, Brazil\",\n  \"port_of_discharge\": \"Tubarao, Brazil\",\n  \"latitude\": \"0000\",\n  \"longitude\": \"0000\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {\n    \"HFO 380 cSt\": 433.299,\n    \"LSFO\": 721.334\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "bunker-03",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    13,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Aurelian Quest",
+    "imo_number": "8331998",
+    "voyage_number": "BDN-91293",
+    "report_date": "2026-09-14",
+    "port_of_loading": "Newcastle, Australia",
+    "port_of_discharge": "Newcastle, Australia",
+    "latitude": "33.75",
+    "longitude": "151.25",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 12.0,
+    "fuel_rob": {
+     "LSFO 0.5%": 679.23,
+     "MDO": 306.0,
+     "ULSFO": 639.86
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Aurelian Quest\",\n  \"imo_number\": \"8331998\",\n  \"voyage_number\": \"BDN-91293\",\n  \"report_date\": \"2026-09-14\",\n  \"port_of_loading\": \"Newcastle, Australia\",\n  \"port_of_discharge\": \"Newcastle, Australia\",\n  \"latitude\": \"33.75\",\n  \"longitude\": \"151.25\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 12,\n  \"fuel_rob\": {\n    \"LSFO 0.5%\": 679.23,\n    \"MDO\": 306.00,\n    \"ULSFO\": 639.86\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "cprecap-01",
+   "file": "doc.pdf",
+   "counts": [
+    4,
+    10,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Wren Harbour",
+    "imo_number": "9711896",
+    "voyage_number": "16 Oct 2026",
+    "report_date": "16 Oct 2026",
+    "port_of_loading": "Mombasa, Kenya",
+    "port_of_discharge": "Piraeus, Greece",
+    "latitude": "0000",
+    "longitude": "0000",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Wren Harbour\",\n  \"imo_number\": \"9711896\",\n  \"voyage_number\": \"16 Oct 2026\",\n  \"report_date\": \"16 Oct 2026\",\n  \"port_of_loading\": \"Mombasa, Kenya\",\n  \"port_of_discharge\": \"Piraeus, Greece\",\n  \"latitude\": \"0000\",\n  \"longitude\": \"0000\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Teschen Trading Co.\",\n  \"imo_number\": \"A123456789\",\n  \"voyage_number\": \"12345\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"New York\",\n  \"port_of_discharge\": \"New York\",\n  \"latitude\": \"40.7128\",\n  \"longitude\": \"74.0001\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 20.0\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "cprecap-02",
+   "file": "doc.pdf",
+   "counts": [
+    4,
+    11,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Odalys Bay",
+    "imo_number": "8204341",
+    "voyage_number": "17/09/2026",
+    "report_date": "17/09/2026",
+    "port_of_loading": "Durban, South Africa",
+    "port_of_discharge": "Dalian, China",
+    "latitude": "27.12",
+    "longitude": "122.22",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining": 100.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Odalys Bay\",\n  \"imo_number\": \"8204341\",\n  \"voyage_number\": \"17/09/2026\",\n  \"report_date\": \"17/09/2026\",\n  \"port_of_loading\": \"Durban, South Africa\",\n  \"port_of_discharge\": \"Dalian, China\",\n  \"latitude\": \"27.12\",\n  \"longitude\": \"122.22\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 20,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 100\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "cprecap-02",
+   "file": "scan.pdf",
+   "counts": [
+    5,
+    11,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Odalys Bay",
+    "imo_number": "8204341",
+    "voyage_number": "17-09-2026",
+    "report_date": "2026-09-17",
+    "port_of_loading": "Durban, South Africa",
+    "port_of_discharge": "Dalian, China",
+    "latitude": "23.45",
+    "longitude": "113.23",
+    "distance_nm": 1200.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining_tonnes": 1000.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Odalys Bay\",\n  \"imo_number\": \"8204341\",\n  \"voyage_number\": \"17-09-2026\",\n  \"report_date\": \"2026-09-17\",\n  \"port_of_loading\": \"Durban, South Africa\",\n  \"port_of_discharge\": \"Dalian, China\",\n  \"latitude\": \"23.45\",\n  \"longitude\": \"113.23\",\n  \"distance_nm\": 1200,\n  \"average_speed_kn\": 15.0\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 20.5,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining_tonnes\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "manifest-01",
+   "file": "doc.pdf",
+   "counts": [
+    5,
+    11,
+    6
+   ],
+   "unreadable": 1,
+   "fields": {
+    "vessel_name": "Sorrel Passage",
+    "imo_number": "8351716",
+    "voyage_number": "V-0078",
+    "report_date": "22.11.2026",
+    "port_of_loading": "Rotterdam, Netherlands",
+    "port_of_discharge": "Port Hedland, Australia",
+    "latitude": "51.5151",
+    "longitude": "10.0000",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining": 12345.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Sorrel Passage\",\n  \"imo_number\": \"8351716\",\n  \"voyage_number\": \"V-0078\",\n  \"report_date\": \"22.11.2026\",\n  \"port_of_loading\": \"Rotterdam, Netherlands\",\n  \"port_of_discharge\": \"Port Hedland, Australia\",\n  \"latitude\": \"51.5151\",\n  \"longitude\": \"10.0000\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15.0\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Saltmarsh & Pike Ltd\",\n  \"imo_number\": \"A1234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456",
+    "```json\n{\n  \"vessel_name\": \"Saltmarsh & Pike Ltd\",\n  \"imo_number\": \"1234567890\",\n  \"voyage_number\": \"1234567890\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"New York\",\n  \"port_of_discharge\": \"New York\",\n  \"latitude\": \"40.7128\",\n  \"longitude\": \"74.0060\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 23.45,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 12345\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "manifest-02",
+   "file": "doc.pdf",
+   "counts": [
+    4,
+    11,
+    6
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Dunmore Grace",
+    "imo_number": "8855425",
+    "voyage_number": "Voyage Number",
+    "report_date": "Oct 28, 2026",
+    "port_of_loading": "Pohang, South Korea",
+    "port_of_discharge": "Busan, South Korea",
+    "latitude": "35.0000",
+    "longitude": "130.0000",
+    "distance_nm": 10000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining": 1000.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Dunmore Grace\",\n  \"imo_number\": \"8855425\",\n  \"voyage\": \"2643N\",\n  \"report_date\": \"Oct 28, 2026\",\n  \"port_of_loading\": \"Pohang, South Korea\",\n  \"port_of_discharge\": \"Busan, South Korea\",\n  \"latitude\": \"35.0000\",\n  \"longitude\": \"130.0000\",\n  \"distance_nm\": 10000,\n  \"average_speed_kn\": 15.0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"remaining\": 1000\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"YYYY-MM-DD\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 23.45,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "manifest-02",
+   "file": "scan.pdf",
+   "counts": [
+    0,
+    11,
+    6
+   ],
+   "unreadable": 1,
+   "fields": {
+    "vessel_name": "Vessel Name",
+    "imo_number": "IMO Number",
+    "voyage_number": "Voyage Number",
+    "report_date": "YYYY-MM-DD",
+    "port_of_loading": "Port of Loading",
+    "port_of_discharge": "Port of Discharge",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "distance_nm": 12345.6,
+    "average_speed_kn": 20.5,
+    "fuel_rob": {
+     "remaining": 1000.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Dunmore Grace\",\n  \"imo_number\": \"8855425\",\n  \"voyage\": \"2643N\",\n  \"date\": \"Oct 28, 2026\",\n  \"port_of_loading\": \"Pohang, South Korea\",\n  \"port_of_discharge\": \"Busan, South Korea\",\n  \"consignees\": [\n    {\n      \"b/l no\": \"MNF2662656\",\n      \"shipper\": \"Kyle & Marsh Metals\",\n      \"consignee\": \"Westerly Retail Group\",\n      \"description of goods\": \"Automotive parts in cartons\",\n      \"pkg\": \"544\",\n      \"gross weight\": \"34100\"\n    },\n    {\n      \"b/l no\": \"MNF2669747\",\n      \"shipper\": \"Ngoci Agro Trading\",\n      \"consignee\": \"Bluewater Imports Inc.\",\n      \"description of goods\": \"Coiled wire rod\",\n      \"pkg\": \"559\",\n      \"gross weight\": \"16380\"\n    },\n    {\n      \"b/l no\": \"MNF2662101\",\n      \"shipper\": \"Orvane Foods Ltd\",\n      \"consignee\": \"Kovac & Daughters Ltd\",\n      \"description of goods\": \"Packaged lubricants (IMDG Class 3)\",\n      \"pkg\": \"26\",\n      \"gross weight\": \"52880\"\n    },\n    {\n      \"b/l no\": \"MNF2670606\",\n      \"shipper\": \"Orvane Foods Ltd\",\n      \"consignee\": \"Eastgate Builders Merchants\",\n      \"description of goods\": \"Wheat in bulk\",\n      \"pkg\": \"29",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"YYYY-MM-DD\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": 12345.6,\n  \"average_speed_kn\": 20.5,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 1000.0\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "noon-01",
+   "file": "doc.pdf",
+   "counts": [
+    6,
+    10,
+    11
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Calder Venture",
+    "imo_number": "8857083",
+    "voyage_number": "SGP-26-36",
+    "report_date": "15 Nov 2026",
+    "latitude": "52°34.5'N",
+    "longitude": "122°50.5'E",
+    "distance_nm": 286.2,
+    "fuel_rob": {
+     "ULSFO": 24.0,
+     "MGO": 32.8,
+     "HSFO": 29.9
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Calder Venture\",\n  \"imo_number\": \"8857083\",\n  \"voyage_number\": \"SGP-26-36\",\n  \"report_date\": \"15 Nov 2026\",\n  \"latitude\": \"52°34.5'N\",\n  \"longitude\": \"122°50.5'E\",\n  \"distance_nm\": 286.2,\n  \"average_speed\": 11.5,\n  \"fuel_rob\": {\n    \"ULSFO\": 24.0,\n    \"MGO\": 32.8,\n    \"HSFO\": 29.9\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "noon-02",
+   "file": "doc.pdf",
+   "counts": [
+    12,
+    13,
+    13
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "MISTRAL HARBOUR",
+    "imo_number": "8952895",
+    "voyage_number": "86A",
+    "report_date": "December 18, 2026",
+    "port_of_loading": "Yokohama, Japan",
+    "port_of_discharge": "Houston, USA",
+    "latitude": "06-44.2S",
+    "longitude": "130-53.3E",
+    "distance_nm": 263.6,
+    "average_speed_kn": 11.5,
+    "fuel_rob": {
+     "ULSMGO": 391.7,
+     "HSFO": 741.5,
+     "IFO 380": 161.1
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"MISTRAL HARBOUR\",\n  \"imo_number\": \"8952895\",\n  \"voyage_number\": \"86A\",\n  \"report_date\": \"December 18, 2026\",\n  \"port_of_loading\": \"Yokohama, Japan\",\n  \"port_of_discharge\": \"Houston, USA\",\n  \"latitude\": \"06-44.2S\",\n  \"longitude\": \"130-53.3E\",\n  \"distance_nm\": 263.6,\n  \"average_speed_kn\": 11.5,\n  \"fuel_rob\": {\n    \"ULSMGO\": 391.7,\n    \"HSFO\": 741.5,\n    \"IFO 380\": 161.1\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "noon-03",
+   "file": "doc.pdf",
+   "counts": [
+    5,
+    13,
+    11
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Orvane Spirit",
+    "imo_number": "9319167",
+    "voyage_number": "2026-09-20",
+    "report_date": "2026-09-20",
+    "port_of_loading": "Quillon",
+    "port_of_discharge": "Quillon",
+    "latitude": "41°33′24″N",
+    "longitude": "106°55′54″W",
+    "distance_nm": 222.9,
+    "average_speed_kn": 12.9,
+    "fuel_rob": {
+     "MGO": 928900.0,
+     "ULSMGO": 619300.0,
+     "LSFO": 483600.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Orvane Spirit\",\n  \"imo_number\": \"9319167\",\n  \"voyage_number\": \"2026-09-20\",\n  \"report_date\": \"2026-09-20\",\n  \"port_of_loading\": \"Quillon\",\n  \"port_of_discharge\": \"Quillon\",\n  \"latitude\": \"41°33′24″N\",\n  \"longitude\": \"106°55′54″W\",\n  \"distance_nm\": 222.9,\n  \"average_speed_kn\": 12.9,\n  \"fuel_rob\": {\n    \"MGO\": 928900,\n    \"ULSMGO\": 619300,\n    \"LSFO\": 483600\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "noon-03",
+   "file": "scan.pdf",
+   "counts": [
+    6,
+    13,
+    11
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Orvane Spirit",
+    "imo_number": "9319167",
+    "voyage_number": "V-0456",
+    "report_date": "2026-09-20",
+    "port_of_loading": "Quillon",
+    "port_of_discharge": "Quillon",
+    "latitude": "41°33′24″N",
+    "longitude": "106°55′54″W",
+    "distance_nm": 222.9,
+    "average_speed_kn": 12.9,
+    "fuel_rob": {
+     "MGO": 928900.0,
+     "ULSMGO": 619300.0,
+     "LSFO": 483600.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Orvane Spirit\",\n  \"imo_number\": \"9319167\",\n  \"voyage_number\": \"V-0456\",\n  \"report_date\": \"2026-09-20\",\n  \"port_of_loading\": \"Quillon\",\n  \"port_of_discharge\": \"Quillon\",\n  \"latitude\": \"41°33′24″N\",\n  \"longitude\": \"106°55′54″W\",\n  \"distance_nm\": 222.9,\n  \"average_speed_kn\": 12.9,\n  \"fuel_rob\": {\n    \"MGO\": 928900,\n    \"ULSMGO\": 619300,\n    \"LSFO\": 483600\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "noon-04",
+   "file": "doc.pdf",
+   "counts": [
+    8,
+    13,
+    11
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Tessaly Dawn",
+    "imo_number": "8336508",
+    "voyage_number": "2646W",
+    "report_date": "2026-11-15",
+    "port_of_loading": "Harrowgate",
+    "port_of_discharge": "Harrowgate",
+    "latitude": "40.2767° S",
+    "longitude": "161.1733° W",
+    "distance_nm": 194.3,
+    "average_speed_kn": 11.7,
+    "fuel_rob": {
+     "MGO": 2.253,
+     "ULSFO": 30.627,
+     "LSMGO": 16.23
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Tessaly Dawn\",\n  \"imo_number\": \"8336508\",\n  \"voyage_number\": \"2646W\",\n  \"report_date\": \"2026-11-15\",\n  \"latitude\": \"40.2767° S\",\n  \"longitude\": \"161.1733° W\",\n  \"distance_nm\": 194.3,\n  \"average_speed_kn\": 11.7,\n  \"fuel_rob\": {\n    \"MGO\": 2.253,\n    \"ULSFO\": 30.627,\n    \"LSMGO\": 16.230\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Harrowgate Tankers Pte Ltd\",\n  \"imo_number\": \"201200000000000\",\n  \"voyage_number\": \"20220101\",\n  \"report_date\": \"2022-01-01\",\n  \"port_of_loading\": \"Harrowgate\",\n  \"port_of_discharge\": \"Harrowgate\",\n  \"latitude\": \"53.45\",\n  \"longitude\": \"0.00\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 12.3,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Low Sulphur\",\n    \"fuel_quantity\": 10.0\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "nor-01",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    9,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "M/V Thessaly Crown",
+    "imo_number": "8980177",
+    "voyage_number": "SGP-26-60",
+    "report_date": "October 24, 2026",
+    "port_of_loading": "Houston, USA",
+    "latitude": "2240 hours",
+    "longitude": "Houston, USA",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"M/V Thessaly Crown\",\n  \"imo_number\": \"8980177\",\n  \"voyage_number\": \"SGP-26-60\",\n  \"report_date\": \"October 24, 2026\",\n  \"port_of_loading\": \"Houston, USA\",\n  \"latitude\": \"2240 hours\",\n  \"longitude\": \"Houston, USA\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {}\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "nor-02",
+   "file": "doc.pdf",
+   "counts": [
+    4,
+    9,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "MV Ambrose Falcon",
+    "imo_number": "9258478",
+    "voyage_number": "014/26",
+    "report_date": "27th December 2026",
+    "port_of_loading": "Santos, Brazil",
+    "latitude": "0",
+    "longitude": "0",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"MV Ambrose Falcon\",\n  \"imo_number\": \"9258478\",\n  \"voyage_number\": \"014/26\",\n  \"report_date\": \"27th December 2026\",\n  \"port_of_loading\": \"Santos, Brazil\",\n  \"latitude\": \"0\",\n  \"longitude\": \"0\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {}\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "psc-01",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    11,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Kelvin Horizon",
+    "imo_number": "9419266",
+    "voyage_number": "1234567890",
+    "report_date": "2026-12-26",
+    "port_of_loading": "Algeciras",
+    "port_of_discharge": "Algeciras",
+    "latitude": "34.5000",
+    "longitude": "13.7000",
+    "distance_nm": 12345.0,
+    "average_speed_kn": 23.45,
+    "fuel_rob": {
+     "remaining": 1000.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Kelvin Horizon\",\n  \"imo_number\": \"9419266\",\n  \"voyage_number\": \"1234567890\",\n  \"report_date\": \"2026-12-26\",\n  \"port_of_loading\": \"Algeciras\",\n  \"port_of_discharge\": \"Algeciras\",\n  \"latitude\": \"34.5000\",\n  \"longitude\": \"13.7000\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 23.45\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 20.5,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "psc-01",
+   "file": "scan.pdf",
+   "counts": [
+    2,
+    11,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Kelvin Horizon",
+    "imo_number": "9419266",
+    "voyage_number": "1234567890",
+    "report_date": "2023-12-26",
+    "port_of_loading": "Algeciras",
+    "port_of_discharge": "Algeciras",
+    "latitude": "34.5000",
+    "longitude": "13.7000",
+    "distance_nm": 12345.0,
+    "average_speed_kn": 23.45,
+    "fuel_rob": {
+     "remaining": 1000.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Kelvin Horizon\",\n  \"imo_number\": \"9419266\",\n  \"voyage_number\": \"1234567890\",\n  \"report_date\": \"2023-12-26\",\n  \"port_of_loading\": \"Algeciras\",\n  \"port_of_discharge\": \"Algeciras\",\n  \"latitude\": \"34.5000\",\n  \"longitude\": \"13.7000\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 23.45\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 20.5,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "sludge-01",
+   "file": "doc.pdf",
+   "counts": [
+    2,
+    3,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Vesper Anchorage",
+    "imo_number": "9671929",
+    "report_date": "27th November 2026"
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Vesper Anchorage\",\n  \"imo_number\": \"9671929\",\n  \"voyage_number\": \"\",\n  \"report_date\": \"27th November 2026\",\n  \"port_of_loading\": \"\",\n  \"port_of_discharge\": \"\",\n  \"latitude\": \"\",\n  \"longitude\": \"\",\n  \"distance_nm\": \"\",\n  \"average_speed_kn\": \"\"\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "sof-01",
+   "file": "doc.pdf",
+   "counts": [
+    4,
+    11,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Pelham Crest",
+    "imo_number": "9164964",
+    "voyage_number": "2631N",
+    "report_date": "November 15, 2026",
+    "port_of_loading": "Tubarao, Brazil",
+    "port_of_discharge": "Tubarao, Brazil",
+    "latitude": "0000",
+    "longitude": "0000",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0,
+    "fuel_rob": {
+     "remaining": 12345.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Pelham Crest\",\n  \"imo_number\": \"9164964\",\n  \"voyage_number\": \"2631N\",\n  \"report_date\": \"November 15, 2026\",\n  \"port_of_loading\": \"Tubarao, Brazil\",\n  \"port_of_discharge\": \"Tubarao, Brazil\",\n  \"latitude\": \"0000\",\n  \"longitude\": \"0000\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {}\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Sundar Coast Shipping\",\n  \"imo_number\": \"1234567890\",\n  \"voyage_number\": \"1234567890\",\n  \"report_date\": \"2022-01-01\",\n  \"port_of_loading\": \"Sundar Coast\",\n  \"port_of_discharge\": \"Sundar Coast\",\n  \"latitude\": \"23.45\",\n  \"longitude\": \"123.45\",\n  \"distance_nm\": 12345,\n  \"average_speed_kn\": 23.45,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 12345\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "sof-02",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    12,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Norwich Trader",
+    "imo_number": "9166481",
+    "voyage_number": "SGP-26-45",
+    "report_date": "2026-10-28",
+    "port_of_loading": "Newcastle",
+    "port_of_discharge": "Newcastle",
+    "latitude": "33.75",
+    "longitude": "149.25",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "fuel_quantity": 100.0,
+     "fuel_remaining": 50.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Norwich Trader\",\n  \"imo_number\": \"9166481\",\n  \"voyage_number\": \"SGP-26-45\",\n  \"report_date\": \"2026-10-28\",\n  \"port_of_loading\": \"Newcastle\",\n  \"port_of_discharge\": \"Newcastle\",\n  \"latitude\": \"33.75\",\n  \"longitude\": \"149.25\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"fuel_quantity\": 100,\n    \"fuel_remaining\": 50\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"YYYY-MM-DD\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": 12345.6,\n  \"average_speed_kn\": 23.4,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Grade\",\n    \"remaining\": {\n      \"metric_tonnes\": 1000,\n      \"remaining\": 500\n    }\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "sof-02",
+   "file": "scan.pdf",
+   "counts": [
+    3,
+    12,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Norwich Trader",
+    "imo_number": "9166481",
+    "voyage_number": "SGP-26-45",
+    "report_date": "28 Oct 2026",
+    "port_of_loading": "Newcastle",
+    "port_of_discharge": "Newcastle, Australia",
+    "latitude": "33.75",
+    "longitude": "149.12",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 12.5,
+    "fuel_rob": {
+     "fuel_quantity": 100.0,
+     "fuel_remaining": 10.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Norwich Trader\",\n  \"imo_number\": \"9166481\",\n  \"voyage_number\": \"SGP-26-45\",\n  \"report_date\": \"28 Oct 2026\",\n  \"port_of_loading\": \"Newcastle\",\n  \"port_of_discharge\": \"Newcastle, Australia\",\n  \"latitude\": \"33.75\",\n  \"longitude\": \"149.12\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 12.5,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"fuel_quantity\": 100,\n    \"fuel_remaining\": 10\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"YYYY-MM-DD\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": 12345.678,\n  \"average_speed_kn\": 20.0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Grade\",\n    \"remaining\": 1000.0\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "heldout",
+   "id": "sof-03",
+   "file": "doc.pdf",
+   "counts": [
+    2,
+    9,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Idun Meridian",
+    "report_date": "25.10.2026",
+    "port_of_loading": "Newcastle, Australia",
+    "port_of_discharge": "Newcastle, Australia",
+    "latitude": "33.75",
+    "longitude": "151.25",
+    "distance_nm": 1110.0,
+    "average_speed_kn": 12.5,
+    "fuel_rob": {
+     "remaining": 100.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Idun Meridian\",\n  \"IMO_number\": \"8950249\",\n  \"voyage\": \"068/26\",\n  \"report_date\": \"25.10.2026\",\n  \"port_of_loading\": \"Newcastle, Australia\",\n  \"port_of_discharge\": \"Newcastle, Australia\",\n  \"latitude\": \"33.75\",\n  \"longitude\": \"151.25\",\n  \"distance_nm\": 1110,\n  \"average_speed_kn\": 12.5,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"remaining\": 100\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "arrival-01",
+   "file": "doc.pdf",
+   "counts": [
+    5,
+    13,
+    9
+   ],
+   "unreadable": 1,
+   "fields": {
+    "vessel_name": "The Caldwell Spirit",
+    "imo_number": "9772319",
+    "voyage_number": "22-246",
+    "report_date": "2026-11-17",
+    "port_of_loading": "Mundra",
+    "port_of_discharge": "Mundra",
+    "latitude": "35.00",
+    "longitude": "13.00",
+    "distance_nm": 3633.2,
+    "average_speed_kn": 13.0,
+    "fuel_rob": {
+     "VLSFO": 260.8,
+     "LSFO": 194.3,
+     "ULSFO": 383.1
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"The Caldwell Spirit\",\n  \"imo_number\": \"9772319\",\n  \"voyage_number\": \"22-246\",\n  \"report_date\": \"2026-11-17\",\n  \"port_of_loading\": \"Mundra\",\n  \"port_of_discharge\": \"Mundra\",\n  \"latitude\": \"35.00\",\n  \"longitude\": \"13.00\",\n  \"distance_nm\": 3633.2,\n  \"average_speed_kn\": 13.0,\n  \"fuel_rob\": {\n    \"VLSFO\": 260.8,\n    \"LSFO\": 194.3,\n    \"ULSFO\": 383.1\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Thombury Maritime Ltd\",\n  \"imo_number\": \"A0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "bunker-01",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    13,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Dorian Marsh",
+    "imo_number": "9451458",
+    "voyage_number": "2026.08.23",
+    "report_date": "2026-08-23",
+    "port_of_loading": "Ningbo, China",
+    "port_of_discharge": "Ningbo, China",
+    "latitude": "31.23",
+    "longitude": "121.45",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "ulsofo_0.10%": 397.68,
+     "lsfo_0.5%": 137.72,
+     "biofuel_b30": 694.89
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Dorian Marsh\",\n  \"imo_number\": \"9451458\",\n  \"voyage_number\": \"2026.08.23\",\n  \"report_date\": \"2026-08-23\",\n  \"port_of_loading\": \"Ningbo, China\",\n  \"port_of_discharge\": \"Ningbo, China\",\n  \"latitude\": \"31.23\",\n  \"longitude\": \"121.45\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15,\n  \"fuel_rob\": {\n    \"ulsofo_0.10%\": 397.68,\n    \"lsfo_0.5%\": 137.72,\n    \"biofuel_b30\": 694.89\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "bunker-01",
+   "file": "scan.pdf",
+   "counts": [
+    3,
+    10,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Dorian Marsh",
+    "imo_number": "9451458",
+    "voyage_number": "2026.08.23",
+    "report_date": "2026-08-23",
+    "port_of_loading": "Ningbo, China",
+    "port_of_discharge": "Ningbo, China",
+    "latitude": "31.23",
+    "longitude": "121.42",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Dorian Marsh\",\n  \"imo_number\": \"9451458\",\n  \"voyage_number\": \"2026.08.23\",\n  \"report_date\": \"2026-08-23\",\n  \"port_of_loading\": \"Ningbo, China\",\n  \"port_of_discharge\": \"Ningbo, China\",\n  \"latitude\": \"31.23\",\n  \"longitude\": \"121.42\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15.0\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "crew-01",
+   "file": "doc.pdf",
+   "counts": [
+    2,
+    10,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Nasrin Venture",
+    "imo_number": "9779989",
+    "voyage_number": "18.11.2026",
+    "report_date": "18.11.2026",
+    "port_of_loading": "Ningbo, China",
+    "port_of_discharge": "Ningbo, China",
+    "latitude": "31.22",
+    "longitude": "121.44",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Nasrin Venture\",\n  \"imo_number\": \"9779989\",\n  \"voyage_number\": \"18.11.2026\",\n  \"report_date\": \"18.11.2026\",\n  \"port_of_loading\": \"Ningbo, China\",\n  \"port_of_discharge\": \"Ningbo, China\",\n  \"latitude\": \"31.22\",\n  \"longitude\": \"121.44\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "crew-01",
+   "file": "scan.pdf",
+   "counts": [
+    2,
+    10,
+    3
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Nasrin Venture",
+    "imo_number": "9779989",
+    "voyage_number": "18.11.2026",
+    "report_date": "18.11.2026",
+    "port_of_loading": "Ningbo, China",
+    "port_of_discharge": "Ningbo, China",
+    "latitude": "31.22",
+    "longitude": "121.44",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Nasrin Venture\",\n  \"imo_number\": \"9779989\",\n  \"voyage_number\": \"18.11.2026\",\n  \"report_date\": \"18.11.2026\",\n  \"port_of_loading\": \"Ningbo, China\",\n  \"port_of_discharge\": \"Ningbo, China\",\n  \"latitude\": \"31.22\",\n  \"longitude\": \"121.44\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "draught-01",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    11,
+    4
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Juniper Crest",
+    "imo_number": "9391062",
+    "voyage_number": "4471",
+    "report_date": "27 Dec 2026",
+    "port_of_loading": "Santos, Brazil",
+    "port_of_discharge": "Santos, Brazil",
+    "latitude": "0.00",
+    "longitude": "0.00",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0,
+    "fuel_rob": {
+     "remaining": 0.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Juniper Crest\",\n  \"imo_number\": \"9391062\",\n  \"voyage_number\": \"4471\",\n  \"report_date\": \"27 Dec 2026\",\n  \"port_of_loading\": \"Santos, Brazil\",\n  \"port_of_discharge\": \"Santos, Brazil\",\n  \"latitude\": \"0.00\",\n  \"longitude\": \"0.00\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"remaining\": 0\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Tamsin Quay Surveyors\",\n  \"imo_number\": \"1234567890123456\",\n  \"voyage_number\": \"4471\",\n  \"report_date\": \"2022-01-01\",\n  \"port_of_loading\": \"Singapore\",\n  \"port_of_discharge\": \"Singapore\",\n  \"latitude\": \"23.5\",\n  \"longitude\": \"100.0\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 20,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "draught-01",
+   "file": "scan.pdf",
+   "counts": [
+    3,
+    11,
+    4
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Juniper Crest",
+    "imo_number": "9391062",
+    "voyage_number": "4471",
+    "report_date": "27 Dec 2026",
+    "port_of_loading": "Santos, Brazil",
+    "port_of_discharge": "Santos, Brazil",
+    "latitude": "0.0000",
+    "longitude": "0.0000",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0,
+    "fuel_rob": {
+     "remaining": 0.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Juniper Crest\",\n  \"imo_number\": \"9391062\",\n  \"voyage_number\": \"4471\",\n  \"report_date\": \"27 Dec 2026\",\n  \"port_of_loading\": \"Santos, Brazil\",\n  \"port_of_discharge\": \"Santos, Brazil\",\n  \"latitude\": \"0.0000\",\n  \"longitude\": \"0.0000\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"remaining\": 0\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Tamsin Quay Surveyors\",\n  \"imo_number\": \"A1234567890\",\n  \"voyage_number\": \"Survey No. 4471\",\n  \"report_date\": \"2022-01-01\",\n  \"port_of_loading\": \"Singapore\",\n  \"port_of_discharge\": \"Singapore\",\n  \"latitude\": \"23.5000\",\n  \"longitude\": \"100.0000\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15.0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "draught-02",
+   "file": "doc.pdf",
+   "counts": [
+    0,
+    8,
+    4
+   ],
+   "unreadable": 1,
+   "fields": {
+    "vessel_name": "Vessel Name",
+    "imo_number": "IMO Number",
+    "voyage_number": "Voyage Number",
+    "report_date": "YYYY-MM-DD",
+    "port_of_loading": "Port of Loading",
+    "port_of_discharge": "Port of Discharge",
+    "latitude": "Latitude",
+    "longitude": "Longitude"
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Kestrel Lowe\",\n  \"imo_number\": \"8352576\",\n  \"voyage_number\": \"17/11/2026\",\n  \"report_date\": \"2026-11-17\",\n  \"port_of_loading\": \"Gladstone, Australia\",\n  \"port_of_discharge\": \"Gladstone, Australia\",\n  \"latitude\": \"0\",\n  \"longitude\": \"0\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"\",\n    \"fuel_quantity\": 0,\n    \"fuel_type\": \"\",\n    \"fuel_quality\": \"\",\n    \"fuel_quality_grade\": \"\",\n    \"fuel_quality_quantity\": 0,\n    \"fuel_quality_type\": \"\",\n    \"fuel_quality_type_grade\": \"\",\n    \"fuel_quality_type_quantity\": 0,\n    \"fuel_quality_type_type\": \"\",\n    \"fuel_quality_type_type_grade\": \"\",\n    \"fuel_quality_type_type_quantity\": 0,\n    \"fuel_quality_type_type_type\": \"\",\n    \"fuel_quality_type_type_type_grade\": \"\",\n    \"fuel_quality_type_type_type_quantity\": 0,\n    \"fuel_quality_type_type_type_type\": \"\",\n    \"fuel_quality_type_type_type_type_grade\": \"\",\n    \"fuel_quality_type_type_type_type_quantity\": 0,\n    \"fuel_quality_type_type_type_type_type\": \"\",\n    \"fuel_quality_type_type_type_type_type_grade\": \"\",\n    \"fuel_quality_type_type_type_type_type_quantity\": 0,\n    \"fuel_quality_type_type_type_type_type_type\": \"\",\n    \"fuel_quality_type_type_type_type_type_type_grade\": \"\",\n    \"fuel_quality_type_type_type_type_type_type_quantity\": 0,\n    \"fuel_quality_type_type_type_type_type_type_type\": \"\",\n    \"",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"YYYY-MM-DD\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": \"Distance NM\",\n  \"average_speed_kn\": \"Average Speed Kn\",\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Fuel Grade\",\n    \"remaining\": \"Remaining Fuel Metric Tons\"\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "laytime-01",
+   "file": "doc.pdf",
+   "counts": [
+    5,
+    11,
+    6
+   ],
+   "unreadable": 1,
+   "fields": {
+    "vessel_name": "Lorient Trader",
+    "imo_number": "9148063",
+    "voyage_number": "09-843",
+    "report_date": "September 14, 2026",
+    "port_of_loading": "Hamburg, Germany",
+    "port_of_discharge": "Ulsan, South Korea",
+    "latitude": "37.50",
+    "longitude": "129.00",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining": 100.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Lorient Trader\",\n  \"imo_number\": \"9148063\",\n  \"voyage_number\": \"09-843\",\n  \"report_date\": \"September 14, 2026\",\n  \"port_of_loading\": \"Hamburg, Germany\",\n  \"port_of_discharge\": \"Ulsan, South Korea\",\n  \"latitude\": \"37.50\",\n  \"longitude\": \"129.00\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"remaining\": 100\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vantongeren Chartering BV\",\n  \"imo_number\": \"A00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "laytime-02",
+   "file": "doc.pdf",
+   "counts": [
+    4,
+    11,
+    6
+   ],
+   "unreadable": 1,
+   "fields": {
+    "vessel_name": "Merrin Dawn",
+    "imo_number": "803108",
+    "voyage_number": "KR26310",
+    "report_date": "14 December 2026",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Santos, Brazil",
+    "latitude": "51.5000",
+    "longitude": "10.0000",
+    "distance_nm": 1200.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining": 10.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Merrin Dawn\",\n  \"imo_number\": \"803108\",\n  \"voyage_number\": \"KR26310\",\n  \"report_date\": \"14 December 2026\",\n  \"port_of_loading\": \"Bremerhaven, Germany\",\n  \"port_of_discharge\": \"Santos, Brazil\",\n  \"latitude\": \"51.5000\",\n  \"longitude\": \"10.0000\",\n  \"distance_nm\": 1200,\n  \"average_speed_kn\": 15.0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"remaining\": 10.0\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Lowrance Freight Co.\",\n  \"imo_number\": \"123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "laytime-02",
+   "file": "scan.pdf",
+   "counts": [
+    3,
+    10,
+    6
+   ],
+   "unreadable": 1,
+   "fields": {
+    "vessel_name": "Merrin Dawn",
+    "imo_number": "8031008",
+    "report_date": "14 December 2026",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Santos, Brazil",
+    "latitude": "51.5000",
+    "longitude": "10.0000",
+    "distance_nm": 12000.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "remaining": 100.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Merrin Dawn\",\n  \"imo_number\": \"8031008\",\n  \"voyage\": \"KR26310\",\n  \"report_date\": \"14 December 2026\",\n  \"port_of_loading\": \"Bremerhaven, Germany\",\n  \"port_of_discharge\": \"Santos, Brazil\",\n  \"latitude\": \"51.5000\",\n  \"longitude\": \"10.0000\",\n  \"distance_nm\": 12000,\n  \"average_speed_kn\": 15.0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"remaining\": 100\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Lowrance Freight Co.\",\n  \"imo_number\": \"123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "noon-01",
+   "file": "doc.pdf",
+   "counts": [
+    0,
+    0,
+    11
+   ],
+   "unreadable": 1,
+   "fields": {},
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Aster Valence\",\n  \"imo_number\": \"9653226\",\n  \"voyage_number\": \"19-744\",\n  \"report_date\": \"2026-11-21\",\n  \"latitude\": \"06°19.00'S\",\n  \"longitude\": \"156°01.60'E\",\n  \"distance_nm\": 282.0,\n  \"average_speed_kn\": 9.0,\n  \"fuel_rob\": {\n    \"ULSFO\": 0.10%,\n    \"HSFO\": 3.5%,\n    \"DBM\": 842.2\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "noon-02",
+   "file": "doc.pdf",
+   "counts": [
+    5,
+    13,
+    11
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "BRIGID HARROW",
+    "imo_number": "9298662",
+    "voyage_number": "28OCT2026",
+    "report_date": "2026-10-28",
+    "port_of_loading": "NL26319",
+    "port_of_discharge": "N/A",
+    "latitude": "39.8383",
+    "longitude": "32.0500",
+    "distance_nm": 287.9,
+    "average_speed_kn": 9.9,
+    "fuel_rob": {
+     "LSFO 0.5%": 29.1,
+     "MGO 0.1%": 7.1,
+     "HSFO 3.5%": 17.1
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"BRIGID HARROW\",\n  \"imo_number\": \"9298662\",\n  \"voyage_number\": \"28OCT2026\",\n  \"report_date\": \"2026-10-28\",\n  \"port_of_loading\": \"NL26319\",\n  \"port_of_discharge\": \"N/A\",\n  \"latitude\": \"39.8383\",\n  \"longitude\": \"32.0500\",\n  \"distance_nm\": 287.9,\n  \"average_speed_kn\": 9.9,\n  \"fuel_rob\": {\n    \"LSFO 0.5%\": 29.1,\n    \"MGO 0.1%\": 7.1,\n    \"HSFO 3.5%\": 17.1\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "noon-02",
+   "file": "scan.pdf",
+   "counts": [
+    5,
+    13,
+    11
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "BRIGID HARROW",
+    "imo_number": "9298662",
+    "voyage_number": "28OCT2026",
+    "report_date": "2026-10-28",
+    "port_of_loading": "Pinnacle-Vale Tankers",
+    "port_of_discharge": "Pinnacle-Vale Tankers",
+    "latitude": "39.8383",
+    "longitude": "32.0500",
+    "distance_nm": 287.9,
+    "average_speed_kn": 9.9,
+    "fuel_rob": {
+     "LSFO 0.5%": 29.1,
+     "MGO 0.1%": 7.1,
+     "HSFO 3.5%": 17.1
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"BRIGID HARROW\",\n  \"imo_number\": \"9298662\",\n  \"voyage_number\": \"28OCT2026\",\n  \"report_date\": \"2026-10-28\",\n  \"port_of_loading\": \"Pinnacle-Vale Tankers\",\n  \"port_of_discharge\": \"Pinnacle-Vale Tankers\",\n  \"latitude\": \"39.8383\",\n  \"longitude\": \"32.0500\",\n  \"distance_nm\": 287.9,\n  \"average_speed_kn\": 9.9,\n  \"fuel_rob\": {\n    \"LSFO 0.5%\": 29.1,\n    \"MGO 0.1%\": 7.1,\n    \"HSFO 3.5%\": 17.1\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "protest-01",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    12,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "M/V Fennimore Bay",
+    "imo_number": "9650731",
+    "voyage_number": "78-115",
+    "report_date": "26 September 2026",
+    "port_of_loading": "Tallinn, Estonia",
+    "latitude": "59.85",
+    "longitude": "24.00",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0,
+    "fuel_rob": {
+     "fuel_quantity": 0.0,
+     "fuel_quality_quantity": 0.0,
+     "fuel_quality_type_quantity": 0.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"M/V Fennimore Bay\",\n  \"imo_number\": \"9650731\",\n  \"voyage_number\": \"78-115\",\n  \"report_date\": \"26 September 2026\",\n  \"port_of_loading\": \"Tallinn, Estonia\",\n  \"latitude\": \"59.85\",\n  \"longitude\": \"24.00\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"fuel_type\": \"Bunker\",\n    \"fuel_quantity\": 0,\n    \"fuel_quality\": \"Bunker\",\n    \"fuel_quality_quantity\": 0,\n    \"fuel_quality_type\": \"Bunker\",\n    \"fuel_quality_type_quantity\": 0\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "protest-02",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    11,
+    4
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Galdor Star",
+    "imo_number": "8658267",
+    "voyage_number": "T2645",
+    "report_date": "28 Dec 2026",
+    "port_of_loading": "Kashima, Japan",
+    "port_of_discharge": "Thornbury Maritime Ltd",
+    "latitude": "35.0000",
+    "longitude": "138.0000",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 10.0,
+    "fuel_rob": {
+     "remaining": 100.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Galdor Star\",\n  \"imo_number\": \"8658267\",\n  \"voyage_number\": \"T2645\",\n  \"report_date\": \"28 Dec 2026\",\n  \"port_of_loading\": \"Kashima, Japan\",\n  \"port_of_discharge\": \"Thornbury Maritime Ltd\",\n  \"latitude\": \"35.0000\",\n  \"longitude\": \"138.0000\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 10,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"D\",\n    \"remaining\": 100\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "protest-02",
+   "file": "scan.pdf",
+   "counts": [
+    3,
+    11,
+    4
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Galdor Star",
+    "imo_number": "8658267",
+    "voyage_number": "T2645",
+    "report_date": "28 Dec 2026",
+    "port_of_loading": "Kashima, Japan",
+    "port_of_discharge": "Thornbury Maritime Ltd",
+    "latitude": "35.0",
+    "longitude": "137.0",
+    "distance_nm": 1000.0,
+    "average_speed_kn": 12.0,
+    "fuel_rob": {
+     "fuel_quantity": 1000.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Galdor Star\",\n  \"imo_number\": \"8658267\",\n  \"voyage_number\": \"T2645\",\n  \"report_date\": \"28 Dec 2026\",\n  \"port_of_loading\": \"Kashima, Japan\",\n  \"port_of_discharge\": \"Thornbury Maritime Ltd\",\n  \"latitude\": \"35.0\",\n  \"longitude\": \"137.0\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 12.0,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"D\",\n    \"fuel_quantity\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "sof-01",
+   "file": "doc.pdf",
+   "counts": [
+    3,
+    10,
+    5
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Elsinore Pride",
+    "imo_number": "8148107",
+    "voyage_number": "T2629",
+    "report_date": "15th September 2026",
+    "port_of_loading": "Usan, South Korea",
+    "port_of_discharge": "Usan, South Korea",
+    "latitude": "35.000000",
+    "longitude": "130.000000",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Elsinore Pride\",\n  \"imo_number\": \"8148107\",\n  \"voyage_number\": \"T2629\",\n  \"report_date\": \"15th September 2026\",\n  \"port_of_loading\": \"Usan, South Korea\",\n  \"port_of_discharge\": \"Usan, South Korea\",\n  \"latitude\": \"35.000000\",\n  \"longitude\": \"130.000000\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {}\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "stowage-01",
+   "file": "doc.pdf",
+   "counts": [
+    5,
+    10,
+    6
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Perrin Glory",
+    "imo_number": "9480124",
+    "voyage_number": "27/N9",
+    "report_date": "15OCT2026",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Corpus Christi, USA",
+    "latitude": "52.000000",
+    "longitude": "19.000000",
+    "distance_nm": 10000.0,
+    "average_speed_kn": 12.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Perrin Glory\",\n  \"imo_number\": \"9480124\",\n  \"voyage_number\": \"27/N9\",\n  \"report_date\": \"15OCT2026\",\n  \"port_of_loading\": \"Bremerhaven, Germany\",\n  \"port_of_discharge\": \"Corpus Christi, USA\",\n  \"latitude\": \"52.000000\",\n  \"longitude\": \"19.000000\",\n  \"distance_nm\": 10000.0,\n  \"average_speed_kn\": 12.0\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Bexley Anchor Ltd\",\n  \"imo_number\": \"1234567890\",\n  \"voyage_number\": \"2022-04-15\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"Bexley\",\n  \"port_of_discharge\": \"Bexley\",\n  \"latitude\": \"50.000000\",\n  \"longitude\": \"0.000000\",\n  \"distance_nm\": 1000,\n  \"average_speed_kn\": 15.0\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "voyage-01",
+   "file": "doc.pdf",
+   "counts": [
+    4,
+    11,
+    6
+   ],
+   "unreadable": 0,
+   "fields": {
+    "imo_number": "9500364",
+    "voyage_number": "T2685",
+    "report_date": "Monday 14 December 2026",
+    "port_of_loading": "Ningbo, China",
+    "port_of_discharge": "Singapore",
+    "latitude": "119.22",
+    "longitude": "112.22",
+    "distance_nm": 1200.0,
+    "average_speed_kn": 15.0,
+    "fuel_rob": {
+     "fuel_quantity": 100.0,
+     "fuel_remaining": 100.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel\": \"Ostara Harbour\",\n  \"imo_number\": \"9500364\",\n  \"voyage_number\": \"T2685\",\n  \"report_date\": \"Monday 14 December 2026\",\n  \"port_of_loading\": \"Ningbo, China\",\n  \"port_of_discharge\": \"Singapore\",\n  \"latitude\": \"119.22\",\n  \"longitude\": \"112.22\",\n  \"distance_nm\": 1200,\n  \"average_speed_kn\": 15,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Bunker\",\n    \"fuel_type\": \"Bunker\",\n    \"fuel_quantity\": 100,\n    \"fuel_remaining\": 100\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "weather-01",
+   "file": "doc.pdf",
+   "counts": [
+    6,
+    11,
+    8
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Hesper Quay",
+    "imo_number": "8847923",
+    "voyage_number": "T2638",
+    "report_date": "August 19, 2026",
+    "port_of_loading": "Bremerhaven, Germany",
+    "port_of_discharge": "Kashima, Japan",
+    "latitude": "43.2065",
+    "longitude": "175.233W",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0,
+    "fuel_rob": {
+     "remaining": 1000.0
+    }
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Hesper Quay\",\n  \"imo_number\": \"8847923\",\n  \"voyage_number\": \"T2638\",\n  \"report_date\": \"August 19, 2026\",\n  \"port_of_loading\": \"Bremerhaven, Germany\",\n  \"port_of_discharge\": \"Kashima, Japan\",\n  \"latitude\": \"43.2065\",\n  \"longitude\": \"175.233W\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {}\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Vessel Name\",\n  \"imo_number\": \"IMO Number\",\n  \"voyage_number\": \"Voyage Number\",\n  \"report_date\": \"YYYY-MM-DD\",\n  \"port_of_loading\": \"Port of Loading\",\n  \"port_of_discharge\": \"Port of Discharge\",\n  \"latitude\": \"Latitude\",\n  \"longitude\": \"Longitude\",\n  \"distance_nm\": \"Distance NM\",\n  \"average_speed_kn\": \"Average Speed Knots\",\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Fuel Grade\",\n    \"remaining\": \"Remaining Fuel Metric Tons\"\n  }\n}\n```",
+    "```json\n{\n  \"vessel_name\": \"Kinloch Weather Routing\",\n  \"imo_number\": \"1234567890\",\n  \"voyage_number\": \"1234567890\",\n  \"report_date\": \"2022-04-15\",\n  \"port_of_loading\": \"Kinloch\",\n  \"port_of_discharge\": \"Kinloch\",\n  \"latitude\": \"50.000000\",\n  \"longitude\": \"0.000000\",\n  \"distance_nm\": 600,\n  \"average_speed_kn\": 20,\n  \"fuel_rob\": {\n    \"fuel_grade\": \"Diesel\",\n    \"remaining\": 1000\n  }\n}\n```"
+   ]
+  },
+  {
+   "split": "test2",
+   "id": "weather-02",
+   "file": "doc.pdf",
+   "counts": [
+    8,
+    10,
+    8
+   ],
+   "unreadable": 0,
+   "fields": {
+    "vessel_name": "Ivanhoe Reach",
+    "imo_number": "9171981",
+    "voyage_number": "T2685",
+    "report_date": "2026-08-14",
+    "port_of_loading": "Dunkirk, France",
+    "port_of_discharge": "Mundra, India",
+    "latitude": "16°45.5'S",
+    "longitude": "134°36.0'E",
+    "distance_nm": 0.0,
+    "average_speed_kn": 0.0
+   },
+   "replies": [
+    "```json\n{\n  \"vessel_name\": \"Ivanhoe Reach\",\n  \"imo_number\": \"9171981\",\n  \"voyage_number\": \"T2685\",\n  \"report_date\": \"2026-08-14\",\n  \"port_of_loading\": \"Dunkirk, France\",\n  \"port_of_discharge\": \"Mundra, India\",\n  \"latitude\": \"16°45.5'S\",\n  \"longitude\": \"134°36.0'E\",\n  \"distance_nm\": 0,\n  \"average_speed_kn\": 0,\n  \"fuel_rob\": {}\n}\n```"
+   ]
+  }
+ ]
+}
