@@ -8,13 +8,12 @@ from bisect import bisect_right
 from pathlib import Path
 from typing import Any
 
-import docx
 import pdfplumber
-from docx.oxml.ns import qn
 from docx.table import Table
-from docx.text.paragraph import Paragraph
 
+from .docx_walk import body_items, cell_paragraphs, open_docx
 from .markdown import Rendered
+from .pdf_reader import is_level
 
 VERSION = 1
 
@@ -71,17 +70,22 @@ def verify(source_map: dict[str, Any], path: str | Path) -> list[str]:
     """Re-read every segment from the original file; return a list of mismatches.
 
     This opens the document again and reads only the recorded location, so it does not
-    trust anything the parser kept in memory. Scans are skipped: they have no text to read.
+    trust anything the parser kept in memory. Words read by OCR are skipped: they have no
+    text layer to compare with.
     """
     if source_map["method"] == "ocr":
         raise ValueError("an OCR source map points at pixels; there is no text layer to verify")
-    read = _pdf_texts if source_map["method"] == "pdf" else _docx_texts
-    segments = source_map["segments"]
+    read = _docx_texts if source_map["method"] == "docx" else _pdf_texts
+    segments = verifiable(source_map)
     problems = []
     for s, actual in zip(segments, read(segments, path), strict=True):
         if _squash(actual) != _squash(s["text"]):
             problems.append(f"{s['source']}: expected {s['text']!r}, found {actual!r}")
     return problems
+
+
+def verifiable(source_map: dict[str, Any]) -> list[dict[str, Any]]:
+    return [s for s in source_map["segments"] if "confidence" not in s["source"]]
 
 
 def _squash(text: str) -> str:
@@ -92,7 +96,7 @@ def _pdf_texts(segments: list[dict[str, Any]], path: str | Path) -> list[str]:
     out = []
     with pdfplumber.open(path) as pdf:
         pages = [p.dedupe_chars(tolerance=1) for p in pdf.pages]
-        chars = [[c for c in p.chars if c["upright"]] for p in pages]
+        chars = [[c for c in p.chars if is_level(c)] for p in pages]
         for s in segments:
             x0, top, x1, bottom = s["source"]["bbox"]
             hit = [
@@ -105,19 +109,19 @@ def _pdf_texts(segments: list[dict[str, Any]], path: str | Path) -> list[str]:
 
 
 def _docx_texts(segments: list[dict[str, Any]], path: str | Path) -> list[str]:
-    doc = docx.Document(str(path))
-    body = [e for e in doc.element.body.iterchildren() if e.tag in (qn("w:p"), qn("w:tbl"))]
+    body = body_items(open_docx(path))
     tables: dict[int, list[Any]] = {}
     out = []
     for s in segments:
         src = s["source"]
-        element = body[src["block"]]
-        if "cell" in src:
-            rows = tables.setdefault(src["block"], [list(r.cells) for r in Table(element, doc).rows])
+        item = body[src["block"]]
+        if isinstance(item, Table):
+            if src["block"] not in tables:
+                tables[src["block"]] = [list(r.cells) for r in item.rows]
             r, c = src["cell"]
-            paragraph = rows[r][c].paragraphs[src["paragraph"]]
+            paragraph = cell_paragraphs(tables[src["block"]][r][c])[src["paragraph"]]
         else:
-            paragraph = Paragraph(element, doc)
+            paragraph = item
         a, b = src["chars"]
         out.append(paragraph.runs[src["run"]].text[a:b])
     return out

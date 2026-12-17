@@ -30,13 +30,14 @@ def _engine() -> Any:
     return RapidOCR()
 
 
-def read_scan(path: str | Path) -> list[Page]:
+def read_scan(path: str | Path, numbers: list[int]) -> list[Page]:
+    """OCR the given pages (1-based)."""
     import pypdfium2 as pdfium
 
     pages = []
     pdf = pdfium.PdfDocument(str(path))
     try:
-        for number in range(1, len(pdf) + 1):
+        for number in numbers:
             bitmap = pdf[number - 1].render(scale=DPI / 72, grayscale=True)
             pages.append(_read_image(bitmap.to_numpy().squeeze(), number))
     finally:

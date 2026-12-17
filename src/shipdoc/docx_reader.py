@@ -4,25 +4,26 @@ from __future__ import annotations
 
 import re
 from collections import Counter
-from collections.abc import Iterator
 from pathlib import Path
 from typing import Any
 
-import docx
 from docx.document import Document
 from docx.oxml.ns import qn
 from docx.table import Table
 from docx.text.paragraph import Paragraph
 
+from .docx_walk import body_items, cell_paragraphs, open_docx, page_furniture
 from .layout import heading_style
 from .model import Block, Word
 
 
-def read_docx(path: str | Path) -> list[Block]:
-    doc = docx.Document(str(path))
+def read_docx(path: str | Path) -> tuple[list[Block], list[dict[str, Any]]]:
+    """The blocks of the document, and the text that was left out of them."""
+    doc = open_docx(path)
     default = doc.styles["Normal"].font.size
     reader = _Reader(doc, float(default.pt) if default else 11.0)
-    return reader.blocks()
+    omitted = [{"text": t, "reason": "page header or footer"} for t in page_furniture(doc)]
+    return reader.blocks(), omitted
 
 
 class _Reader:
@@ -32,7 +33,7 @@ class _Reader:
 
     def blocks(self) -> list[Block]:
         out: list[Block] = []
-        for index, item in enumerate(self._body()):
+        for index, item in enumerate(body_items(self.doc)):
             where = {"block": index}
             if isinstance(item, Table):
                 out.append(self._table(item, where))
@@ -40,13 +41,6 @@ class _Reader:
                 out.append(block)
         _visual_headings(out)
         return out
-
-    def _body(self) -> Iterator[Paragraph | Table]:
-        for el in self.doc.element.body.iterchildren():
-            if el.tag == qn("w:p"):
-                yield Paragraph(el, self.doc)
-            elif el.tag == qn("w:tbl"):
-                yield Table(el, self.doc)
 
     def _paragraph(self, p: Paragraph, where: dict[str, Any]) -> Block | None:
         words = self._words(p, where)
@@ -100,7 +94,7 @@ class _Reader:
                 words: list[Word] = []
                 if cell._tc not in seen:
                     seen.add(cell._tc)
-                    for i, p in enumerate(cell.paragraphs):
+                    for i, p in enumerate(cell_paragraphs(cell)):
                         words += self._words(p, {**where, "cell": [r, c], "paragraph": i})
                 cells.append(words)
             rows.append(cells)

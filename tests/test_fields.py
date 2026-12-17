@@ -124,3 +124,8 @@ def test_date_with_a_month_name_between_slashes() -> None:
 
 def test_a_label_is_never_a_value() -> None:
     assert values(table(["Vessel", "Voyage No."], ["Port of loading", "Port of discharge"])) == {}
+
+
+def test_voyage_number_after_the_vessel_name() -> None:
+    got = values(paragraph("Loaded on MV KESTREL DAWN V.044E at Aalborg"))
+    assert got == {"vessel_name": "MV KESTREL DAWN", "voyage_number": "044E"}

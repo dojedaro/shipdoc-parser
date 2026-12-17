@@ -126,7 +126,14 @@ def check(split: str, name: str, table: list[dict[str, Any]]) -> None:
         if line[m] is not None and line[m] < before[line["format"]][m] - 0.002
     ]
     worse += [
-        f"{line['format']}: source map mismatches" for line in table if line["source_map"]["mismatches"]
+        f"{line['format']}: source map mismatches"
+        for line in table
+        if line.get("source_map", {}).get("mismatches")
+    ]
+    worse += [
+        f"{line['format']}: fewer correct fields"
+        for line in table
+        if line["fields"]["correct"] < before[line["format"]]["fields"]["correct"]
     ]
     if worse:
         raise SystemExit("\n".join(worse))

@@ -86,7 +86,7 @@ class Para:
     flow_x1: float = 0.0
 
 
-def _same_row(a: Line | Word, b: Line | Word) -> bool:
+def _same_row(a: Item | Word, b: Item | Word) -> bool:
     overlap = min(a.bottom, b.bottom) - max(a.top, b.top)
     return overlap > 0.55 * min(a.bottom - a.top, b.bottom - b.top)
 
@@ -169,6 +169,9 @@ def drop_furniture(pages: list[Page]) -> None:
             footer = any(PAGE_NUMBER.match(o.text) and re.search("[a-z]", o.text, re.I) for o in row)
             if footer or all(removable(o) for o in row):
                 bad |= {id(w) for w in f.words}
+                box = [round(v, 2) for v in (f.x0, f.top, f.x1, f.bottom)]
+                source = {"page": p.number, "bbox": box}
+                p.omitted.append({"text": f.text, "reason": "page header or footer", "source": source})
         p.words = [w for w in p.words if id(w) not in bad]
 
 
@@ -181,13 +184,22 @@ def split_flows(items: list[Item]) -> list[Flow]:
         return []
     items = sorted(items, key=lambda i: (i.top, i.x0))
     left, right = min(i.x0 for i in items), max(i.x1 for i in items)
+    rows: list[list[Item]] = []
+    for it in items:
+        if rows and _same_row(it, rows[-1][0]):
+            rows[-1].append(it)
+        else:
+            rows.append([it])
     best: tuple[float, list[Item]] | None = None
     for step in range(25, 76):
         x = left + (right - left) * step / 100
         band: list[Item] = []
-        for it in [*items, None]:
-            if it is not None and not (it.x0 < x + 4 and it.x1 > x - 4):
-                band.append(it)
+        cells = [_is_cells(row, x) for row in rows]
+        for n, row in enumerate([*rows, []]):
+            # One such row may be the short last line of a paragraph beside a table.
+            table = n < len(rows) and cells[n] and (any(cells[n + 1 : n + 2]) or (n > 0 and cells[n - 1]))
+            if row and not table and not _crosses(row, x):
+                band += row
                 continue
             if _is_prose_columns(band, x) and (best is None or len(band) > len(best[1])):
                 best = (x, band)
@@ -201,6 +213,16 @@ def split_flows(items: list[Item]) -> list[Flow]:
     for side in ([i for i in band if i.x1 <= x], [i for i in band if i.x0 >= x]):
         flows.append(Flow(min(i.x0 for i in side), max(i.x1 for i in side), side))
     return flows + split_flows([i for i in rest if i.top >= top])
+
+
+def _crosses(row: list[Item], x: float) -> bool:
+    return any(i.x0 < x + 4 and i.x1 > x - 4 for i in row)
+
+
+def _is_cells(row: list[Item], x: float) -> bool:
+    """Short pieces on both sides of x and no running text: a row of one wide table."""
+    short = all(isinstance(i, Line) and len(i.words) < 4 for i in row)
+    return len(row) >= 3 and short and row[0].x1 <= x <= row[-1].x0
 
 
 def _is_prose_columns(band: list[Item], x: float) -> bool:

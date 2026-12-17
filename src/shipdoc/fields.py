@@ -221,9 +221,12 @@ def _patterns(t: _Text, keep: Any) -> None:
         r"(?i)(?:average|avg\.?|mean) speed[^.]{0,30}?(\d+(?:\.\d+)?)\s*(?:kn|kts?|knots)\b", t.text
     ):
         keep("average_speed_kn", float(m[1]), t.between(*m.span(1)))
-    name = r"(?!The )[A-Z][\w\-]+(?: (?!(?:At|On|In|From|To|And|Is|Was)\b)[A-Z][\w\-]*){0,3}"
+    name = r"(?!The )[A-Z][\w\-]+(?: (?!(?:At|On|In|From|To|And|Is|Was|V|Voy)\b)[A-Z][\w\-]*){0,3}"
     if m := re.search(rf"\b(?:M/?V|M/T)\.?\s+{name}|{name}(?=,? \(?IMO\b)", t.text):
         keep("vessel_name", m[0].strip(), t.between(*m.span()))
+        # "MV Corrin Bay V.044E": the voyage number follows the name.
+        if v := re.compile(r"[\s,/]+V(?:oy)?\.?\s*(\d[\w/\-]*)", re.I).match(t.text, m.end()):
+            keep("voyage_number", v[1], t.between(*v.span(1)))
     if m := re.search(r"(?i)\bvoyage (?:no\.? |number )?([a-z0-9][\w/\-]*\d[\w/\-]*)", t.text):
         keep("voyage_number", m[1], t.between(*m.span(1)))
 

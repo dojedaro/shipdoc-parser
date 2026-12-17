@@ -35,15 +35,31 @@ class Page:
     rules: list[Rule] = field(default_factory=list)
     # Top and bottom of shaded bands as (y, x0, x1): striped rows mark row borders.
     shade_edges: list[tuple[float, float, float]] = field(default_factory=list)
+    omitted: list[dict[str, Any]] = field(default_factory=list)  # text left out, with the reason
+    pictured: float = 0.0  # share of the page covered by images
+    drawn: int = 0  # curves: some producers print letters as outlines
 
 
-def read_pdf(path: str | Path) -> list[Page]:
+def is_level(char: dict[str, Any]) -> bool:
+    """Printed left to right, within about three degrees."""
+    a, b = char["matrix"][:2]
+    return a > 0 and abs(b) <= 0.05 * a
+
+
+def read_pdf(path: str | Path, max_pages: int | None = None) -> list[Page]:
     pages: list[Page] = []
     with pdfplumber.open(path) as pdf:
+        if max_pages is not None and len(pdf.pages) > max_pages:
+            raise ValueError(f"the document has {len(pdf.pages)} pages, the limit is {max_pages}")
         for number, raw in enumerate(pdf.pages, 1):
             page = Page(number, float(raw.width), float(raw.height))
             # Some producers fake bold by printing a glyph twice, slightly offset.
             clean = raw.dedupe_chars(tolerance=1)
+            page.omitted = _rotated([c for c in clean.chars if not is_level(c)], number)
+            clean = clean.filter(lambda o: o["object_type"] != "char" or is_level(o))
+            area = page.width * page.height
+            page.pictured = sum(float(i["width"]) * float(i["height"]) for i in raw.images) / area
+            page.drawn = len(raw.curves)
             after_space = {
                 id(c)
                 for b, c in pairwise(clean.chars)
@@ -52,8 +68,6 @@ def read_pdf(path: str | Path) -> list[Page]:
             for w in clean.extract_words(
                 x_tolerance_ratio=0.15, y_tolerance=2, extra_attrs=["fontname", "size"], return_chars=True
             ):
-                if not w["upright"]:
-                    continue  # rotated stamps and margin notes are not body text
                 box = [round(float(w[k]), 2) for k in ("x0", "top", "x1", "bottom")]
                 page.words.append(
                     Word(
@@ -99,6 +113,26 @@ def _edges(page: Any) -> list[dict[str, Any]]:
     return edges
 
 
-def needs_ocr(pages: list[Page]) -> bool:
-    """A PDF whose pages carry (almost) no text layer is a scan."""
-    return sum(len(p.words) for p in pages) < 5 * max(1, len(pages))
+def _rotated(chars: list[dict[str, Any]], number: int) -> list[dict[str, Any]]:
+    """Stamps and margin notes: kept apart from the body text, one entry per printed piece."""
+    pieces: list[list[dict[str, Any]]] = []
+    for c in chars:
+        last = pieces[-1][-1] if pieces else None
+        near = last and max(abs(c["x0"] - last["x0"]), abs(c["top"] - last["top"])) < 2.5 * c["size"]
+        if near:
+            pieces[-1].append(c)
+        else:
+            pieces.append([c])
+    out = []
+    for p in pieces:
+        if text := " ".join("".join(c["text"] for c in p).split()):
+            x0, top = min(c["x0"] for c in p), min(c["top"] for c in p)
+            x1, bottom = max(c["x1"] for c in p), max(c["bottom"] for c in p)
+            bbox = [round(float(v), 2) for v in (x0, top, x1, bottom)]
+            out.append({"text": text, "reason": "rotated text", "source": {"page": number, "bbox": bbox}})
+    return out
+
+
+def needs_ocr(page: Page) -> bool:
+    """A page with (almost) no text layer that shows a picture or drawn letters is a scan."""
+    return len(page.words) < 5 and (page.pictured > 0.3 or page.drawn > 200)
