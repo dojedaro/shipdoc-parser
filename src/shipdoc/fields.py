@@ -24,11 +24,17 @@ LABELS: dict[str, str] = {
     "longitude": r"lon(?:g|gitude)?\.?",
     "distance_nm": r"(?:distance (?:run|sailed|steamed|made good|travelled|covered)|dist\.? run|"
     r"steaming distance|distance)[^:|]{0,25}",
-    "average_speed_kn": r"(?:average|avg\.?|mean) speed[^:|]{0,20}|speed \(?(?:average|avg\.?)\)?[^:|]{0,12}",
+    "average_speed_kn": r"(?:average|avg\.?|mean) speed[^:|]{0,20}|speed \(?(?:average|avg\.?)\)?[^:|]{0,12}"
+    r"|speed",
 }
+# Trade names and ISO 8217 codes, with the sulphur limit when it is printed as part of the name.
 GRADES = (
-    r"ULSMGO|LSMGO|VLSFO|ULSFO|HSFO|LSFO(?: ?\d(?:\.\d+)?%S)?|MGO|MDO|HFO|IFO ?\d{3}|LNG|METHANOL|BIOFUEL"
+    r"(?:ULSMGO|LSMGO|VLSFO|ULSFO|HSFO|LSFO|MGO|MDO|HFO|IFO ?\d{3}|DM[ABXZ]|RM[A-K] ?\d{2,3}"
+    r"|LNG|METHANOL|BIOFUEL)"
+    r"(?: ?\d(?:\.\d+)?%S?)?"
 )
+_GRADE = rf"\b(?:{GRADES})(?!\w)"
+_ROB = r"(?i)\brob\b|remaining|^(?!.*\b(?:received|loaded|supplied|lifted)\b).*\bon board\b"
 _LAT = (
     r"(?:[NS]\s*)?\d{1,2}\s*[°º\-\s]\s*\d{1,2}(?:[.,]\d+)?\s*['’′]?\s*(?:\d{1,2}(?:\.\d+)?\s*[\"”″])?\s*[NS]?"
 )
@@ -149,7 +155,8 @@ def extract(blocks: list[Block]) -> list[Field]:
     found: dict[str, Field] = {}
 
     def keep(name: str, value: Any, evidence: list[Word]) -> None:
-        if value not in (None, "") and evidence:
+        label = isinstance(value, str) and any(re.fullmatch(p, value, re.I) for p in LABELS.values())
+        if value not in (None, "") and evidence and not label:
             found.setdefault(name, Field(name, value, evidence))
 
     for label, value in _pairs(blocks):
@@ -179,6 +186,8 @@ def _read(name: str, value: _Text, keep: Any) -> None:
             keep(name, m[0].strip(), value.between(*m.span()))
     elif name in ("distance_nm", "average_speed_kn"):
         keep(name, _number(text), value.words)
+    elif name == "vessel_name" and re.match(r"IMO\b", text):
+        return  # the next label, printed in the same cell
     elif len(text) <= 60 and re.search(r"\w", text):
         cut = re.split(r"\s+(?:/|\||IMO\b|\()", text)[0] if name == "vessel_name" else text
         keep(name, cut.strip(" ,;"), value.between(0, len(cut)))
@@ -187,6 +196,7 @@ def _read(name: str, value: _Text, keep: Any) -> None:
 def _only_date(texts: list[_Text], keep: Any) -> None:
     """Without a labelled date, use the document's date if it prints exactly one."""
     words = rf"\d{{4}}-\d\d-\d\d|\d{{1,2}}(?:st|nd|rd|th)? (?i:{'|'.join(_MONTHS)})[a-z]* \d{{4}}"
+    words += rf"|\d{{1,2}}([/-])(?i:{'|'.join(_MONTHS)})[a-z]*\1\d{{4}}"
     words += rf"|(?i:{'|'.join(_MONTHS)})[a-z]* \d{{1,2}}, \d{{4}}"
     hits = [(parse_date(m[0]), t.between(*m.span())) for t in texts for m in re.finditer(words, t.text)]
     if len({d for d, _ in hits}) == 1:
@@ -211,11 +221,25 @@ def _patterns(t: _Text, keep: Any) -> None:
         r"(?i)(?:average|avg\.?|mean) speed[^.]{0,30}?(\d+(?:\.\d+)?)\s*(?:kn|kts?|knots)\b", t.text
     ):
         keep("average_speed_kn", float(m[1]), t.between(*m.span(1)))
-    name = r"(?!The )[A-Z][\w\-]+(?: [A-Z][\w\-]*){0,3}"
+    name = r"(?!The )[A-Z][\w\-]+(?: (?!(?:At|On|In|From|To|And|Is|Was)\b)[A-Z][\w\-]*){0,3}"
     if m := re.search(rf"\b(?:M/?V|M/T)\.?\s+{name}|{name}(?=,? \(?IMO\b)", t.text):
         keep("vessel_name", m[0].strip(), t.between(*m.span()))
     if m := re.search(r"(?i)\bvoyage (?:no\.? |number )?([a-z0-9][\w/\-]*\d[\w/\-]*)", t.text):
         keep("voyage_number", m[1], t.between(*m.span(1)))
+
+
+def _about_rob(blocks: list[Block], texts: list[_Text]) -> Iterator[_Text]:
+    """Text that states fuel on board itself, and list items under a line that introduces it."""
+    states_rob = r"\bROB\b|(?i:remaining on board)"
+    yield from (t for t in texts if re.search(states_rob, t.text))
+    introduced = False
+    for b in blocks:
+        text = join(b.words)
+        if b.kind == "list_item":
+            if introduced:
+                yield _Text.of(b.words)
+        else:
+            introduced = bool(re.search(states_rob, text)) and text.rstrip().endswith(":")
 
 
 def _fuel_rob(blocks: list[Block], texts: list[_Text]) -> dict[str, tuple[float, list[Word]]]:
@@ -235,26 +259,25 @@ def _fuel_rob(blocks: list[Block], texts: list[_Text]) -> dict[str, tuple[float,
         # A merged heading puts the column names in the second row ("Quantity" over "ROB").
         two_rows = len(grid) > 2 and not grid[1][0]
         heads = [f"{a} {b}" for a, b in zip(grid[0], grid[1], strict=False)] if two_rows else grid[0]
-        rob_cols = [c for c, h in enumerate(heads) if re.search(r"(?i)\brob\b|remaining", h)]
-        grade_cols = {c: m[0] for c, h in enumerate(heads) if (m := re.search(rf"\b(?:{GRADES})\b", h))}
+        rob_cols = [c for c, h in enumerate(heads) if re.search(_ROB, h)]
+        grade_cols = {c: m[0] for c, h in enumerate(heads) if (m := re.search(_GRADE, h))}
         for r, row in enumerate(grid[1:], 1):
-            grade = re.search(rf"\b(?:{GRADES})\b", row[0])
+            grade = re.search(_GRADE, row[0])
             if grade and rob_cols and b.rows[r][rob_cols[-1]]:
                 keep(grade[0], b.rows[r][rob_cols[-1]], heads[rob_cols[-1]])
-            if re.search(r"(?i)\brob\b|remaining", row[0]):
+            if re.search(_ROB, row[0]):
                 for c, g in grade_cols.items():
                     if b.rows[r][c]:
                         keep(g, b.rows[r][c], row[0])
                 if grade and len(row) > 1 and b.rows[r][1]:
                     keep(grade[0], b.rows[r][1], row[0])
-    for t in texts:
-        if re.search(r"\bROB\b|(?i:remaining on board)", t.text):
-            for m in re.finditer(
-                rf"\b({GRADES})\b\D{{0,12}}?(\d[\d,]*(?:\.\d+)?)\s*(MT|mt|t\b|tonnes|kgs?\b)", t.text
-            ):
-                keep(m[1], t.between(*m.span(2)), m[3])
-            for m in re.finditer(
-                rf"(\d[\d,]*(?:\.\d+)?)\s*(?:MT|mt|t|tonnes)\s*(?:of\s+)?({GRADES})\b", t.text
-            ):
-                keep(m[2], t.between(*m.span(1)))
+    for t in _about_rob(blocks, texts):
+        for m in re.finditer(
+            rf"\b({GRADES})(?!\w)\D{{0,12}}?(\d[\d,]*(?:\.\d+)?)\s*(MT|mt|t\b|tonnes|kgs?\b)", t.text
+        ):
+            keep(m[1], t.between(*m.span(2)), m[3])
+        for m in re.finditer(
+            rf"(\d[\d,]*(?:\.\d+)?)\s*(?:MT|mt|t|tonnes)\s*(?:of\s+)?({GRADES})(?!\w)", t.text
+        ):
+            keep(m[2], t.between(*m.span(1)))
     return out

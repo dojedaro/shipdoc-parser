@@ -94,3 +94,33 @@ def test_kilograms_become_tonnes() -> None:
 def test_label_and_value_in_one_boxed_cell() -> None:
     got = values(table(["Vessel Corrin Bay", "Port of loading Ulsan"]))
     assert got == {"vessel_name": "Corrin Bay", "port_of_loading": "Ulsan"}
+
+
+def test_rob_column_called_on_board_with_the_sulphur_limit_in_the_grade() -> None:
+    got = values(table(["Fuel grade", "Burned 24 h", "On board (tonnes)"], ["MGO 0.1%", "7.1", "61.7"]))
+    assert got["fuel_rob"] == {"MGO 0.1%": 61.7}
+
+
+def test_fuel_received_on_board_is_not_rob() -> None:
+    assert "fuel_rob" not in values(table(["Grade", "Received on board (MT)"], ["VLSFO", "500.0"]))
+
+
+def test_rob_in_a_list_under_its_introduction() -> None:
+    intro = paragraph("Remaining on board at noon, by grade:")
+    items = [paragraph("DMB: 842.2 mt"), paragraph("HSFO 3.5%: 741.7 mt")]
+    for item in items:
+        item.kind = "list_item"
+    got = {f.name: f.value for f in extract([intro, *items])}
+    assert got["fuel_rob"] == {"DMB": 842.2, "HSFO 3.5%": 741.7}
+
+
+def test_a_name_stops_before_the_text_next_to_it() -> None:
+    assert values(paragraph("M/V Corrin Bay At anchor"))["vessel_name"] == "M/V Corrin Bay"
+
+
+def test_date_with_a_month_name_between_slashes() -> None:
+    assert values(paragraph("She arrived on 17/Nov/2026 at noon"))["report_date"] == "2026-11-17"
+
+
+def test_a_label_is_never_a_value() -> None:
+    assert values(table(["Vessel", "Voyage No."], ["Port of loading", "Port of discharge"])) == {}
