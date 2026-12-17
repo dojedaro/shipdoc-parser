@@ -35,8 +35,11 @@ h2 small { font-weight: 400; color: var(--soft); font-size: .875rem; }
 #markdown span[data-i] { cursor: pointer; border-radius: 2px; }
 #markdown span[data-i]:hover { background: #dcebef; }
 #markdown span.on { background: var(--markbg); box-shadow: 0 0 0 1px var(--mark); }
-.lower { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem; }
 ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.lower { grid-column: 1 / -1; }
+.facts { padding: 0 clamp(1rem, 3vw, 2.5rem) 1rem; max-width: 110rem; margin: auto; }
+.chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.chips button { width: auto; }
 li button { width: 100%; text-align: left; background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; padding: .5rem .8rem; display: flex; flex-wrap: wrap; gap: .1rem .8rem; justify-content: space-between; min-height: 2.75rem; align-items: center; }
 li button:hover { border-color: var(--sea); }
 li button.on { border-color: var(--mark); background: var(--markbg); }
@@ -46,7 +49,7 @@ li button b { font-weight: 600; overflow-wrap: anywhere; }
 footer { padding: 0 clamp(1rem, 3vw, 2.5rem) 2.5rem; max-width: 110rem; margin: auto; color: var(--soft); font-size: .9375rem; }
 footer p { max-width: 52rem; margin: .3rem 0; }
 @media (max-width: 820px) {
-  main, .lower { grid-template-columns: minmax(0, 1fr); }
+  main { grid-template-columns: minmax(0, 1fr); }
   .pane { height: 56vh; }
 }
 @media (prefers-reduced-motion: no-preference) { .pane { scroll-behavior: smooth; } }
@@ -58,6 +61,10 @@ footer p { max-width: 52rem; margin: .3rem 0; }
   <p>Shipping paperwork goes in as a PDF or a scan. Markdown comes out, with a source map back to the original. Pick a word on either side to find it on the other.</p>
 </header>
 <nav id="tabs" aria-label="Documents"></nav>
+<div class="facts">
+  <h2 id="h-fields">Fields <small>pick one to see the words it was read from</small></h2>
+  <ul id="fields" class="chips" aria-labelledby="h-fields"></ul>
+</div>
 <main>
   <section aria-labelledby="h-page">
     <h2 id="h-page">Original <small id="method"></small></h2>
@@ -67,16 +74,10 @@ footer p { max-width: 52rem; margin: .3rem 0; }
     <h2 id="h-md">Markdown <small id="check"></small></h2>
     <div class="pane" id="output" tabindex="0" aria-label="Markdown output"><div id="markdown"></div></div>
   </section>
-  <div class="lower">
-    <section aria-labelledby="h-fields">
-      <h2 id="h-fields">Fields <small>with the words they were read from</small></h2>
-      <ul id="fields"></ul>
-    </section>
-    <section aria-labelledby="h-chunks">
-      <h2 id="h-chunks">Chunks <small>for retrieval, each with its own source</small></h2>
-      <ul id="chunks"></ul>
-    </section>
-  </div>
+  <section class="lower" aria-labelledby="h-chunks">
+    <h2 id="h-chunks">Chunks <small>for retrieval, each with its own source</small></h2>
+    <ul id="chunks"></ul>
+  </section>
 </main>
 <footer>
   <p>All vessels, companies and voyages are fictional. This page replays saved parses and calls no server.</p>
@@ -89,7 +90,7 @@ footer p { max-width: 52rem; margin: .3rem 0; }
   const LABEL = { vessel_name: 'Vessel', imo_number: 'IMO number', voyage_number: 'Voyage', report_date: 'Date',
     port_of_loading: 'Port of loading', port_of_discharge: 'Port of discharge', latitude: 'Latitude', longitude: 'Longitude',
     fuel_rob: 'Fuel on board', distance_nm: 'Distance', average_speed_kn: 'Average speed' };
-  let doc = null;
+  let doc = null, opening = false;
 
   function value(f) {
     if (f.name === 'fuel_rob') return Object.entries(f.value).map(([g, v]) => `${g} ${v} MT`).join(', ');
@@ -114,6 +115,7 @@ footer p { max-width: 52rem; margin: .3rem 0; }
       word.classList.add('on');
       firstWord = firstWord || word;
     }
+    if (from === 'list' && firstBox && !opening) $('original').scrollIntoView({ block: 'nearest' });
     if (firstBox && from !== 'page') reveal($('original'), firstBox);
     if (firstWord && from !== 'markdown') reveal($('output'), firstWord);
   }
@@ -188,7 +190,9 @@ footer p { max-width: 52rem; margin: .3rem 0; }
       item($('chunks'), `${n + 1}`, c.headings.join(' / ') || 'Opening', inside);
     });
     $('original').scrollTop = $('output').scrollTop = 0;
+    opening = true;
     if (d.fields.length) select(d.fields[0].segments, 'list', $('fields').querySelector('button'));
+    opening = false;
   }
 
   $('markdown').addEventListener('click', e => {

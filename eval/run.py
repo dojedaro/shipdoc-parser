@@ -115,6 +115,23 @@ def summarise(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return table
 
 
+def check(split: str, name: str, table: list[dict[str, Any]]) -> None:
+    """Guard the published numbers against regressions."""
+    saved = json.loads((ROOT / "results" / split / f"{name}.json").read_text(encoding="utf-8"))["summary"]
+    before = {line["format"]: line for line in saved}
+    worse = [
+        f"{line['format']} {m}: {line[m]} < {before[line['format']][m]}"
+        for line in table
+        for m in METRICS
+        if line[m] is not None and line[m] < before[line["format"]][m] - 0.002
+    ]
+    worse += [
+        f"{line['format']}: source map mismatches" for line in table if line["source_map"]["mismatches"]
+    ]
+    if worse:
+        raise SystemExit("\n".join(worse))
+
+
 def _version(package: str) -> str:
     try:
         return version(package)
@@ -130,6 +147,7 @@ def main() -> None:
     ap.add_argument("--formats", nargs="+", default=list(FILES), choices=FILES)
     ap.add_argument("--save", action="store_true", help="write eval/results/<split>/")
     ap.add_argument("--detail", action="store_true", help="print every document")
+    ap.add_argument("--check", action="store_true", help="fail if a score is below the saved one")
     args = ap.parse_args()
     for name in args.parsers:
         folder = ROOT / "results" / args.split if args.save else None
@@ -159,6 +177,8 @@ def main() -> None:
                 print(f"{r['id']:14} {r['format']:5} {s}  fields={r.get('fields')} {r['error'] or ''}")
         for line in table:
             print(json.dumps(line, ensure_ascii=False))
+        if args.check:
+            check(args.split, name, table)
 
 
 if __name__ == "__main__":

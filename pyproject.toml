@@ -33,6 +33,7 @@ select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
 ignore = ["RUF001"]  # documents contain typographic quotes and dashes on purpose
 
 [tool.ruff.lint.per-file-ignores]
+"vlm/evaluate.py" = ["E402", "E501"]
 "eval/dev/generate.py" = ["E501"]  # document text
 "vlm/make_data.py" = ["E501"]  # document text
 

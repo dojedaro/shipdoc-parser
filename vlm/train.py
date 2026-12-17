@@ -17,8 +17,13 @@ import torch
 from common import MODEL, load_image, message
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 from torch.utils.data import Dataset
-from transformers import AutoProcessor, BitsAndBytesConfig, Qwen2VLForConditionalGeneration, Trainer
-from transformers import TrainingArguments
+from transformers import (
+    AutoProcessor,
+    BitsAndBytesConfig,
+    Qwen2VLForConditionalGeneration,
+    Trainer,
+    TrainingArguments,
+)
 
 
 class Pages(Dataset):
@@ -66,7 +71,7 @@ def load_model(name: str, four_bit: bool) -> Any:
         bnb_4bit_compute_dtype=torch.float16,
     )
     model = Qwen2VLForConditionalGeneration.from_pretrained(
-        name, quantization_config=config, device_map={"": 0}, torch_dtype=torch.float16
+        name, quantization_config=config, device_map={"": 0}, dtype=torch.float16
     )
     return prepare_model_for_kbit_training(model, gradient_checkpointing_kwargs={"use_reentrant": False})
 
@@ -79,6 +84,7 @@ def main() -> None:
     ap.add_argument("--epochs", type=float, default=2)
     ap.add_argument("--max-steps", type=int, default=-1)
     ap.add_argument("--limit", type=int, help="use only the first N training pages")
+    ap.add_argument("--accumulate", type=int, default=8, help="pages per weight update")
     ap.add_argument("--lr", type=float, default=1e-4)
     ap.add_argument("--no-4bit", action="store_true", help="for a CPU smoke test")
     args = ap.parse_args()
@@ -103,9 +109,9 @@ def main() -> None:
         num_train_epochs=args.epochs,
         max_steps=args.max_steps,
         per_device_train_batch_size=1,
-        gradient_accumulation_steps=8,
+        gradient_accumulation_steps=args.accumulate,
         learning_rate=args.lr,
-        warmup_ratio=0.05,
+        warmup_steps=8,
         lr_scheduler_type="cosine",
         logging_steps=5,
         save_strategy="epoch",

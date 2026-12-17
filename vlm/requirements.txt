@@ -1,0 +1,8 @@
+transformers==5.27.1
+peft==0.22.0
+accelerate
+bitsandbytes
+pypdfium2
+reportlab
+pillow
+numpy

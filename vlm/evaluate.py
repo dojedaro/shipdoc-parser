@@ -31,6 +31,12 @@ LONG_SIDE = 1120
 
 
 def pages(path: Path) -> list[Image.Image]:
+    """Page images of a PDF, or the JPEG copies (`doc.pdf.1.jpg`) that the Colab bundle ships."""
+    copies = sorted(path.parent.glob(f"{path.name}.*.jpg"), key=lambda p: int(p.suffixes[-2][1:]))
+    if copies:
+        return [Image.open(p).convert("RGB") for p in copies]
+    if not path.exists():
+        return []
     pdf = pdfium.PdfDocument(str(path))
     out = []
     for page in pdf:
@@ -48,7 +54,7 @@ def load(name: str, adapter: Path | None, four_bit: bool) -> tuple[Any, Any]:
             bnb_4bit_use_double_quant=True,
             bnb_4bit_compute_dtype=torch.float16,
         )
-        options = {"quantization_config": config, "device_map": {"": 0}, "torch_dtype": torch.float16}
+        options = {"quantization_config": config, "device_map": {"": 0}, "dtype": torch.float16}
     model = Qwen2VLForConditionalGeneration.from_pretrained(name, **options)
     if adapter:
         from peft import PeftModel
@@ -100,11 +106,12 @@ def main() -> None:
         for folder in folders:
             truth = json.loads((folder / "truth.json").read_text(encoding="utf-8"))["fields"]
             for file in args.files:
-                if not (folder / file).exists():
+                images = pages(folder / file)
+                if not images:
                     continue
                 merged: dict[str, Any] = {}
                 replies, unreadable = [], 0
-                for image in pages(folder / file):
+                for image in images:
                     reply = ask(model, processor, image, args.max_new_tokens)
                     replies.append(reply)
                     fields = parse_answer(reply)
@@ -113,7 +120,10 @@ def main() -> None:
                 counts = score_fields(merged, truth)
                 rows.append({"split": split, "id": folder.name, "file": file, "counts": counts,
                              "unreadable": unreadable, "fields": merged, "replies": replies})  # fmt: skip
-                print(f"{split}/{folder.name}/{file}: {counts[0]} of {counts[2]} right, {counts[1]} given", flush=True)
+                print(
+                    f"{split}/{folder.name}/{file}: {counts[0]} of {counts[2]} right, {counts[1]} given",
+                    flush=True,
+                )
     summary = {
         f"{split}/{file}": summarise([r for r in rows if r["split"] == split and r["file"] == file])
         for split in args.splits
