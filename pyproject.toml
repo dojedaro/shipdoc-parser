@@ -26,7 +26,7 @@ where = ["src"]
 [tool.ruff]
 line-length = 110
 target-version = "py311"
-extend-exclude = ["eval/heldout"]
+extend-exclude = ["eval/heldout", "eval/test2"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
@@ -34,6 +34,7 @@ ignore = ["RUF001"]  # documents contain typographic quotes and dashes on purpos
 
 [tool.ruff.lint.per-file-ignores]
 "eval/dev/generate.py" = ["E501"]  # document text
+"vlm/make_data.py" = ["E501"]  # document text
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -165,3 +165,53 @@ def test_cli_parse_then_verify(tmp_path: Path, capsys: pytest.CaptureFixture[str
     saved = json.loads((tmp_path / "source-map.json").read_text(encoding="utf-8"))
     assert saved["segments"][0]["md"][0] == 2  # after "# "
     assert main(["parse", str(tmp_path / "missing.pdf")]) == 2
+
+
+def draw(path: Path, texts: list[tuple[float, float, str]], font: str = "Helvetica") -> None:
+    """Put text at exact positions (x, distance from the top)."""
+    c = canvas.Canvas(str(path), pagesize=A4)
+    c.setFont(font, 10)
+    for x, y, text in texts:
+        c.drawString(x, A4[1] - y, text)
+    c.save()
+
+
+def test_a_number_in_the_last_table_row_is_not_a_page_number(tmp_path: Path) -> None:
+    rows = [("Hold", "Units"), ("One", "120"), ("Two", "310"), ("Three", "400")]
+    draw(
+        tmp_path / "t.pdf",
+        [(x, 730 + 17 * i, r[k]) for i, r in enumerate(rows) for k, x in ((0, 60), (1, 200))],
+    )
+    assert "| Three | 400 |" in parse(tmp_path / "t.pdf").markdown
+
+
+def test_shaded_header_belongs_to_its_table(tmp_path: Path) -> None:
+    c = canvas.Canvas(str(tmp_path / "t.pdf"), pagesize=A4)
+    c.setFillGray(0.85)
+    c.rect(55, 690, 140, 18, stroke=0, fill=1)
+    c.rect(195, 690, 140, 18, stroke=0, fill=1)
+    c.setFillGray(0)
+    c.setFont("Helvetica", 10)
+    for i, (a, b) in enumerate([("Grade", "ROB"), ("VLSFO", "612.7"), ("LSMGO", "84.0")]):
+        c.drawString(60, 696 - 18 * i, a)
+        c.drawString(200, 696 - 18 * i, b)
+    c.save()
+    expected = "| Grade | ROB |\n| --- | --- |\n| VLSFO | 612.7 |\n| LSMGO | 84.0 |\n"
+    assert parse(tmp_path / "t.pdf").markdown == expected
+
+
+def test_a_section_title_stays_inside_its_table(tmp_path: Path) -> None:
+    rows = [
+        ("Pilot on board", "0426"),
+        ("First line", "0713"),
+        ("Formalities", ""),
+        ("All fast", "0917"),
+        ("Gangway", "1052"),
+    ]
+    draw(
+        tmp_path / "t.pdf",
+        [(x, 200 + 16 * i, r[k]) for i, r in enumerate(rows) for k, x in ((0, 60), (1, 230))],
+    )
+    assert (
+        "| First line | 0713 |\n| Formalities | |\n| All fast | 0917 |" in parse(tmp_path / "t.pdf").markdown
+    )

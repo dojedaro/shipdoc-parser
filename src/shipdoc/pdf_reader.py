@@ -45,7 +45,9 @@ def read_pdf(path: str | Path) -> list[Page]:
             # Some producers fake bold by printing a glyph twice, slightly offset.
             clean = raw.dedupe_chars(tolerance=1)
             after_space = {
-                id(c) for b, c in pairwise(clean.chars) if b["text"].isspace() and abs(b["top"] - c["top"]) < 2
+                id(c)
+                for b, c in pairwise(clean.chars)
+                if b["text"].isspace() and abs(b["top"] - c["top"]) < 2
             }
             for w in clean.extract_words(
                 x_tolerance_ratio=0.15, y_tolerance=2, extra_attrs=["fontname", "size"], return_chars=True

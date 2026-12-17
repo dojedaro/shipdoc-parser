@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import itertools
 from bisect import bisect
 from dataclasses import dataclass
 from statistics import median
@@ -174,7 +175,7 @@ def _lined_up(rows: list[list[Word]], left: float, right: float) -> bool:
 
 def _without_slivers(rows: list[list[Word]], gutters: list[Gutter], size: float) -> list[Gutter]:
     """Drop a gutter that only splits one cell, such as `Distance (nm)` over right-aligned numbers."""
-    for i, (a, z) in enumerate(gutters):
+    for i in range(len(gutters)):
         rest = gutters[:i] + gutters[i + 1 :]
         cells = [cut(r, gutters) for r in rows]
         for column in (i, i + 1):
@@ -211,20 +212,17 @@ def is_header_of(lines: list[list[Word]], first_row: list[Word], gutters: list[G
     parts = [c for c in cut(lines[0], gutters) if c]
     words = [w for line in lines for w in line]
     size = median(w.size for w in words)
-    if len(parts) < max(2, len(gutters)) or size > median(w.size for w in first_row) + 0.6:
-        return False
-    if len({w.bold for w in words}) > 1:
+    slack = 1.25 if "confidence" in words[0].source else 1.06  # OCR sizes are estimates
+    if len(parts) < max(2, len(gutters)) or size > median(w.size for w in first_row) * slack:
         return False
     gap = min(w.top for w in first_row) - max(w.bottom for w in lines[-1])
-    between = [
-        min(w.top for w in b) - max(w.bottom for w in a) for a, b in zip(lines, lines[1:], strict=False)
-    ]
+    between = [min(w.top for w in b) - max(w.bottom for w in a) for a, b in itertools.pairwise(lines)]
     edges = [min(w.x0 for w in first_row), *(z for _, z in gutters)]
     ends = [a for a, _ in gutters]
     placed = sum(
         any(abs(p[0].x0 - e) < 3 for e in edges) or any(abs(p[-1].x1 - e) < 3 for e in ends) for p in parts
     )
-    close = -2 <= gap < 2 * size and all(-2 <= b < 0.6 * size for b in between)
+    close = -0.35 * size <= gap < 2 * size and all(-0.35 * size <= b < 0.6 * size for b in between)
     return close and placed >= 0.6 * len(parts)
 
 

@@ -73,3 +73,24 @@ def test_evidence_points_at_the_printed_value() -> None:
     distance = next(f for f in result.fields if f["name"] == "distance_nm")
     assert distance["value"] == 318
     assert [by_source[str(e)] for e in distance["evidence"]] == ["318"]
+
+
+def test_names_and_dates_written_in_a_sentence() -> None:
+    got = values(paragraph("The Corrin Bay (IMO 9321483) sailed on voyage V-0456 on 20 September 2026."))
+    assert got["vessel_name"] == "Corrin Bay"
+    assert got["voyage_number"] == "V-0456"
+    assert got["report_date"] == "2026-09-20"
+
+
+def test_two_different_dates_without_a_label_give_no_date() -> None:
+    assert "report_date" not in values(paragraph("Laydays 3 June 2026 to 12 June 2026"))
+
+
+def test_kilograms_become_tonnes() -> None:
+    got = values(paragraph("Remaining on board at noon: MGO 928,900 kg and LSFO 0.5%S 483,600 kg"))
+    assert got["fuel_rob"] == {"MGO": 928.9, "LSFO 0.5%S": 483.6}
+
+
+def test_label_and_value_in_one_boxed_cell() -> None:
+    got = values(table(["Vessel Corrin Bay", "Port of loading Ulsan"]))
+    assert got == {"vessel_name": "Corrin Bay", "port_of_loading": "Ulsan"}

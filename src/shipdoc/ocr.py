@@ -8,6 +8,7 @@ are not recovered.
 from __future__ import annotations
 
 import itertools
+import re
 from functools import lru_cache
 from pathlib import Path
 from statistics import median
@@ -112,6 +113,8 @@ class _LineReader:
         x0, x1 = round(float(box[:, 0].min())), round(float(box[:, 0].max()))
         top, bottom = round(float(box[:, 1].min())), round(float(box[:, 1].max()))
         x0, top = max(0, x0), max(0, top)
+        # "8.Commission" is a list number whose space the recogniser dropped.
+        text = re.sub(r"^(\(?\d{1,2}[.)])(?=[A-Za-z])", r"\1 ", text)
         tokens = text.split()
         if not tokens or x1 - x0 < 2 or bottom - top < 2:
             return
@@ -178,8 +181,9 @@ class _LineReader:
             return None
         count, _, stats, centres = cv2.connectedComponentsWithStats(strip)
         blobs = [(s, c) for s, c in zip(stats[1:count], centres[1:count], strict=True) if s[4] > 6]
-        if len(blobs) != 1:
-            return None
+        further = self.ink[top:bottom, max(0, int(x0 - 6 * em)) : left]
+        if len(blobs) != 1 or further.any():
+            return None  # other text on the line: a table cell, not a list item
         (x, _, w, h, area), (_, cy) = blobs[0]
         round_ish = 0.6 < w / h < 1.7 and area > 0.55 * w * h and 0.12 * em < h < 0.6 * em
         return (left + int(x), left + int(x + w)) if round_ish and 0.2 < cy / (bottom - top) < 0.8 else None

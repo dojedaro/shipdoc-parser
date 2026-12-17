@@ -131,14 +131,6 @@ def _signature(f: Line) -> tuple[str, int]:
     return re.sub(r"\d+", "#", f.text).strip().lower(), round(f.top / 12)
 
 
-def _is_page_number(f: Line, lines: list[Line]) -> bool:
-    """A number in the margin, unless it shares its printed line with other text (a table cell)."""
-    if not PAGE_NUMBER.match(f.text):
-        return False
-    bare = f.text.strip("- ").isdigit()
-    return not (bare and any(o.words[0] is not f.words[0] and _same_row(o, f) for o in lines))
-
-
 def _in_margin(f: Line, lines: list[Line], page: Page) -> bool:
     """A small plain line high in the top margin, clearly apart from the text below it."""
     below = [o.top for o in lines if o.top > f.bottom]
@@ -165,9 +157,17 @@ def drop_furniture(pages: list[Page]) -> None:
     for p in pages:
         bad: set[int] = set()
         lines = fragments(p.words)
-        for f in edge[p.number]:
+
+        def removable(f: Line, lines: list[Line] = lines, p: Page = p) -> bool:
             repeated = len(pages) > 1 and len(seen[_signature(f)]) > len(pages) / 2
-            if repeated or _is_page_number(f, lines) or _in_margin(f, lines, p):
+            return repeated or bool(PAGE_NUMBER.match(f.text)) or _in_margin(f, lines, p)
+
+        for f in edge[p.number]:
+            # Only whole printed lines go: a table cell may look like a page number or repeat.
+            # "Page 2 of 3" is never a cell, so it takes the rest of its line with it.
+            row = [o for o in lines if _same_row(o, f)]
+            footer = any(PAGE_NUMBER.match(o.text) and re.search("[a-z]", o.text, re.I) for o in row)
+            if footer or all(removable(o) for o in row):
                 bad |= {id(w) for w in f.words}
         p.words = [w for w in p.words if id(w) not in bad]
 
@@ -253,7 +253,11 @@ def build_paras(flow: Flow, page: Page, leading: dict[float, float]) -> list[Par
             # A header whose labels sit close together was read as ordinary lines of text.
             for n in (1, 2, 3):
                 above = pending[-n:]
-                if gutters and len(above) == n and is_header_of([line.words for line in above], body[0], gutters):
+                if (
+                    gutters
+                    and len(above) == n
+                    and is_header_of([line.words for line in above], body[0], gutters)
+                ):
                     body[:0] = [line.words for line in above]
                     del pending[-n:]
                     break
@@ -281,8 +285,9 @@ def _table_extent(rows: list[list[Line] | TableRegion], start: int) -> int:
             break
         size = row[0].size
         gap = min(f.top for f in row) - max(f.bottom for f in prev)
-        if gap > 1.8 * size or (len(gaps) >= 2 and gap > max(gaps) + 0.35 * size):
-            break  # more air than between the rows so far
+        airy = len(row) == 1 and len(gaps) >= 2 and gap > max(gaps) + 0.35 * size
+        if gap > 1.8 * size or airy:
+            break  # a lone line with more air than the rows so far is the next heading
         if len(row) == 1 and not _belongs(row[0], rows, start, end, gap):
             break
         gaps.append(gap)
@@ -347,7 +352,8 @@ def _starts_new(group: list[Line], line: Line, flow: Flow, leading: dict[float, 
         return True
     # If the next word would have fitted on the previous line, the break was deliberate.
     first = line.words[0]
-    return prev.x1 + 0.3 * line.size + (first.x1 - first.x0) < flow.x1 - 0.5 * line.size
+    slack = 2.0 if "confidence" in first.source else 0.5  # OCR widths are less exact
+    return prev.x1 + 0.3 * line.size + (first.x1 - first.x0) < flow.x1 - slack * line.size
 
 
 def line_leading(lines: list[Line]) -> dict[float, float]:
@@ -388,6 +394,8 @@ def heading_style(text: str, size: float, bold: bool, body: float) -> tuple[floa
     letters = [c for c in text if c.isalpha()]
     if len(text) > 110 or len(letters) < 3 or re.search(r"[.;,]$", text):
         return None
+    if re.search(r":\s+\S", text) and size < 1.1 * body:
+        return None  # `IMO No.: 9074729` in bold is a labelled value
     caps = all(c.isupper() for c in letters)
     shouted = caps and len(letters) >= 5 and ":" not in text
     if size >= 1.1 * body or bold or shouted:

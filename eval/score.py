@@ -259,4 +259,7 @@ def score_fields(got: dict[str, Any], want: dict[str, Any]) -> tuple[int, int, i
         return out
 
     a, b = flat(got), flat(want)
+    for fields in (a, b):  # "M/V Corrin Bay" and "Corrin Bay" name the same ship
+        if "vessel_name" in fields:
+            fields["vessel_name"] = re.sub(r"^m/?v", "", fields["vessel_name"])
     return sum(1 for k, v in a.items() if k in b and b[k] == v), len(a), len(b)
