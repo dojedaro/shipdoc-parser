@@ -89,6 +89,21 @@ pip install -e ".[compare]" && python eval/run.py test2 --parsers docling pymupd
 
 [`eval/FORMAT.md`](eval/FORMAT.md) describes the ground truth and [`eval/score.py`](eval/score.py) the scoring. CI fails if the published PDF or Word scores drop. The saved outputs of all three parsers are in `eval/results`. Regenerating the Word documents needs Windows and Word; running the evaluation does not.
 
+## Side experiment: learning from unlabelled documents
+
+Labelling documents is slow, so [`ner/`](ner) asks how far 30 labelled ones can go. A small tagger (logistic regression on words and their surroundings) labels new documents itself and learns from the pieces it is sure about. F1 on the ten text and number fields, mean of five random choices of the 30:
+
+| Training data | Same generator as training | `test2`, another generator |
+|---|---|---|
+| 30 labelled | 0.934 | 0.555 |
+| + 670 unlabelled from the same generator | 0.955 | **0.645** |
+| + 24 unlabelled from the test's generator | 0.955 | 0.634 |
+| All 700 labelled (upper reference) | 0.984 | 0.675 |
+
+Self-training closed about three quarters of the gap to full labels, and helped in all five repeats. The 24 unlabelled documents from the test's own source added nothing. The tagger stays far below the hand-written rules, which scored 0.955 on the same fields in their frozen run, so the parser keeps the rules.
+
+The data and the run are versioned with DVC: `pip install -e ".[ner]" && dvc repro` rebuilds both, and a second run gave identical numbers.
+
 ## Next: a small vision model
 
 [`vlm/`](vlm) holds code to fine-tune Qwen2-VL-2B with QLoRA to read the same fields straight from page images, on a free Colab GPU. Results will be added here when the run is complete, whichever way they come out.

@@ -12,6 +12,7 @@ dependencies = ["pdfplumber>=0.11.4,<0.12", "python-docx>=1.1,<2"]
 ocr = ["rapidocr>=3.2,<4", "onnxruntime>=1.17", "opencv-python-headless>=4.9", "pypdfium2>=4.30", "numpy>=1.26"]
 api = ["fastapi>=0.115", "uvicorn>=0.30", "python-multipart>=0.0.9"]
 dev = ["pytest>=8", "ruff==0.17.7", "httpx>=0.27", "reportlab>=4.2"]
+ner = ["scikit-learn>=1.6,<2", "pyyaml>=6", "reportlab>=4.2", "dvc>=3.60,<4"]
 compare = ["docling==2.159.1", "pymupdf4llm==2.2"]
 
 [project.scripts]

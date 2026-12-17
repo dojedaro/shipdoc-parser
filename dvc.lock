@@ -1,0 +1,76 @@
+schema: '2.0'
+stages:
+  data:
+    cmd: python ner/data.py
+    deps:
+    - path: eval/dev
+      hash: md5
+      md5: 039485d599e2409a3367f1c93313a8cc.dir
+      size: 1957285
+      nfiles: 27
+    - path: eval/heldout
+      hash: md5
+      md5: badbef3963d3219820cdbd09665f363f.dir
+      size: 7219000
+      nfiles: 73
+    - path: eval/test2
+      hash: md5
+      md5: dce37ac7f65506200ecdccd55483f229.dir
+      size: 4203560
+      nfiles: 50
+    - path: ner/data.py
+      hash: md5
+      md5: f334886a7d7d66cae74c74d6ba2d9479
+      size: 4386
+    - path: src/shipdoc
+      hash: md5
+      md5: 9ab1f21d61d2b5b2a3518ae74d745bad.dir
+      size: 99187
+      nfiles: 16
+    - path: vlm/make_data.py
+      hash: md5
+      md5: c8c77b01c61a6635c99a8c02958c1739
+      size: 12352
+    params:
+      params.yaml:
+        data:
+          seed: 11
+          pool: 700
+          val: 60
+    outs:
+    - path: ner/data
+      hash: md5
+      md5: fd0cdb68fabf5533c6a62136de3045f2.dir
+      size: 3091536
+      nfiles: 5
+  train:
+    cmd: python ner/train.py
+    deps:
+    - path: eval/score.py
+      hash: md5
+      md5: 7ce1112f30cab5421cfe463ed1f1d313
+      size: 9781
+    - path: ner/data
+      hash: md5
+      md5: fd0cdb68fabf5533c6a62136de3045f2.dir
+      size: 3091536
+      nfiles: 5
+    - path: ner/train.py
+      hash: md5
+      md5: d61f09b557417743dc7dd54f3d0cc62c
+      size: 8355
+    params:
+      params.yaml:
+        train:
+          labelled: 30
+          samples: 5
+          rounds: 3
+          thresholds:
+          - 0.6
+          - 0.75
+          - 0.9
+    outs:
+    - path: ner/results.json
+      hash: md5
+      md5: 69682904eb09516af26cc699bec442e4
+      size: 1621
