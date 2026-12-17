@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 import zipfile
 from collections import Counter
@@ -82,7 +83,10 @@ def test_word_containers_keep_their_text(tmp_path: Path) -> None:
     assert result.markdown.startswith("See portal inserted end\n\nBoxed note\n\nChosen value\n")
     assert "Outer Nested" in result.markdown
     assert "deleted" not in result.markdown
-    assert result.source_map["omitted"] == [{"text": "Form 12", "reason": "page header or footer"}]
+    assert result.source_map["omitted"] == [
+        {"text": "Form 12", "reason": "page header or footer"},
+        {"text": "deleted", "reason": "deleted text"},
+    ]
     assert verify(result.source_map, tmp_path / "a.docx") == []
 
 
@@ -152,3 +156,38 @@ def test_a_password_is_named_as_the_reason(tmp_path: Path, capsys: pytest.Captur
     c.save()
     assert main(["parse", str(tmp_path / "e.pdf"), "-o", str(tmp_path / "out")]) == 2
     assert "needs a password" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("degrees", [90, 180, 270])
+def test_a_page_stored_sideways_is_turned_first(tmp_path: Path, degrees: int) -> None:
+    path = tmp_path / "side.pdf"
+    c = canvas.Canvas(str(path), pagesize=A4)
+    c.setPageRotation(degrees)
+    c.drawString(60, 700, "Vessel: Corrin Bay")
+    c.drawString(60, 680, "Voyage No: 12W")
+    c.save()
+    result = parse(path)
+    assert {f["name"]: f["value"] for f in result.fields} == {
+        "vessel_name": "Corrin Bay",
+        "voyage_number": "12W",
+    }
+    assert result.source_map["turned_pages"] == {"1": 360 - degrees}
+    assert verify(result.source_map, path) == []
+
+
+def test_filled_form_fields_are_read_and_ticks_are_listed(tmp_path: Path) -> None:
+    path = tmp_path / "form.pdf"
+    c = canvas.Canvas(str(path), pagesize=A4)
+    for i in range(6):
+        c.drawString(60, 600 - 14 * i, "Printed line of the form")
+    c.drawString(60, 705, "Vessel:")
+    c.acroForm.textfield(name="ship", value="Corrin Bay", x=110, y=700, width=200, height=18, fontSize=10)
+    c.acroForm.checkbox(name="loaded", checked=True, x=60, y=660)
+    c.save()
+    result = parse(path)
+    assert "Vessel: Corrin Bay" in result.markdown
+    assert {f["name"]: f["value"] for f in result.fields} == {"vessel_name": "Corrin Bay"}
+    assert [o["reason"] for o in result.source_map["omitted"]] == ["ticked box or button"]
+    assert verify(result.source_map, path) == []
+    broken = json.loads(json.dumps(result.source_map).replace("Corrin", "Carrin"))
+    assert len(verify(broken, path)) == 1

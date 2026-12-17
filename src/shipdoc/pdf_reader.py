@@ -11,6 +11,7 @@ from typing import Any
 import pdfplumber
 
 from .model import Word
+from .pdf_pages import field_words, form_and_notes, is_level, turned
 
 _BOLD = re.compile(r"bold|black|heavy|demi", re.I)
 _ITALIC = re.compile(r"italic|oblique", re.I)
@@ -37,13 +38,8 @@ class Page:
     shade_edges: list[tuple[float, float, float]] = field(default_factory=list)
     omitted: list[dict[str, Any]] = field(default_factory=list)  # text left out, with the reason
     pictured: float = 0.0  # share of the page covered by images
+    turned: int = 0  # degrees clockwise, for pages stored sideways
     drawn: int = 0  # curves: some producers print letters as outlines
-
-
-def is_level(char: dict[str, Any]) -> bool:
-    """Printed left to right, within about three degrees."""
-    a, b = char["matrix"][:2]
-    return a > 0 and abs(b) <= 0.05 * a
 
 
 def read_pdf(path: str | Path, max_pages: int | None = None) -> list[Page]:
@@ -52,10 +48,13 @@ def read_pdf(path: str | Path, max_pages: int | None = None) -> list[Page]:
         if max_pages is not None and len(pdf.pages) > max_pages:
             raise ValueError(f"the document has {len(pdf.pages)} pages, the limit is {max_pages}")
         for number, raw in enumerate(pdf.pages, 1):
-            page = Page(number, float(raw.width), float(raw.height))
+            raw, degrees = turned(raw)
+            page = Page(number, float(raw.width), float(raw.height), turned=degrees)
             # Some producers fake bold by printing a glyph twice, slightly offset.
             clean = raw.dedupe_chars(tolerance=1)
-            page.omitted = _rotated([c for c in clean.chars if not is_level(c)], number)
+            filled, notes = form_and_notes(raw)
+            page.words = [w for f in filled for w in field_words(f)]
+            page.omitted = _rotated([c for c in clean.chars if not is_level(c)], number) + notes
             clean = clean.filter(lambda o: o["object_type"] != "char" or is_level(o))
             area = page.width * page.height
             page.pictured = sum(float(i["width"]) * float(i["height"]) for i in raw.images) / area
@@ -135,4 +134,5 @@ def _rotated(chars: list[dict[str, Any]], number: int) -> list[dict[str, Any]]:
 
 def needs_ocr(page: Page) -> bool:
     """A page with (almost) no text layer that shows a picture or drawn letters is a scan."""
-    return len(page.words) < 5 and (page.pictured > 0.3 or page.drawn > 200)
+    printed = sum("field" not in w.source for w in page.words)
+    return printed < 5 and (page.pictured > 0.3 or page.drawn > 200)

@@ -12,6 +12,7 @@ from typing import Any
 
 import docx
 from docx.document import Document
+from docx.oxml import parse_xml
 from docx.oxml.ns import qn
 from docx.table import Table
 from docx.text.paragraph import Paragraph
@@ -25,7 +26,14 @@ _REMOVE |= {f"{_MC}Fallback"}
 
 
 def open_docx(path: str | Path) -> Document:
+    return open_with_notes(path)[0]
+
+
+def open_with_notes(path: str | Path) -> tuple[Document, list[dict[str, Any]]]:
+    """The document, and the text that will not be part of its body."""
     doc = docx.Document(str(path))
+    omitted = [{"text": t, "reason": "page header or footer"} for t in page_furniture(doc)]
+    omitted += _notes(doc)
     body = doc.element.body
     for el in [e for e in body.iter() if e.tag in _REMOVE]:
         el.getparent().remove(el)
@@ -37,7 +45,24 @@ def open_docx(path: str | Path) -> Document:
         for child in reversed(list(el)):
             parent.insert(at, child)
         parent.remove(el)
-    return doc
+    return doc, omitted
+
+
+def _notes(doc: Document) -> list[dict[str, Any]]:
+    """Tracked deletions, footnotes, endnotes and comments."""
+    found = [("deleted text", el) for el in doc.element.body.iter(qn("w:del"), qn("w:moveFrom"))]
+    for part in doc.part.package.iter_parts():
+        name = str(part.partname).rsplit("/", 1)[-1]
+        if reason := {"footnotes.xml": "footnote", "endnotes.xml": "endnote"}.get(name):
+            found += [(reason, el) for el in parse_xml(part.blob).iter(qn(f"w:{reason}"))]
+        elif name == "comments.xml":
+            found += [("comment", el) for el in parse_xml(part.blob).iter(qn("w:comment"))]
+    out = []
+    for reason, el in found:
+        text = "".join(t.text or "" for t in el.iter(qn("w:t"), qn("w:delText"))).strip()
+        if text:
+            out.append({"text": text, "reason": reason})
+    return out
 
 
 def body_items(doc: Document) -> list[Paragraph | Table]:

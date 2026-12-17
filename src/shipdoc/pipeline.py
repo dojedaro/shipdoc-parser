@@ -41,12 +41,12 @@ class ParseResult:
             (out / name).write_text(text, encoding="utf-8", newline="\n")
 
 
-def read_blocks(path: Path, max_pages: int | None = None) -> tuple[list[Block], str, list[Any], list[str]]:
-    """Blocks, how they were read, text left out on purpose, and warnings about the rest."""
+def read_blocks(path: Path, max_pages: int | None = None) -> tuple[list[Block], dict[str, Any], list[str]]:
+    """Blocks, how they were read (for the source map), and warnings about what was not read."""
     suffix = path.suffix.lower()
     if suffix == ".docx":
         blocks, omitted = read_docx(path)
-        return blocks, "docx", omitted, []
+        return blocks, {"method": "docx", "omitted": omitted}, []
     if suffix != ".pdf":
         raise UnsupportedDocument(f"expected .pdf or .docx, got {suffix or 'no extension'}")
     pages = read_pdf(path, max_pages)
@@ -60,7 +60,12 @@ def read_blocks(path: Path, max_pages: int | None = None) -> tuple[list[Block], 
     ]
     method = "pdf" if not scans else "ocr" if len(scans) == len(pages) else "mixed"
     blocks = layout.analyse(pages)
-    return blocks, method, [o for p in pages for o in p.omitted], warnings
+    how = {
+        "method": method,
+        "omitted": [o for p in pages for o in p.omitted],
+        "turned_pages": {str(p.number): p.turned for p in pages if p.turned},
+    }
+    return blocks, how, warnings
 
 
 def _with_ocr(path: Path, pages: list[Page], scans: list[int]) -> list[Page]:
@@ -71,18 +76,23 @@ def _with_ocr(path: Path, pages: list[Page], scans: list[int]) -> list[Page]:
             f"page {scans[0]} is a scan; install the OCR extra: pip install shipdoc-parser[ocr]"
         ) from e
     read = {p.number: p for p in read_scan(path, scans)}
+    for number, scan in read.items():
+        seen = {w.text for w in scan.words}
+        page = pages[number - 1]
+        scan.words += [w for w in page.words if "field" in w.source and w.text not in seen]
+        scan.omitted = page.omitted
     return [read.get(p.number, p) for p in pages]
 
 
 def parse(path: str | Path, max_chunk_chars: int = 1200, max_pages: int | None = None) -> ParseResult:
     path = Path(path)
-    blocks, method, omitted, warnings = read_blocks(path, max_pages)
+    blocks, how, warnings = read_blocks(path, max_pages)
     rendered = render(blocks)
     if not rendered.segments:
         warnings.append("no text was found in this document")
     return ParseResult(
         markdown=rendered.markdown,
-        source_map=sourcemap.build(rendered, path, method) | {"omitted": omitted},
+        source_map=sourcemap.build(rendered, path, how["method"]) | how,
         chunks=[asdict(c) for c in chunking.chunk(rendered, max_chunk_chars)],
         fields=[
             {"name": f.name, "value": f.value, "evidence": [w.source for w in f.evidence]}

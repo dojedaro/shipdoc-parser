@@ -12,17 +12,16 @@ from docx.oxml.ns import qn
 from docx.table import Table
 from docx.text.paragraph import Paragraph
 
-from .docx_walk import body_items, cell_paragraphs, open_docx, page_furniture
+from .docx_walk import body_items, cell_paragraphs, open_with_notes
 from .layout import heading_style
 from .model import Block, Word
 
 
 def read_docx(path: str | Path) -> tuple[list[Block], list[dict[str, Any]]]:
     """The blocks of the document, and the text that was left out of them."""
-    doc = open_docx(path)
+    doc, omitted = open_with_notes(path)
     default = doc.styles["Normal"].font.size
     reader = _Reader(doc, float(default.pt) if default else 11.0)
-    omitted = [{"text": t, "reason": "page header or footer"} for t in page_furniture(doc)]
     return reader.blocks(), omitted
 
 

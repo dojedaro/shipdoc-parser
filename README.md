@@ -58,10 +58,10 @@ Python 3.11 or newer. One field from `fields.json`, with the boxes that prove it
 
 ## How it works
 
-1. **Read words with positions.** pdfplumber for PDFs, python-docx for Word, RapidOCR on the CPU for scanned pages, decided page by page. Word links, tracked insertions, form controls, text boxes and nested tables are read too.
+1. **Read words with positions.** pdfplumber for PDFs, python-docx for Word, RapidOCR on the CPU for scanned pages, decided page by page. Filled PDF form fields, Word links, tracked insertions, text boxes and nested tables are read too, and pages stored sideways are turned first.
 2. **Find the structure.** Ruled tables come from drawn lines. Tables without lines come from the empty gutters between columns. Columns are put in reading order, and text that runs over a page break is joined.
 3. **Write Markdown and the source map together**, so positions cannot drift apart. `shipdoc verify` opens the original again and compares every word.
-4. **Never drop text silently.** Page headers, footers and rotated stamps stay out of the Markdown but are listed in the source map under `omitted`, with the reason. A test checks that every character of all 49 PDFs and 27 Word files here is in one place or the other, apart from list numbers and bullets, which Markdown writes itself.
+4. **Never drop text silently.** Page headers and footers, rotated stamps, ticked boxes, comments, footnotes and tracked deletions stay out of the Markdown but are listed in the source map under `omitted`, with the reason. A test checks that every character of all 49 PDFs and 27 Word files here is in one place or the other, apart from list numbers and bullets, which Markdown writes itself.
 5. **Cut chunks at headings**, with the heading path attached and table headers repeated when a long table is split.
 6. **Extract fields with rules.** IMO numbers must pass their check digit. Every value points at the words it was read from.
 
@@ -75,7 +75,7 @@ There is no language model in this pipeline, so the same file gives the same out
 - Most of the lost PDF table score comes from 4 of the 16 documents, where a letterhead or a tight table without lines was split or merged wrongly.
 - `verify` proves that a word was copied correctly. It does not prove that the structure around it is right, and it does not check OCR.
 - Text printed sideways, such as vertical column labels, is listed under `omitted` and not placed in its table.
-- Word footnotes and comments are not read.
+- Text inside a picture on a normal typed page is not read. If a picture covers most of the page, the parser prints a warning.
 - English only.
 
 ## Repeat the evaluation

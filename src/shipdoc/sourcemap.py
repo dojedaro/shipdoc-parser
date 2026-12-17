@@ -13,7 +13,7 @@ from docx.table import Table
 
 from .docx_walk import body_items, cell_paragraphs, open_docx
 from .markdown import Rendered
-from .pdf_reader import is_level
+from .pdf_pages import form_and_notes, is_level, turned
 
 VERSION = 1
 
@@ -95,13 +95,22 @@ def _squash(text: str) -> str:
 def _pdf_texts(segments: list[dict[str, Any]], path: str | Path) -> list[str]:
     out = []
     with pdfplumber.open(path) as pdf:
-        pages = [p.dedupe_chars(tolerance=1) for p in pdf.pages]
+        raw = [turned(p)[0] for p in pdf.pages]
+        pages = [p.dedupe_chars(tolerance=1) for p in raw]
+        filled: dict[int, list[dict[str, Any]]] = {}
         chars = [[c for c in p.chars if is_level(c)] for p in pages]
         for s in segments:
+            number = s["source"]["page"]
             x0, top, x1, bottom = s["source"]["bbox"]
+            if "field" in s["source"]:
+                if number not in filled:
+                    filled[number] = form_and_notes(raw[number - 1])[0]
+                here = [f["value"] for f in filled[number] if f["source"]["bbox"] == s["source"]["bbox"]]
+                out.append(next((t for v in here for t in v.split() if t == s["text"]), " ".join(here)))
+                continue
             hit = [
                 c
-                for c in chars[s["source"]["page"] - 1]
+                for c in chars[number - 1]
                 if x0 <= (c["x0"] + c["x1"]) / 2 <= x1 and top <= (c["top"] + c["bottom"]) / 2 <= bottom
             ]
             out.append("".join(c["text"] for c in sorted(hit, key=lambda c: c["x0"])))
