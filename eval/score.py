@@ -228,6 +228,8 @@ def score(markdown: str, truth: dict[str, Any]) -> dict[str, float | None]:
         return Counter(b["text"] for b in blocks if b["type"] == "heading")
 
     text = " ".join(_words(got))
+    # A footer may repeat words that the body also says, so only extra copies are leaks.
+    body = " ".join(_words(want))
     furniture = [norm(f) for f in truth.get("furniture", [])]
     return {
         "text": SequenceMatcher(None, _words(got), _words(want), autojunk=False).ratio(),
@@ -238,7 +240,9 @@ def score(markdown: str, truth: dict[str, Any]) -> dict[str, float | None]:
             Counter(w for b in got for w in b.get("styled", [])),
             Counter(w for b in want for w in b.get("styled", [])),
         ),
-        "furniture": sum(f not in text for f in furniture) / len(furniture) if furniture and text else None,
+        "furniture": sum(text.count(f) <= body.count(f) for f in furniture) / len(furniture)
+        if furniture and text
+        else None,
     }
 
 

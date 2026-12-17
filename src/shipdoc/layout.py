@@ -13,7 +13,7 @@ from statistics import median
 
 from .model import Block, Word, join
 from .pdf_reader import Page
-from .tables import TableRegion, aligned_table, ruled_tables
+from .tables import TableRegion, aligned_table, find_gutters, is_header_of, ruled_tables
 
 BULLET = re.compile(r"^[•◦▪●○■□‣∙·\uf0b7\uf0a7\uf06f–—\-*]$")
 ORDERED = re.compile(r"^\(?(?:\d{1,2}|[a-z]|[ivx]{1,4})[.)]$|^\d{1,2}(?:\.\d{1,2})+[.)]?$")
@@ -196,18 +196,21 @@ def split_flows(items: list[Item]) -> list[Flow]:
 
 
 def _is_prose_columns(band: list[Item], x: float) -> bool:
-    """Side-by-side text columns, as opposed to the two columns of a table."""
-    lines = [i for i in band if isinstance(i, Line)]
-    sides = [[i for i in lines if i.x1 <= x], [i for i in lines if i.x0 >= x]]
-    if min(len(s) for s in sides) < 4:
+    """Side-by-side text columns, as opposed to the columns of one table.
+
+    At least one side must look like running text, and the other must be a column of its
+    own (it may hold a table or a list), not a narrow strip of labels.
+    """
+    sides = [[i for i in band if i.x1 <= x], [i for i in band if i.x0 >= x]]
+    widths = [max(i.x1 for i in s) - min(i.x0 for i in s) if s else 0 for s in sides]
+    if min(len(s) for s in sides) < 4 or min(widths) < 0.35 * sum(widths):
         return False
-    for side in sides:
-        width = max(i.x1 for i in side) - min(i.x0 for i in side)
-        if median(i.x1 - i.x0 for i in side) < 0.5 * width:
-            return False
-        if median(len(i.words) for i in side) < 4:
-            return False
-    return True
+    running = 0
+    for side, width in zip(sides, widths, strict=True):
+        lines = [i for i in side if isinstance(i, Line)]
+        full = [i for i in lines if i.x1 - i.x0 > 0.7 * width and len(i.words) >= 5]
+        running += len(full) >= max(4, 0.5 * len(lines))
+    return running >= 1
 
 
 # --- lines -> paragraphs, lists, tables ------------------------------------------------------
@@ -224,6 +227,7 @@ def build_paras(flow: Flow, page: Page, leading: dict[float, float]) -> list[Par
             rows.append([it] if isinstance(it, Line) else it)
     wide = 0.5 * (flow.x1 - flow.x0)
     separators = [r.pos for r in page.rules if r.horizontal and r.end - r.start > wide]
+    separators += [y for y, x0, x1 in page.shade_edges if x1 - x0 > wide and x0 < flow.x1 and x1 > flow.x0]
 
     out: list[Para] = []
     pending: list[Line] = []
@@ -236,8 +240,16 @@ def build_paras(flow: Flow, page: Page, leading: dict[float, float]) -> list[Par
             made = row.block, row.columns
         elif len(row) >= 2:
             end = _table_extent(rows, i)
-            chunk = [[f.words for f in r] for r in rows[i:end] if isinstance(r, list)]
-            made = aligned_table(chunk, separators)
+            body = [[w for f in r for w in f.words] for r in rows[i:end] if isinstance(r, list)]
+            gutters = find_gutters(body) if len(body) > 1 else []
+            # A header whose labels sit close together was read as ordinary lines of text.
+            for n in (1, 2, 3):
+                above = pending[-n:]
+                if gutters and len(above) == n and is_header_of(above[0].words, body[0], gutters):
+                    body[:0] = [line.words for line in above]
+                    del pending[-n:]
+                    break
+            made = aligned_table(body, gutters, separators)
         if made:
             out += _paragraphs(pending, flow, leading)
             pending = []
@@ -263,15 +275,29 @@ def _table_extent(rows: list[list[Line] | TableRegion], start: int) -> int:
         gap = min(f.top for f in row) - max(f.bottom for f in prev)
         if gap > 1.8 * size:
             break
-        if len(row) == 1:
-            # A wrapped cell sits under a later column; text at the left edge ends the table.
-            under = any(abs(row[0].x0 - x) < 3 for x in starts if x > min(starts) + 3)
-            if not under or gap > 0.6 * size:
-                break
+        if len(row) == 1 and not _belongs(row[0], rows, end, gap, starts):
+            break
         starts |= {f.x0 for f in row}
         prev = row
         end += 1
     return end
+
+
+def _belongs(
+    line: Line, rows: list[list[Line] | TableRegion], at: int, gap: float, starts: set[float]
+) -> bool:
+    """Is a lone piece of text between table rows part of the table?"""
+    left = min(starts)
+    if any(abs(line.x0 - x) < 3 for x in starts if x > left + 3):
+        return gap < 0.6 * line.size  # a wrapped cell under a later column
+    if abs(line.x0 - left) > 3:
+        return False
+    after = rows[at + 1] if at + 1 < len(rows) else None
+    if isinstance(after, list) and len(after) >= 2 and abs(after[0].x0 - left) < 3:
+        # A section title or a wrapped first cell, when the same columns go on below it.
+        same = sum(any(abs(f.x0 - x) < 3 for x in starts) for f in after)
+        return same >= 2 and after[0].top - line.bottom < 1.3 * line.size
+    return gap < 0.25 * line.size and line.x1 - line.x0 < 12 * line.size
 
 
 def _paragraphs(lines: list[Line], flow: Flow, leading: dict[float, float]) -> list[Para]:

@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+from bisect import bisect
 from dataclasses import dataclass
+from statistics import median
 
 from .model import Block, Word
 from .pdf_reader import Rule
@@ -131,51 +133,158 @@ def ruled_tables(words: list[Word], rules: list[Rule]) -> list[TableRegion]:
     return found
 
 
-def aligned_table(rows: list[list[list[Word]]], separators: list[float]) -> tuple[Block, list[float]] | None:
-    """Build a table from printed lines that were split at wide gaps.
+# --- tables without a full grid --------------------------------------------------------------
+#
+# `rows` below is a list of printed lines, each a list of words from left to right.
 
-    `rows` holds the fragments of each line. `separators` are the y positions of wide
-    horizontal rules, which mark true row borders when a table has them.
-    """
-    multi = [r for r in rows if len(r) >= 2]
-    if len(multi) < 2:
-        return None
-    # Columns are the x ranges left after merging overlapping fragments of multi-part lines.
-    cols: list[list[float]] = []
-    for a, b in sorted((f[0].x0, f[-1].x1) for r in multi for f in r):
-        if cols and a <= cols[-1][1] + 1:
-            cols[-1][1] = max(cols[-1][1], b)
-        else:
-            cols.append([a, b])
-    if len(cols) < 2:
-        return None
+Gutter = tuple[float, float]
 
-    def column(f: list[Word]) -> int:
-        mid = (f[0].x0 + f[-1].x1) / 2
-        inside = [i for i, (a, b) in enumerate(cols) if a <= mid <= b]
-        return inside[0] if inside else min(range(len(cols)), key=lambda i: abs(cols[i][0] - f[0].x0))
 
-    top_edge = min(f[0].top for f in rows[0])
-    bottom_edge = max(w.bottom for f in rows[-1] for w in f)
-    inner = [y for y in _cluster(separators) if top_edge < y < bottom_edge]
-    ruled_body = len(inner) >= max(2, 0.4 * len(rows))
-
-    out: list[list[list[Word]]] = []
-    last_bottom = 0.0
+def find_gutters(rows: list[list[Word]]) -> list[Gutter]:
+    """Vertical strips that (almost) no line crosses and that the text lines up against."""
+    size = median(w.size for r in rows for w in r)
+    left, right = min(w.x0 for r in rows for w in r), max(w.x1 for r in rows for w in r)
+    step = 0.5
+    crossed = [0] * (int((right - left) / step) + 2)
     for r in rows:
-        placed: list[list[Word]] = [[] for _ in cols]
-        for f in r:
-            placed[column(f)] += f
-        top = min(f[0].top for f in r)
-        size = max(w.size for f in r for w in f)
-        new_row = any(last_bottom - 2 <= y <= top + 2 for y in inner)
-        close = top - last_bottom < 0.45 * size
-        if out and not new_row and (ruled_body or (close and not placed[0])):
-            for cell, extra in zip(out[-1], placed, strict=True):
-                cell += extra
-        else:
-            out.append(placed)
-        last_bottom = max(w.bottom for f in r for w in f)
-    if len(out) < 2:
+        bins = {b for w in r for b in range(int((w.x0 - left) / step), int((w.x1 - left) / step) + 1)}
+        for b in bins:
+            crossed[b] += 1
+    allowed = len(rows) // 10  # a total or section line may run across a gutter
+    out: list[Gutter] = []
+    start: int | None = None
+    for b, n in enumerate(crossed):
+        if n <= allowed:
+            start = b if start is None else start
+        elif start is not None:
+            a, z = left + start * step, left + b * step
+            wide = z - a > size
+            if start > 0 and (wide or (z - a > max(2.5, 0.3 * size) and _lined_up(rows, a, z))):
+                out.append((a, z))
+            start = None
+    return _without_slivers(rows, out, size)
+
+
+def _lined_up(rows: list[list[Word]], left: float, right: float) -> bool:
+    """For a narrow gap: most lines must start a word at its right edge or end one at its left."""
+    starts = sum(any(abs(w.x0 - right) < 1.5 for w in r) for r in rows)
+    ends = sum(any(abs(w.x1 - left) < 1.5 for w in r) for r in rows)
+    return len(rows) >= 4 and max(starts, ends) >= 0.6 * len(rows)
+
+
+def _without_slivers(rows: list[list[Word]], gutters: list[Gutter], size: float) -> list[Gutter]:
+    """Drop a gutter that only splits one cell, such as `Distance (nm)` over right-aligned numbers."""
+    for i, (a, z) in enumerate(gutters):
+        rest = gutters[:i] + gutters[i + 1 :]
+        cells = [cut(r, gutters) for r in rows]
+        for column in (i, i + 1):
+            users = [c for c in cells if c[column]]
+            if len(users) <= 1 and len(rows) > 2:
+                both = users and users[0][i] and users[0][i + 1]
+                if both and users[0][i + 1][0].x0 - users[0][i][-1].x1 < size:
+                    return _without_slivers(rows, rest, size)
+    return gutters
+
+
+def cut(row: list[Word], gutters: list[Gutter]) -> list[list[Word]]:
+    """Split one printed line into cells. Text that runs across a gutter stays in one cell."""
+    cells: list[list[Word]] = [[] for _ in range(len(gutters) + 1)]
+    previous: Word | None = None
+    column = 0
+    for w in row:
+        touching = previous is not None and w.x0 - previous.x1 < 0.45 * max(w.size, 1)
+        crosses = any(w.x0 < a and w.x1 > z for a, z in gutters)
+        home = sum(w.cx > (a + z) / 2 for a, z in gutters)
+        if not (touching and (crosses or _spilled(cells[column], gutters))):
+            column = max(column, home)
+        cells[column].append(w)
+        previous = w
+    return cells
+
+
+def _spilled(cell: list[Word], gutters: list[Gutter]) -> bool:
+    return any(w.x0 < a and w.x1 > z for w in cell for a, z in gutters)
+
+
+def is_header_of(line: list[Word], first_row: list[Word], gutters: list[Gutter]) -> bool:
+    """True when a tightly spaced line of text is really the header above `first_row`."""
+    parts = [c for c in cut(line, gutters) if c]
+    size = median(w.size for w in line)
+    if len(parts) < max(2, len(gutters)) or size > median(w.size for w in first_row) + 0.6:
+        return False
+    gap = min(w.top for w in first_row) - max(w.bottom for w in line)
+    edges = [min(w.x0 for w in first_row), *(z for _, z in gutters)]
+    ends = [a for a, _ in gutters]
+    placed = sum(
+        any(abs(p[0].x0 - e) < 3 for e in edges) or any(abs(p[-1].x1 - e) < 3 for e in ends) for p in parts
+    )
+    return -1 <= gap < 1.3 * size and placed >= 0.6 * len(parts)
+
+
+def aligned_table(
+    rows: list[list[Word]], gutters: list[Gutter], separators: list[float]
+) -> tuple[Block, list[float]] | None:
+    """Build a table from printed lines, its column gutters and any horizontal rules."""
+    if len(rows) < 2 or not gutters:
         return None
-    return Block("table", rows=[[reading_order(c) for c in r] for r in out]), [c[0] for c in cols]
+    top, bottom = min(w.top for w in rows[0]), max(w.bottom for w in rows[-1])
+    inner = [y for y in _cluster(separators) if top < y < bottom]
+    if len(inner) >= max(1, 0.3 * (len(rows) - 1)) and _rules_between_lines(rows, inner):
+        bands: list[list[Word]] = [[] for _ in range(len(inner) + 1)]
+        for w in (w for r in rows for w in r):
+            bands[bisect(inner, w.cy)].append(w)
+        grid = [_stack(b, gutters) for b in bands if b]
+    else:
+        grid = _group_lines(rows, gutters)
+    if len(grid) < 2:
+        return None
+    ordered = [[reading_order(c) for c in r] for r in grid]
+    return Block("table", rows=ordered), [min(w.x0 for r in rows for w in r), *(z for _, z in gutters)]
+
+
+def _rules_between_lines(rows: list[list[Word]], rules: list[float]) -> bool:
+    """Rules under every row split the table; a single rule under the header does not."""
+    if len(rows) == 2 or len(rules) > 1:
+        tops = [min(w.top for w in r) for r in rows]
+        bands = {bisect(rules, t) for t in tops}
+        tallest = max(sum(bisect(rules, t) == b for t in tops) for b in bands)
+        return tallest <= 5
+    return False
+
+
+def _stack(words: list[Word], gutters: list[Gutter]) -> list[list[Word]]:
+    """Cells of one ruled row that may hold several printed lines."""
+    cells: list[list[Word]] = [[] for _ in range(len(gutters) + 1)]
+    lines: dict[int, list[Word]] = {}
+    for w in sorted(words, key=lambda w: (w.cy, w.x0)):
+        key = next((k for k in lines if abs(k / 100 - w.cy) < 0.4 * max(w.height, 1)), round(w.cy * 100))
+        lines.setdefault(key, []).append(w)
+    for line in lines.values():
+        for c, part in enumerate(cut(sorted(line, key=lambda w: w.x0), gutters)):
+            cells[c] += part
+    return cells
+
+
+def _group_lines(rows: list[list[Word]], gutters: list[Gutter]) -> list[list[list[Word]]]:
+    """Without rules, spacing tells a wrapped cell from a new row."""
+    size = median(w.size for r in rows for w in r)
+    tops, bottoms = [min(w.top for w in r) for r in rows], [max(w.bottom for w in r) for r in rows]
+    gaps = [t - b for t, b in zip(tops[1:], bottoms, strict=False)]
+    two_spacings = max(gaps) - min(gaps) > 0.25 * size and min(gaps) < 0.45 * size
+    limit = (max(min(gaps), 0) + sorted(gaps)[int(0.9 * (len(gaps) - 1))]) / 2
+    out: list[list[list[Word]]] = []
+    for i, r in enumerate(rows):
+        cells = cut(r, gutters)
+        filled = sum(bool(c) for c in cells)
+        if i == 0:
+            fresh = True
+        elif two_spacings:
+            fresh = gaps[i - 1] > limit or (bool(cells[0]) and filled > 0.7 * len(cells))
+        else:
+            fresh = bool(cells[0]) or gaps[i - 1] >= 0.45 * size
+        if fresh:
+            out.append(cells)
+        else:
+            for cell, extra in zip(out[-1], cells, strict=True):
+                cell += extra
+    return out

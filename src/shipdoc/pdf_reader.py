@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
+from typing import Any
 
 import pdfplumber
 
@@ -31,6 +32,8 @@ class Page:
     height: float
     words: list[Word] = field(default_factory=list)
     rules: list[Rule] = field(default_factory=list)
+    # Top and bottom of shaded bands as (y, x0, x1): striped rows mark row borders.
+    shade_edges: list[tuple[float, float, float]] = field(default_factory=list)
 
 
 def read_pdf(path: str | Path) -> list[Page]:
@@ -61,7 +64,10 @@ def read_pdf(path: str | Path) -> list[Page]:
                         size=round(float(w["size"]), 1),
                     )
                 )
-            for e in raw.edges:
+            for r in raw.rects:
+                if not r["stroke"] and 6 < r["height"] < 0.3 * page.height:
+                    page.shade_edges += [(r[k], r["x0"], r["x1"]) for k in ("top", "bottom")]
+            for e in _edges(raw):
                 horizontal = e["orientation"] == "h"
                 lo, hi = (e["x0"], e["x1"]) if horizontal else (e["top"], e["bottom"])
                 if hi - lo >= 4:
@@ -69,6 +75,21 @@ def read_pdf(path: str | Path) -> list[Page]:
                     page.rules.append(Rule(horizontal, float(pos), float(lo), float(hi)))
             pages.append(page)
     return pages
+
+
+def _edges(page: Any) -> list[dict[str, Any]]:
+    """Ruling lines, without the edges of shaded cells.
+
+    Word draws a border as a filled box a point or two thick and cell shading as a large
+    filled box, so an unstroked box only counts as a line when it is thin.
+    """
+    edges = [*page.curve_edges]
+    for line in page.lines:
+        edges.append(pdfplumber.utils.line_to_edge(line))
+    for rect in page.rects:
+        if rect["stroke"] or min(rect["width"], rect["height"]) <= 3:
+            edges += pdfplumber.utils.rect_to_edges(rect)
+    return edges
 
 
 def needs_ocr(pages: list[Page]) -> bool:

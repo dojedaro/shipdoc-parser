@@ -1,0 +1,51 @@
+# Marine Fuel Delivery Note
+
+Issued by **Pelagia Tern Ltd** in accordance with MARPOL Annex VI, Regulation 18.
+
+## Delivery details
+
+**Name of receiving** Aurelian Quest **IMO number** 8331998
+
+### vessel
+
+| Port of delivery | Newcastle, Australia | Date of delivery | 2026-09-14 |
+| --- | --- | --- | --- |
+| Barge / delivery | Gannet Fuel 4 | Delivery note no. | BDN-91293 |
+
+### truck
+
+## Product delivered
+
+| Product | Quantity | Density @15 C | Viscosity @50 | Sulphur (% | Flash point |
+| --- | --- | --- | --- | --- | --- |
+| | (MT) | (kg/m3) | C (cSt) | m/m) | (C) |
+
+| LSFO 0.5%S | 679.23 | 845.8 | 84.2 | 0.10 | 72 |
+| --- | --- | --- | --- | --- | --- |
+| MDO | 306.00 | 884.1 | 43.6 | 0.10 | 95 |
+| ULSFO | 639.86 | 877.7 | 364.4 | 0.49 | 79 |
+
+## Declaration
+
+We hereby declare that the fuel oil supplied to the above vessel **conforms to the requirements of MARPOL Annex VI**, Regulation 18.3, and that the sulphur content, asdeterminedbythesupplier'slaboratory, does not exceed the applicable limit.
+
+The vessel's representative signed this note **under protest** if quantities or quality are disputed; any dispute must be notified to the supplier in writing within 14 days of delivery.
+
+## Sampling and sealing
+
+- A continuous-drip sample was drawn at the vessel's bunker manifold throughout the delivery.
+- Four sealed samples were prepared: **one for the vessel**, one for the supplier, one for the MARPOL authority, and one retained by the barge.
+- The seal numbers were recorded on the sample labels and in thevessel'soilrecordbook.
+- The vessel's sample is to be retained on board for **not less than 12 months** from the date of delivery.
+
+## Acknowledgement
+
+| Supplier's representative | | Chief Engineer of the receiving vessel | |
+| --- | --- | --- | --- |
+| Name | K. Tanaka | Name | C/E Lars Eidsvold |
+| Signature | | Signature | |
+| Vessel stamp | | Supplier stamp | |
+
+## Notes
+
+Delivery temperature, **quantity corrections** and the tank sounding records of the receiving vessel are attached to the supplier's copy of this note. Nofree-waterwasobservedat the manifold sample point during delivery.
