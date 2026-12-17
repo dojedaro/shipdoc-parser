@@ -1,0 +1,177 @@
+{
+ "id": "dev-arrival",
+ "kind": "arrival report",
+ "origin": "reportlab",
+ "furniture": [
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "ARRIVAL REPORT",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Vessel",
+     "Orla Venture"
+    ],
+    [
+     "IMO number",
+     "9456783"
+    ],
+    [
+     "Voyage",
+     "0426N"
+    ],
+    [
+     "Date of report",
+     "21 Jan 2026"
+    ],
+    [
+     "Port of loading",
+     "Kessing"
+    ],
+    [
+     "Port of discharge",
+     "Amberwick Roads"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Fuel remaining on board at arrival",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "",
+     "HSFO",
+     "VLSFO",
+     "MGO"
+    ],
+    [
+     "ROB (MT)",
+     "0.0",
+     "388.5",
+     "61.2"
+    ],
+    [
+     "Consumed on passage (MT)",
+     "0.0",
+     "214.9",
+     "3.4"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Comments",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Distance sailed from last port was 2,104 nm at an average speed of 12.6 knots.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Stores received: none",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Crew changes: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "two off, two on",
+     "b": true,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Orla Venture",
+  "imo_number": "9456783",
+  "voyage_number": "0426N",
+  "report_date": "2026-01-21",
+  "port_of_loading": "Kessing",
+  "port_of_discharge": "Amberwick Roads",
+  "distance_nm": 2104,
+  "average_speed_kn": 12.6,
+  "fuel_rob": {
+   "HSFO": 0.0,
+   "VLSFO": 388.5,
+   "MGO": 61.2
+  }
+ }
+}

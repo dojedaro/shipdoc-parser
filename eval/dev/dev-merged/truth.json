@@ -1,0 +1,133 @@
+{
+ "id": "dev-merged",
+ "kind": "departure report",
+ "origin": "docx",
+ "furniture": [],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Departure Report",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Vessel particulars",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Ship's name",
+     "Tamsin Gale",
+     "IMO",
+     "9411367"
+    ],
+    [
+     "Report date",
+     "27-Nov-2025",
+     "Voyage no.",
+     "TG 31/25"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Bunkers",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Grade",
+     "Quantity (MT)",
+     "",
+     "Remarks"
+    ],
+    [
+     "",
+     "Consumed",
+     "ROB",
+     ""
+    ],
+    [
+     "VLSFO",
+     "12.4",
+     "701.3",
+     "Change-over completed\nbefore entering ECA"
+    ],
+    [
+     "LSMGO",
+     "6.0",
+     "142.8",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "runs": [
+    {
+     "t": "Notes",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Departure draughts were 11.20 m forward and 11.45 m aft. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Tamsin Gale",
+  "imo_number": "9411367",
+  "voyage_number": "TG 31/25",
+  "report_date": "2025-11-27",
+  "fuel_rob": {
+   "VLSFO": 701.3,
+   "LSMGO": 142.8
+  }
+ }
+}

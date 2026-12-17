@@ -1,0 +1,113 @@
+{
+ "id": "dev-nor",
+ "kind": "notice of readiness",
+ "origin": "reportlab",
+ "furniture": [
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Notice of Readiness",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "To: Charterers and receivers at Port Sundmark",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Please be advised that ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "MV Quillon Star",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ", IMO 9387425, arrived at Port Sundmark anchorage at 0615 hours local time on 2 April 2026 in position 57°41.2'N 011°38.9'E and is ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "in all respects ready",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " to discharge her cargo of 24,500 MT of fertiliser in bulk in accordance with the terms of the charter party dated 18 February 2026.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Kindly acknowledge receipt by signing below. Laytime counts as per charter party.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Cargo on board",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Hold",
+     "Commodity",
+     "Quantity (MT)"
+    ],
+    [
+     "1",
+     "Urea, granular, in bulk, for agricultural use only",
+     "8,200"
+    ],
+    [
+     "2",
+     "Urea, granular",
+     "8,100"
+    ],
+    [
+     "3",
+     "Ammonium sulphate",
+     "8,200"
+    ]
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "MV Quillon Star",
+  "imo_number": "9387425",
+  "latitude": "57°41.2'N",
+  "longitude": "011°38.9'E"
+ }
+}

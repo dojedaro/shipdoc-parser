@@ -1,0 +1,75 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+import pytest
+
+from shipdoc import parse
+from shipdoc.fields import extract, parse_date, valid_imo
+from shipdoc.model import Block, Word
+
+DEV = Path(__file__).parents[1] / "eval" / "dev"
+
+
+def paragraph(text: str) -> Block:
+    return Block("paragraph", [Word(w, {"n": i}) for i, w in enumerate(text.split())])
+
+
+def table(*rows: list[str]) -> Block:
+    return Block("table", rows=[[[Word(w, {}) for w in c.split()] for c in r] for r in rows])
+
+
+def values(*blocks: Block) -> dict[str, object]:
+    return {f.name: f.value for f in extract(list(blocks))}
+
+
+def test_imo_check_digit() -> None:
+    assert valid_imo("9074729")
+    assert not valid_imo("9074728")
+    assert not valid_imo("907472")
+
+
+def test_an_imo_number_that_fails_the_check_is_left_out() -> None:
+    assert "imo_number" not in values(paragraph("IMO: 9074728"))
+
+
+@pytest.mark.parametrize(
+    ("text", "iso"),
+    [
+        ("14 March 2026", "2026-03-14"),
+        ("21-JAN-26", "2026-01-21"),
+        ("March 3rd, 2026", "2026-03-03"),
+        ("2026/02/09", "2026-02-09"),
+        ("25.12.2025", "2025-12-25"),
+        ("04/05/2026", None),  # day or month first? Ambiguous, so no guess
+        ("31 February 2026", None),
+        ("n/a", None),
+    ],
+)
+def test_dates(text: str, iso: str | None) -> None:
+    assert parse_date(text) == iso
+
+
+def test_several_labels_on_one_line() -> None:
+    got = values(paragraph("Vessel: Corrin Bay Voyage No: 12W IMO: 9321483"))
+    assert got == {"vessel_name": "Corrin Bay", "voyage_number": "12W", "imo_number": "9321483"}
+
+
+def test_rob_from_a_table_and_from_a_sentence() -> None:
+    by_table = values(table(["Fuel", "Used", "ROB"], ["VLSFO", "28.4", "1,612.7"]))
+    assert by_table["fuel_rob"] == {"VLSFO": 1612.7}
+    by_text = values(paragraph("ROB on arrival: VLSFO 388.5 MT, MGO 61.2 MT"))
+    assert by_text["fuel_rob"] == {"VLSFO": 388.5, "MGO": 61.2}
+
+
+def test_rob_under_a_two_row_header() -> None:
+    got = values(table(["Grade", "Quantity", ""], ["", "Consumed", "ROB"], ["LSMGO", "6.0", "142.8"]))
+    assert got["fuel_rob"] == {"LSMGO": 142.8}
+
+
+def test_evidence_points_at_the_printed_value() -> None:
+    result = parse(DEV / "dev-noon" / "doc.pdf")
+    by_source = {str(s["source"]): s["text"] for s in result.source_map["segments"]}
+    distance = next(f for f in result.fields if f["name"] == "distance_nm")
+    assert distance["value"] == 318
+    assert [by_source[str(e)] for e in distance["evidence"]] == ["318"]

@@ -1,0 +1,247 @@
+{
+ "id": "dev-noon",
+ "kind": "noon report",
+ "origin": "docx",
+ "furniture": [
+  "Larkfell Maritime - Fleet Operations",
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "DAILY NOON REPORT",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Vessel:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " MV Larkfell Dawn",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "IMO:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 9074729",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Voyage No:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " LD-118E",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " 14 March 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Position and progress",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Item",
+     "Value"
+    ],
+    [
+     "Latitude",
+     "24°18.4'N"
+    ],
+    [
+     "Longitude",
+     "061°02.7'E"
+    ],
+    [
+     "Distance run (nm)",
+     "318"
+    ],
+    [
+     "Average speed (kn)",
+     "13.2"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Fuel",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Grade",
+     "Consumed (MT)",
+     "ROB (MT)"
+    ],
+    [
+     "VLSFO",
+     "28.4",
+     "612.7"
+    ],
+    [
+     "LSMGO",
+     "1.1",
+     "84.0"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Remarks",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Fresh water produced: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "14 MT",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "No. 2 generator under planned maintenance, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "completed 1130 LT",
+     "b": false,
+     "i": true
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Next weather routing call at 1800 UTC",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "MV Larkfell Dawn",
+  "imo_number": "9074729",
+  "voyage_number": "LD-118E",
+  "report_date": "2026-03-14",
+  "latitude": "24°18.4'N",
+  "longitude": "061°02.7'E",
+  "distance_nm": 318,
+  "average_speed_kn": 13.2,
+  "fuel_rob": {
+   "VLSFO": 612.7,
+   "LSMGO": 84.0
+  }
+ }
+}

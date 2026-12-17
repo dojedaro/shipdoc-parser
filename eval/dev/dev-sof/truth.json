@@ -1,0 +1,400 @@
+{
+ "id": "dev-sof",
+ "kind": "statement of facts",
+ "origin": "docx",
+ "furniture": [
+  "Port Agency Brannick & Co.",
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Statement of Facts",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "This statement records the port call of ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "MV Tessaly Reach",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " at Port Orvane for loading ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "42,000 MT of milling wheat in bulk",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ". All times are local time. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Sequence of events",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Date",
+     "Time",
+     "Event",
+     "Remarks"
+    ],
+    [
+     "04-05-2026",
+     "0000",
+     "End of sea passage",
+     ""
+    ],
+    [
+     "04-05-2026",
+     "0510",
+     "NOR tendered",
+     "By e-mail"
+    ],
+    [
+     "04-05-2026",
+     "1020",
+     "Pilot on board",
+     ""
+    ],
+    [
+     "04-05-2026",
+     "1530",
+     "First line ashore",
+     "Berth 7"
+    ],
+    [
+     "05-05-2026",
+     "2040",
+     "Gangway down",
+     ""
+    ],
+    [
+     "05-05-2026",
+     "0150",
+     "Free pratique granted",
+     ""
+    ],
+    [
+     "05-05-2026",
+     "0600",
+     "Commenced loading",
+     "Holds 1 and 3"
+    ],
+    [
+     "05-05-2026",
+     "1110",
+     "Stopped, rain",
+     "Hatches closed"
+    ],
+    [
+     "06-05-2026",
+     "1620",
+     "Resumed loading",
+     ""
+    ],
+    [
+     "06-05-2026",
+     "2130",
+     "Shore crane breakdown",
+     "Crane 2, hydraulic leak"
+    ],
+    [
+     "06-05-2026",
+     "0240",
+     "Resumed loading",
+     "One gang"
+    ],
+    [
+     "06-05-2026",
+     "0750",
+     "Draught survey",
+     "Initial"
+    ],
+    [
+     "07-05-2026",
+     "1200",
+     "Stopped, rain",
+     ""
+    ],
+    [
+     "07-05-2026",
+     "1710",
+     "Resumed loading",
+     "All gangs"
+    ],
+    [
+     "07-05-2026",
+     "2220",
+     "Trimming",
+     "Holds 2 and 4"
+    ],
+    [
+     "07-05-2026",
+     "0330",
+     "Completed loading",
+     "42,000 MT"
+    ],
+    [
+     "08-05-2026",
+     "0840",
+     "Final draught survey",
+     ""
+    ],
+    [
+     "08-05-2026",
+     "1350",
+     "Cargo documents on board",
+     ""
+    ],
+    [
+     "08-05-2026",
+     "1800",
+     "Pilot on board",
+     ""
+    ],
+    [
+     "08-05-2026",
+     "2310",
+     "Vessel sailed",
+     ""
+    ],
+    [
+     "09-05-2026",
+     "0420",
+     "End of sea passage",
+     ""
+    ],
+    [
+     "09-05-2026",
+     "0930",
+     "NOR tendered",
+     "By e-mail"
+    ],
+    [
+     "09-05-2026",
+     "1440",
+     "Pilot on board",
+     ""
+    ],
+    [
+     "09-05-2026",
+     "1950",
+     "First line ashore",
+     "Berth 7"
+    ],
+    [
+     "10-05-2026",
+     "0000",
+     "Gangway down",
+     ""
+    ],
+    [
+     "10-05-2026",
+     "0510",
+     "Free pratique granted",
+     ""
+    ],
+    [
+     "10-05-2026",
+     "1020",
+     "Commenced loading",
+     "Holds 1 and 3"
+    ],
+    [
+     "10-05-2026",
+     "1530",
+     "Stopped, rain",
+     "Hatches closed"
+    ],
+    [
+     "11-05-2026",
+     "2040",
+     "Resumed loading",
+     ""
+    ],
+    [
+     "11-05-2026",
+     "0150",
+     "Shore crane breakdown",
+     "Crane 2, hydraulic leak"
+    ],
+    [
+     "11-05-2026",
+     "0600",
+     "Resumed loading",
+     "One gang"
+    ],
+    [
+     "11-05-2026",
+     "1110",
+     "Draught survey",
+     "Initial"
+    ],
+    [
+     "12-05-2026",
+     "1620",
+     "Stopped, rain",
+     ""
+    ],
+    [
+     "12-05-2026",
+     "2130",
+     "Resumed loading",
+     "All gangs"
+    ],
+    [
+     "12-05-2026",
+     "0240",
+     "Trimming",
+     "Holds 2 and 4"
+    ],
+    [
+     "12-05-2026",
+     "0750",
+     "Completed loading",
+     "42,000 MT"
+    ],
+    [
+     "13-05-2026",
+     "1200",
+     "Final draught survey",
+     ""
+    ],
+    [
+     "13-05-2026",
+     "1710",
+     "Cargo documents on board",
+     ""
+    ],
+    [
+     "13-05-2026",
+     "2220",
+     "Pilot on board",
+     ""
+    ],
+    [
+     "13-05-2026",
+     "0330",
+     "Vessel sailed",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Remarks",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Rain stoppages are ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "weather working day",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " exceptions under the charter party.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The Master protests the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "crane breakdown",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " for time lost.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Signed without prejudice by the agent, the Master and the shipper's representative.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "MV Tessaly Reach"
+ }
+}

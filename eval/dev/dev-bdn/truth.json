@@ -1,0 +1,165 @@
+{
+ "id": "dev-bdn",
+ "kind": "bunker delivery note",
+ "origin": "docx",
+ "furniture": [],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "BUNKER DELIVERY NOTE",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Vessel name",
+     "Corrin Bay",
+     "IMO No.",
+     "9321483"
+    ],
+    [
+     "Port of delivery",
+     "Marlhaven",
+     "Delivery date",
+     "2026-02-09"
+    ],
+    [
+     "Gross tonnage",
+     "31,240",
+     "Barge",
+     "Sable Tern"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "PRODUCT",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Property",
+     "Result",
+     "Limit"
+    ],
+    [
+     "Grade",
+     "VLSFO RMG 380",
+     ""
+    ],
+    [
+     "Density at 15 °C",
+     "0.9512",
+     "0.9910"
+    ],
+    [
+     "Viscosity at 50 °C (cSt)",
+     "184.6",
+     "380.0"
+    ],
+    [
+     "Sulphur (% m/m)",
+     "0.47",
+     "0.50"
+    ],
+    [
+     "Flash point (°C)",
+     "71",
+     "min 60"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "QUANTITY",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Delivered quantity: ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "650.214 MT",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " in vacuum.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "DECLARATION",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The supplier declares that the fuel supplied is in conformity with ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "MARPOL Annex VI, regulations 14.1 and 18.3",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", and that the sulphur content does not exceed ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "0.50% m/m",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Corrin Bay",
+  "imo_number": "9321483",
+  "report_date": "2026-02-09"
+ }
+}

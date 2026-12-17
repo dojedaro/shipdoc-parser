@@ -1,0 +1,355 @@
+{
+ "id": "dev-clauses",
+ "kind": "charter party recap",
+ "origin": "reportlab",
+ "furniture": [
+  "RIDER CLAUSES / MV NORDHAVN TRADER",
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Rider clauses",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "To the charter party dated 9 January 2026 between ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Nordhavn Tankers",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Cressida Trading",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "SPEED AND CONSUMPTION",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "The vessel shall maintain ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "about 12.5 knots",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " laden on 24 MT VLSFO in winds up to Beaufort force 4 and Douglas sea state 3, without adverse currents. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Time lost through ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "slow steaming ordered by Charterers",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " is for their account.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "HULL FOULING",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Clause text 3: if the vessel stays in tropical waters for more than 13 days, any under-performance until the next cleaning is for Charterers' account. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Clause text 4: if the vessel stays in tropical waters for more than 14 days, any under-performance until the next cleaning is for Charterers' account. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Clause text 5: if the vessel stays in tropical waters for more than 15 days, any under-performance until the next cleaning is for Charterers' account. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Clause text 6: if the vessel stays in tropical waters for more than 16 days, any under-performance until the next cleaning is for Charterers' account. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Clause text 7: if the vessel stays in tropical waters for more than 17 days, any under-performance until the next cleaning is for Charterers' account. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": true,
+   "runs": [
+    {
+     "t": "Clause text 8: if the vessel stays in tropical waters for more than 18 days, any under-performance until the next cleaning is for Charterers' account. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "These clauses continue in force for the whole period, and vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "MV NORDHAVN TRADER"
+ }
+}

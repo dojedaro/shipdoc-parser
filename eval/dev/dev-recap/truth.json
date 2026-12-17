@@ -1,0 +1,219 @@
+{
+ "id": "dev-recap",
+ "kind": "charter party recap",
+ "origin": "reportlab",
+ "furniture": [
+  "FIXTURE RECAP - PRIVATE AND CONFIDENTIAL",
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Charter Party Recap",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "We are pleased to confirm the following fixture, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "subject to receivers' approval",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " within two working days. Terms not stated here follow the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "GENCON 1994",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " form, logically amended.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Vessel and cargo",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "MV Halden Crest, 58,100 DWT on 12.8 metres, built 2014, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "geared with four 30 MT cranes",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ". Cargo is ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "55,000 MT of bauxite, 10 per cent more or less",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " in Owners' option, stowing about 28 cubic feet per tonne, loaded and discharged free of expense to the vessel.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Laytime and demurrage",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Laydays are 3 to 12 June 2026. Loading at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "15,000 MT",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " and discharging at ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "12,000 MT",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " per weather working day, Sundays and holidays excepted unless used. Demurrage is USD 18,500 per day pro rata and despatch is half demurrage on laytime saved at both ends.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Payment",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Freight is USD 21.40 per tonne, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "fully earned on completion of loading",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", and 95 per cent is payable within three banking days after signing and releasing bills of lading marked freight payable as per charter party. The balance is due with demurrage or despatch after right and true delivery.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Law and arbitration",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "English law applies and any dispute goes to arbitration in London under the ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "LMAA small claims procedure",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " when the amount claimed is below USD 100,000. Vessel encountered ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "south-westerly swell of 3.5 metres",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " from 0400 onwards and reduced to 82 RPM to limit slamming. The Master considers the loss of time ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "beyond the vessel's control",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": " and reserves the Owners' rights in full. Main engine parameters were normal throughout and no alarms were recorded.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "MV Halden Crest"
+ }
+}

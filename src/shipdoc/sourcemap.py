@@ -1,0 +1,123 @@
+"""Build `source-map.json`, look positions up in it, and prove it against the original file."""
+
+from __future__ import annotations
+
+import hashlib
+import re
+from bisect import bisect_right
+from pathlib import Path
+from typing import Any
+
+import docx
+import pdfplumber
+from docx.oxml.ns import qn
+from docx.table import Table
+from docx.text.paragraph import Paragraph
+
+from .markdown import Rendered
+
+VERSION = 1
+
+
+def build(rendered: Rendered, path: Path, method: str) -> dict[str, Any]:
+    """The source map: one segment per word, one entry per block, hashes of both ends."""
+    return {
+        "version": VERSION,
+        "document": path.name,
+        "document_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "markdown_sha256": hashlib.sha256(rendered.markdown.encode()).hexdigest(),
+        "method": method,
+        "units": "points from the top-left of the page" if method != "docx" else "word structure",
+        "blocks": [
+            {"id": b.id, "kind": b.kind, "md": [b.start, b.end], "source": _block_source(b, rendered)}
+            for b in rendered.blocks
+        ],
+        "segments": [{"md": [s.start, s.end], "text": s.text, "source": s.source} for s in rendered.segments],
+    }
+
+
+def _block_source(block: Any, rendered: Rendered) -> list[dict[str, Any]]:
+    inside = [s.source for s in rendered.segments if block.start <= s.start < block.end]
+    return merge_sources(inside)
+
+
+def merge_sources(sources: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Summarise word sources: one box per page for PDFs, one entry per block for DOCX."""
+    boxes: dict[int, list[float]] = {}
+    docx_blocks: list[int] = []
+    for s in sources:
+        if "bbox" in s:
+            x0, top, x1, bottom = s["bbox"]
+            b = boxes.setdefault(s["page"], [x0, top, x1, bottom])
+            boxes[s["page"]] = [min(b[0], x0), min(b[1], top), max(b[2], x1), max(b[3], bottom)]
+        elif s["block"] not in docx_blocks:
+            docx_blocks.append(s["block"])
+    return [{"page": p, "bbox": b} for p, b in boxes.items()] or [{"block": b} for b in docx_blocks]
+
+
+def lookup(source_map: dict[str, Any], start: int, end: int) -> list[dict[str, Any]]:
+    """Segments of the original that produced Markdown characters [start, end)."""
+    segments = source_map["segments"]
+    first = bisect_right([s["md"][1] for s in segments], start)
+    found = []
+    for s in segments[first:]:
+        if s["md"][0] >= end:
+            break
+        found.append(s)
+    return found
+
+
+def verify(source_map: dict[str, Any], path: str | Path) -> list[str]:
+    """Re-read every segment from the original file; return a list of mismatches.
+
+    This opens the document again and reads only the recorded location, so it does not
+    trust anything the parser kept in memory. Scans are skipped: they have no text to read.
+    """
+    if source_map["method"] == "ocr":
+        raise ValueError("an OCR source map points at pixels; there is no text layer to verify")
+    read = _pdf_texts if source_map["method"] == "pdf" else _docx_texts
+    segments = source_map["segments"]
+    problems = []
+    for s, actual in zip(segments, read(segments, path), strict=True):
+        if _squash(actual) != _squash(s["text"]):
+            problems.append(f"{s['source']}: expected {s['text']!r}, found {actual!r}")
+    return problems
+
+
+def _squash(text: str) -> str:
+    return re.sub(r"\s+", "", text)
+
+
+def _pdf_texts(segments: list[dict[str, Any]], path: str | Path) -> list[str]:
+    out = []
+    with pdfplumber.open(path) as pdf:
+        pages = [p.dedupe_chars(tolerance=1) for p in pdf.pages]
+        chars = [[c for c in p.chars if c["upright"]] for p in pages]
+        for s in segments:
+            x0, top, x1, bottom = s["source"]["bbox"]
+            hit = [
+                c
+                for c in chars[s["source"]["page"] - 1]
+                if x0 <= (c["x0"] + c["x1"]) / 2 <= x1 and top <= (c["top"] + c["bottom"]) / 2 <= bottom
+            ]
+            out.append("".join(c["text"] for c in sorted(hit, key=lambda c: c["x0"])))
+    return out
+
+
+def _docx_texts(segments: list[dict[str, Any]], path: str | Path) -> list[str]:
+    doc = docx.Document(str(path))
+    body = [e for e in doc.element.body.iterchildren() if e.tag in (qn("w:p"), qn("w:tbl"))]
+    tables: dict[int, list[Any]] = {}
+    out = []
+    for s in segments:
+        src = s["source"]
+        element = body[src["block"]]
+        if "cell" in src:
+            rows = tables.setdefault(src["block"], [list(r.cells) for r in Table(element, doc).rows])
+            r, c = src["cell"]
+            paragraph = rows[r][c].paragraphs[src["paragraph"]]
+        else:
+            paragraph = Paragraph(element, doc)
+        a, b = src["chars"]
+        out.append(paragraph.runs[src["run"]].text[a:b])
+    return out

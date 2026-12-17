@@ -1,0 +1,100 @@
+{
+ "id": "dev-manifest",
+ "kind": "cargo manifest",
+ "origin": "reportlab",
+ "furniture": [
+  "Page 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Cargo Manifest",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Vessel",
+     "Isolde Tide",
+     "Voyage",
+     "IT-044"
+    ],
+    [
+     "Load port",
+     "Varnmouth",
+     "Discharge port",
+     "Kessing"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Parcels",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "B/L No.",
+     "Description of goods",
+     "Packages",
+     "Weight (kg)"
+    ],
+    [
+     "VM-001",
+     "Machine parts, crated, keep dry, consigned to order of the issuing bank",
+     "14",
+     "22,410"
+    ],
+    [
+     "VM-002",
+     "Paper reels",
+     "120",
+     "96,000"
+    ],
+    [
+     "VM-003",
+     "Steel coils, oiled, with edge protectors and lashing certificates attached",
+     "36",
+     "540,250"
+    ],
+    [
+     "",
+     "Total",
+     "170",
+     "658,660"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Shipped on board in apparent good order and condition unless noted.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "Isolde Tide",
+  "voyage_number": "IT-044",
+  "port_of_loading": "Varnmouth",
+  "port_of_discharge": "Kessing"
+ }
+}
