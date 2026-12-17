@@ -6,7 +6,7 @@ Metrics (document averages, 0 to 1, higher is better)
   text        word-level similarity of all text, in order
   structure   F1 over (block type, text): right block, right type, right boundaries
   headings    F1 over heading text; levels are reported separately
-  tables      F1 over cells, each identified by row, column and text
+  tables      F1 over cells (row, column, text), with tables paired by best overlap
   emphasis    F1 over bold and italic words outside headings and tables
   furniture   share of page headers and footers left out
 """
@@ -27,7 +27,15 @@ def norm(text: str) -> str:
     text = html.unescape(text)
     for a, b in {"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-", "−": "-"}.items():
         text = text.replace(a, b)
-    return re.sub(r"\s+", " ", text.replace("\u00a0", " ")).strip().lower()
+    text = re.sub(r"\s+", " ", text.replace("\u00a0", " "))
+    return re.sub(r" (?=[.,;:!?)])", "", text).strip().lower()
+
+
+_MARKER = re.compile(r"\*{1,3}|_{1,3}")
+
+
+def _inside_word(md: str, start: int, end: int) -> bool:
+    return start > 0 and end < len(md) and md[start - 1].isalnum() and md[end].isalnum()
 
 
 def _runs(md: str) -> list[tuple[str, bool, bool]]:
@@ -43,8 +51,8 @@ def _runs(md: str) -> list[tuple[str, bool, bool]]:
             buffer += md[i + 1]
             i += 2
             continue
-        marker = re.match(r"\*{1,3}|_{1,3}(?=\S)|(?<=\S)_{1,3}", md[i:]) if md[i] in "*_" else None
-        if marker and md[i] == "_" and i and i + 1 < len(md) and md[i - 1].isalnum() and md[i + 1].isalnum():
+        marker = _MARKER.match(md, i)
+        if marker and md[i] == "_" and _inside_word(md, i, marker.end()):
             marker = None  # snake_case
         if marker:
             out.append((buffer, bold, italic))
@@ -152,15 +160,30 @@ def f1(got: Counter[Any], want: Counter[Any]) -> float | None:
     return 2 * hit / (sum(got.values()) + sum(want.values()))
 
 
-def _cells(blocks: list[Block]) -> Counter[Any]:
-    """Cells keyed by table, row, column and text; empty cells don't count."""
-    return Counter(
-        (t, r, c, text)
-        for t, b in enumerate(b for b in blocks if b["type"] == "table")
-        for r, row in enumerate(b["rows"])
-        for c, text in enumerate(row)
-        if text
+def _tables(blocks: list[Block]) -> list[Counter[Any]]:
+    """Each table as its cells, keyed by row, column and text; empty cells don't count."""
+    return [
+        Counter((r, c, text) for r, row in enumerate(b["rows"]) for c, text in enumerate(row) if text)
+        for b in blocks
+        if b["type"] == "table"
+    ]
+
+
+def table_f1(got: list[Block], want: list[Block]) -> float | None:
+    """Cell F1 after pairing tables by overlap, so one missed table can't shift the others."""
+    a, b = _tables(got), _tables(want)
+    if not b:
+        return None if not a else 0.0
+    pairs = sorted(
+        ((sum((x & y).values()), i, j) for i, x in enumerate(a) for j, y in enumerate(b)), reverse=True
     )
+    hit, used_a, used_b = 0, set(), set()
+    for n, i, j in pairs:
+        if i not in used_a and j not in used_b:
+            hit += n
+            used_a.add(i)
+            used_b.add(j)
+    return 2 * hit / sum(sum(t.values()) for t in [*a, *b])
 
 
 def _words(blocks: list[Block]) -> list[str]:
@@ -193,7 +216,7 @@ def score(markdown: str, truth: dict[str, Any]) -> dict[str, float | None]:
         "text": SequenceMatcher(None, _words(got), _words(want), autojunk=False).ratio(),
         "structure": f1(keyed(got), keyed(want)),
         "headings": f1(headings(got), headings(want)),
-        "tables": f1(_cells(got), _cells(want)),
+        "tables": table_f1(got, want),
         "emphasis": f1(
             Counter(w for b in got for w in b.get("styled", [])),
             Counter(w for b in want for w in b.get("styled", [])),

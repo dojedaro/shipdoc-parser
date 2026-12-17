@@ -46,7 +46,7 @@ def run_shipdoc(path: Path) -> tuple[str, dict[str, Any]]:
 def run_pymupdf4llm(path: Path) -> tuple[str, dict[str, Any]]:
     import pymupdf4llm
 
-    return pymupdf4llm.to_markdown(str(path), show_progress=False), {}
+    return pymupdf4llm.to_markdown(str(path), header=False, footer=False, show_progress=False), {}
 
 
 @lru_cache(maxsize=1)
