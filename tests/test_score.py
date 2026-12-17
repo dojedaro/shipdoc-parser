@@ -58,6 +58,12 @@ def test_a_missed_table_costs_only_itself() -> None:
     assert table_f1(read_markdown(second), want) == pytest.approx(2 * 4 / 12)
 
 
+def test_repeating_a_merged_cell_is_not_an_error() -> None:
+    once = read_markdown("| Fuel | | Note |\n|---|---|---|\n| Used | ROB | |\n")
+    repeated = read_markdown("| Fuel | Fuel | Note |\n|---|---|---|\n| Used | ROB | Note |\n")
+    assert table_f1(repeated, once) == 1
+
+
 def test_lost_emphasis_and_kept_footers_are_noticed() -> None:
     got = score(f"# NOON REPORT\n\nWind force 5, sea rough.\n\nPage 1\n\n{GOOD}", TRUTH)
     assert got["emphasis"] == 0

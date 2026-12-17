@@ -83,6 +83,23 @@ def _styled_words(runs: list[tuple[str, bool, bool]]) -> list[tuple[str, str]]:
     return out
 
 
+def _canonical(rows: list[list[str]]) -> list[list[str]]:
+    """Blank a cell that repeats its left or upper neighbour.
+
+    Some parsers print a merged cell once, others repeat it. Applied to output and truth
+    alike, this makes both styles score the same.
+    """
+    return [
+        [
+            ""
+            if (c and row[c - 1] == text) or (r and c < len(rows[r - 1]) and rows[r - 1][c] == text)
+            else text
+            for c, text in enumerate(row)
+        ]
+        for r, row in enumerate(rows)
+    ]
+
+
 def read_markdown(md: str) -> list[Block]:
     """A forgiving reader for the Markdown subset that document parsers emit."""
     md = re.sub(r"<!--.*?-->", "", md, flags=re.S)
@@ -113,7 +130,7 @@ def read_markdown(md: str) -> list[Block]:
                     cells = re.split(r"(?<!\\)\|", row.strip("|") if not row.startswith("||") else row[1:-1])
                     rows.append([_plain(c.strip()) for c in cells])
                 i += 1
-            blocks.append({"type": "table", "rows": [r for r in rows if any(r)]})
+            blocks.append({"type": "table", "rows": _canonical([r for r in rows if any(r)])})
             continue
         elif m := re.match(r"(?:[-*+•]|\d{1,3}[.)])\s+(.*)", line):
             flush()
@@ -139,7 +156,7 @@ def read_truth(truth: dict[str, Any]) -> list[Block]:
     for b in truth["blocks"]:
         if b["type"] == "table":
             rows = [[norm(c) for c in r] for r in b["rows"]]
-            out.append({"type": "table", "rows": [r for r in rows if any(r)]})
+            out.append({"type": "table", "rows": _canonical([r for r in rows if any(r)])})
             continue
         runs = [(r["t"], r.get("b", False), r.get("i", False)) for r in b["runs"]]
         out.append(
