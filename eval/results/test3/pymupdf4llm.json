@@ -1,0 +1,495 @@
+{
+ "split": "test3",
+ "parser": "pymupdf4llm",
+ "environment": {
+  "python": "3.11.9",
+  "machine": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "versions": {
+   "pdfplumber": "0.11.11",
+   "python-docx": "1.2.0",
+   "rapidocr": "3.10.1",
+   "pymupdf4llm": "2.2",
+   "docling": "2.159.1"
+  }
+ },
+ "summary": [
+  {
+   "format": "pdf",
+   "parser": "pymupdf4llm",
+   "documents": 24,
+   "text": 0.97,
+   "structure": 0.668,
+   "headings": 0.588,
+   "tables": 0.69,
+   "emphasis": 0.505,
+   "furniture": 1.0,
+   "seconds_per_document": 2.35,
+   "errors": 0
+  },
+  {
+   "format": "scan",
+   "parser": "pymupdf4llm",
+   "documents": 6,
+   "text": 0.852,
+   "structure": 0.243,
+   "headings": 0.278,
+   "tables": 0.402,
+   "emphasis": 0.0,
+   "furniture": 1.0,
+   "seconds_per_document": 12.4,
+   "errors": 0
+  }
+ ],
+ "documents": [
+  {
+   "parser": "pymupdf4llm",
+   "id": "agentmail-10",
+   "format": "pdf",
+   "seconds": 8.277773599984357,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.9166666666666666,
+    "headings": 0.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "arrival-04",
+   "format": "pdf",
+   "seconds": 2.0978456999873742,
+   "scores": {
+    "text": 0.8840970350404312,
+    "structure": 0.8235294117647058,
+    "headings": 1.0,
+    "tables": 0.7524752475247525,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "arrival-04",
+   "format": "scan",
+   "seconds": 11.364228099992033,
+   "scores": {
+    "text": 0.8021108179419525,
+    "structure": 0.0,
+    "headings": 0.0,
+    "tables": 0.3047619047619048,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "bunker-06",
+   "format": "pdf",
+   "seconds": 2.5478808999760076,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.875,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "bunker-06",
+   "format": "scan",
+   "seconds": 10.523172499990324,
+   "scores": {
+    "text": 0.48621553884711777,
+    "structure": 0.0,
+    "headings": 0.0,
+    "tables": 0.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "claim-22",
+   "format": "pdf",
+   "seconds": 1.7230638999899384,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.6923076923076923,
+    "headings": 0.6666666666666666,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "departure-05",
+   "format": "pdf",
+   "seconds": 3.051362300000619,
+   "scores": {
+    "text": 0.9112426035502958,
+    "structure": 0.8888888888888888,
+    "headings": 0.9230769230769231,
+    "tables": 0.676923076923077,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "discharge-18",
+   "format": "pdf",
+   "seconds": 2.1383822999778204,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8235294117647058,
+    "headings": 0.8,
+    "tables": 0.5054945054945055,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "engine-21",
+   "format": "pdf",
+   "seconds": 2.0454881000041496,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.875,
+    "headings": 1.0,
+    "tables": 0.9459459459459459,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "mastermail-24",
+   "format": "pdf",
+   "seconds": 0.9109514000010677,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.7058823529411765,
+    "headings": null,
+    "tables": 0.0,
+    "emphasis": 0.5,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "monthly-19",
+   "format": "pdf",
+   "seconds": 2.698665100004291,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "noon-01",
+   "format": "pdf",
+   "seconds": 2.0848104000033345,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8421052631578947,
+    "headings": 1.0,
+    "tables": 0.9545454545454546,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "noon-01",
+   "format": "scan",
+   "seconds": 10.25575429998571,
+   "scores": {
+    "text": 0.912621359223301,
+    "structure": 0.4,
+    "headings": 0.6666666666666666,
+    "tables": 0.0963855421686747,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "noon-02",
+   "format": "pdf",
+   "seconds": 1.295232100004796,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.7368421052631579,
+    "headings": 0.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "noon-03",
+   "format": "pdf",
+   "seconds": 1.6992634999915026,
+   "scores": {
+    "text": 0.8664495114006515,
+    "structure": 0.0,
+    "headings": 0.0,
+    "tables": 0.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "noon-13",
+   "format": "pdf",
+   "seconds": 2.359649200021522,
+   "scores": {
+    "text": 0.9704918032786886,
+    "structure": 0.8,
+    "headings": 0.8,
+    "tables": 0.5384615384615384,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "nor-08",
+   "format": "pdf",
+   "seconds": 1.4588160999992397,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.5185185185185185,
+    "headings": 0.5,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "nor-08",
+   "format": "scan",
+   "seconds": 10.462900600017747,
+   "scores": {
+    "text": 0.992831541218638,
+    "structure": 0.19047619047619047,
+    "headings": 0.0,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "pda-11",
+   "format": "pdf",
+   "seconds": 1.9292301000095904,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.45714285714285713,
+    "headings": 0.3333333333333333,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "perf-12",
+   "format": "pdf",
+   "seconds": 3.655058400006965,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "posrep-20",
+   "format": "pdf",
+   "seconds": 1.529523800010793,
+   "scores": {
+    "text": 0.9714285714285714,
+    "structure": 0.0,
+    "headings": 0.0,
+    "tables": null,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "prearr-15",
+   "format": "pdf",
+   "seconds": 1.324202999996487,
+   "scores": {
+    "text": 0.8305084745762712,
+    "structure": 0.0,
+    "headings": 0.0,
+    "tables": 0.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "protest-16",
+   "format": "pdf",
+   "seconds": 1.5560917000111658,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.7058823529411765,
+    "headings": 0.5,
+    "tables": 0.5714285714285714,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "protest-16",
+   "format": "scan",
+   "seconds": 10.927875699999277,
+   "scores": {
+    "text": 0.9885496183206107,
+    "structure": 0.4666666666666667,
+    "headings": 0.0,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "rob-14",
+   "format": "pdf",
+   "seconds": 3.0168238999904133,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "sailing-17",
+   "format": "pdf",
+   "seconds": 1.2713352999999188,
+   "scores": {
+    "text": 0.8450704225352113,
+    "structure": 0.0,
+    "headings": 0.0,
+    "tables": 0.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "sof-07",
+   "format": "pdf",
+   "seconds": 4.710152800020296,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.7272727272727273,
+    "headings": 1.0,
+    "tables": 0.9191919191919192,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "sof-07",
+   "format": "scan",
+   "seconds": 20.88452540000435,
+   "scores": {
+    "text": 0.9304229195088677,
+    "structure": 0.4,
+    "headings": 1.0,
+    "tables": 0.011627906976744186,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "voyinstr-09",
+   "format": "pdf",
+   "seconds": 0.990011499990942,
+   "scores": {
+    "text": 0.9963898916967509,
+    "structure": 0.6470588235294118,
+    "headings": 0.0,
+    "tables": 0.0,
+    "emphasis": 0.5714285714285714,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "pymupdf4llm",
+   "id": "weather-23",
+   "format": "pdf",
+   "seconds": 2.081353500019759,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null
+  }
+ ]
+}

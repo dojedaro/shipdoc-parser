@@ -1,0 +1,151 @@
+{
+ "id": "noon-02",
+ "kind": "noon report (e-mail)",
+ "origin": "reportlab",
+ "furniture": [
+  "18/11/2026, 12:52",
+  "Bayard Tankers - Mail",
+  "https://webmail.bayard-tankers.example/inbox/msg/48812",
+  "1/1"
+ ],
+ "blocks": [
+  {
+   "type": "table",
+   "rows": [
+    [
+     "From:",
+     "Capt. Joaquim Reis <master.tarragonawave@shipmail.example>"
+    ],
+    [
+     "To:",
+     "Fleet Desk <fleet@bayard-tankers.example>"
+    ],
+    [
+     "Cc:",
+     "Technical Superintendent <tech@bayard-tankers.example>; Chartering <chart@bayard-tankers.example>"
+    ],
+    [
+     "Date:",
+     "Wednesday, 18 November 2026 12:41"
+    ],
+    [
+     "Subject:",
+     "TARRAGONA WAVE - noon report 18 Nov - voy BT-11/26"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Good day,",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Our noon position today is 28°41.0'N / 033°27.6'E, in the Gulf of Suez southbound approach, wind NW 5, moderate sea. We covered 290.4 miles in the last 24 hrs and our average speed was 12.1 kts. As you know the charter party speed is 13.0 kts but we are keeping revs down as per Charterers' slow steaming instruction of 16th Nov.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Fuel remaining on board at noon: HFO 640.2 mt and MGO 71.5 mt. Consumption in the 24 hrs was HFO 26.4 mt and MGO 1.8 mt (generators only, no boiler use). No bunkers received.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Distance to go to Augusta is 1,340 nm, so ETA stays 24 Nov 0600 LT. We are 6 nm astern of the Suez Canal convoy leader, ",
+     "b": false,
+     "i": false
+    },
+    {
+     "t": "Aurelia Vento",
+     "b": false,
+     "i": true
+    },
+    {
+     "t": ", and should be at the Southern anchorage by 2200 LT tonight. Agents have been advised.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Best regards,",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Capt. Joaquim Reis",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Master, MT TARRAGONA WAVE",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "On Tue, 17 Nov 2026 at 12:30, Capt. Joaquim Reis wrote:",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Noon report yesterday: ROB HFO 666.6 mt, steaming 24 hrs, average 12.4 kts. Will update tomorrow.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "TARRAGONA WAVE",
+  "voyage_number": "BT-11/26",
+  "report_date": "2026-11-18",
+  "latitude": "28°41.0'N",
+  "longitude": "033°27.6'E",
+  "fuel_rob": {
+   "HFO": 640.2,
+   "MGO": 71.5
+  },
+  "distance_nm": 290.4,
+  "average_speed_kn": 12.1
+ }
+}

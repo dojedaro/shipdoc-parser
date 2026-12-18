@@ -1,0 +1,926 @@
+{
+ "split": "test3",
+ "parser": "shipdoc",
+ "environment": {
+  "python": "3.11.9",
+  "machine": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "versions": {
+   "pdfplumber": "0.11.11",
+   "python-docx": "1.2.0",
+   "rapidocr": "3.10.1",
+   "pymupdf4llm": "2.2",
+   "docling": "2.159.1"
+  }
+ },
+ "summary": [
+  {
+   "format": "pdf",
+   "parser": "shipdoc",
+   "documents": 24,
+   "text": 0.971,
+   "structure": 0.806,
+   "headings": 0.748,
+   "tables": 0.814,
+   "emphasis": 0.744,
+   "furniture": 0.797,
+   "seconds_per_document": 0.83,
+   "errors": 0,
+   "fields": {
+    "correct": 97,
+    "extracted": 111,
+    "expected": 168
+   },
+   "source_map": {
+    "words": 5125,
+    "mismatches": 0
+   }
+  },
+  {
+   "format": "scan",
+   "parser": "shipdoc",
+   "documents": 6,
+   "text": 0.891,
+   "structure": 0.439,
+   "headings": 0.585,
+   "tables": 0.606,
+   "emphasis": 0.0,
+   "furniture": 1.0,
+   "seconds_per_document": 10.75,
+   "errors": 0,
+   "fields": {
+    "correct": 21,
+    "extracted": 26,
+    "expected": 44
+   }
+  }
+ ],
+ "documents": [
+  {
+   "parser": "shipdoc",
+   "id": "agentmail-10",
+   "format": "pdf",
+   "seconds": 1.6836647000163794,
+   "scores": {
+    "text": 0.9926470588235294,
+    "structure": 0.6896551724137931,
+    "headings": 0.0,
+    "tables": 0.45454545454545453,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    2,
+    2,
+    5
+   ],
+   "extracted": {
+    "imo_number": "9655016",
+    "vessel_name": "MV DELPHINE OAKLEY"
+   },
+   "words": 272,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "arrival-04",
+   "format": "pdf",
+   "seconds": 0.6988546999928076,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    8,
+    9,
+    13
+   ],
+   "extracted": {
+    "vessel_name": "PARTICULARS",
+    "voyage_number": "MP-0925",
+    "latitude": "51°58.4'N",
+    "distance_nm": 6820.5,
+    "average_speed_kn": 13.4,
+    "imo_number": "9533103",
+    "fuel_rob": {
+     "HSFO": 1102.6,
+     "LSMGO": 140.2,
+     "VLSFO": 206.9
+    }
+   },
+   "words": 185,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "arrival-04",
+   "format": "scan",
+   "seconds": 12.995400200015865,
+   "scores": {
+    "text": 0.9534246575342465,
+    "structure": 0.4444444444444444,
+    "headings": 0.8571428571428571,
+    "tables": 0.9183673469387755,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    7,
+    8,
+    13
+   ],
+   "extracted": {
+    "vessel_name": "PARTICULARS",
+    "voyage_number": "MP-0925",
+    "latitude": "51°58.4'N",
+    "distance_nm": 6820.5,
+    "imo_number": "9533103",
+    "fuel_rob": {
+     "HSFO": 1102.6,
+     "LSMGO": 140.2,
+     "VLSFO": 206.9
+    }
+   },
+   "words": 185
+  },
+  {
+   "parser": "shipdoc",
+   "id": "bunker-06",
+   "format": "pdf",
+   "seconds": 0.7680181000032462,
+   "scores": {
+    "text": 0.9767441860465116,
+    "structure": 0.9411764705882353,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 0.6
+   },
+   "error": null,
+   "fields": [
+    5,
+    5,
+    5
+   ],
+   "extracted": {
+    "report_date": "2026-11-12",
+    "vessel_name": "NORDLYS PIONEER",
+    "imo_number": "8719360",
+    "fuel_rob": {
+     "VLSFO": 1731.4,
+     "LSMGO": 156.8
+    }
+   },
+   "words": 198,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "bunker-06",
+   "format": "scan",
+   "seconds": 8.137841599993408,
+   "scores": {
+    "text": 0.7318435754189944,
+    "structure": 0.3333333333333333,
+    "headings": 0.8571428571428571,
+    "tables": 0.08823529411764706,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    5,
+    5
+   ],
+   "extracted": {
+    "imo_number": "9123013",
+    "vessel_name": "NORDLYS PIONEER",
+    "report_date": "2026-11-12",
+    "fuel_rob": {
+     "VLSFO": 482.9,
+     "LSMGO": 156.8
+    }
+   },
+   "words": 181
+  },
+  {
+   "parser": "shipdoc",
+   "id": "claim-22",
+   "format": "pdf",
+   "seconds": 1.080302100017434,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8461538461538461,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    8
+   ],
+   "extracted": {
+    "report_date": "2026-12-08",
+    "imo_number": "9506681",
+    "vessel_name": "MV AEGEAN COMPASS",
+    "voyage_number": "ACP-1126"
+   },
+   "words": 274,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "departure-05",
+   "format": "pdf",
+   "seconds": 0.6655791999946814,
+   "scores": {
+    "text": 0.8058823529411765,
+    "structure": 0.4,
+    "headings": 0.4444444444444444,
+    "tables": 0.0,
+    "emphasis": 1.0,
+    "furniture": 0.6
+   },
+   "error": null,
+   "fields": [
+    4,
+    6,
+    9
+   ],
+   "extracted": {
+    "latitude": "03°01.2'N",
+    "longitude": "101°17.5'E",
+    "report_date": "2026-11-14",
+    "vessel_name": "MV Corvette Aura",
+    "imo_number": "9126481",
+    "voyage_number": "AE-5"
+   },
+   "words": 171,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "discharge-18",
+   "format": "pdf",
+   "seconds": 0.7509523000044283,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    5,
+    5
+   ],
+   "extracted": {
+    "report_date": "2026-12-05",
+    "vessel_name": "MT RHINE LANTERN",
+    "voyage_number": "RL-1126",
+    "port_of_discharge": "Houston, Texas",
+    "imo_number": "9318589"
+   },
+   "words": 207,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "engine-21",
+   "format": "pdf",
+   "seconds": 0.48507910000626,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.875,
+    "headings": 1.0,
+    "tables": 0.9459459459459459,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    7,
+    8,
+    8
+   ],
+   "extracted": {
+    "vessel_name": "TERRANOVA DUNE",
+    "report_date": "2026-11-26",
+    "voyage_number": "2611",
+    "imo_number": "8905749",
+    "latitude": "24°10.6'S",
+    "longitude": "038°46.2'W",
+    "fuel_rob": {
+     "HFO": 412.6,
+     "MGO": 58.9
+    }
+   },
+   "words": 127,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "mastermail-24",
+   "format": "pdf",
+   "seconds": 0.4203049999778159,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": null,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    2,
+    2,
+    8
+   ],
+   "extracted": {
+    "latitude": "54-12.3N",
+    "longitude": "003-45.1E"
+   },
+   "words": 133,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "monthly-19",
+   "format": "pdf",
+   "seconds": 0.5915093999938108,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    6,
+    3
+   ],
+   "extracted": {
+    "vessel_name": "YARRA SOVEREIGN",
+    "report_date": "2026-12-01",
+    "voyage_number": "From",
+    "distance_nm": 3964.0,
+    "average_speed_kn": 12.4,
+    "imo_number": "9046174"
+   },
+   "words": 167,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-01",
+   "format": "pdf",
+   "seconds": 0.5029242000018712,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8888888888888888,
+    "headings": 1.0,
+    "tables": 0.9545454545454546,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    10,
+    10,
+    10
+   ],
+   "extracted": {
+    "vessel_name": "MV KESTREL DAWN",
+    "voyage_number": "026/N",
+    "report_date": "2026-11-17",
+    "latitude": "12°34.5'N",
+    "longitude": "045°10.2'E",
+    "distance_nm": 306.0,
+    "average_speed_kn": 13.0,
+    "imo_number": "9312042",
+    "fuel_rob": {
+     "VLSFO": 814.4,
+     "LSMGO": 94.7
+    }
+   },
+   "words": 154,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-01",
+   "format": "scan",
+   "seconds": 8.464476299996022,
+   "scores": {
+    "text": 0.8294314381270903,
+    "structure": 0.38095238095238093,
+    "headings": 0.7272727272727273,
+    "tables": 0.24324324324324326,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    5,
+    10
+   ],
+   "extracted": {
+    "vessel_name": "MV KESTREL DAWN",
+    "voyage_number": "026/N Report date 17-Nov-2026",
+    "latitude": "12°34.5'N",
+    "distance_nm": 306.0,
+    "imo_number": "9312042"
+   },
+   "words": 154
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-02",
+   "format": "pdf",
+   "seconds": 0.8599868000019342,
+   "scores": {
+    "text": 0.9904306220095693,
+    "structure": 0.72,
+    "headings": null,
+    "tables": 0.4444444444444444,
+    "emphasis": 0.8,
+    "furniture": 0.5
+   },
+   "error": null,
+   "fields": [
+    6,
+    7,
+    9
+   ],
+   "extracted": {
+    "report_date": "2026-11-18",
+    "latitude": "28°41.0'N",
+    "longitude": "033°27.6'E",
+    "average_speed_kn": 12.1,
+    "distance_nm": 1340.0,
+    "fuel_rob": {
+     "HFO": 640.2,
+     "MGO": 71.5
+    }
+   },
+   "words": 211,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-03",
+   "format": "pdf",
+   "seconds": 0.3324304999841843,
+   "scores": {
+    "text": 0.6825938566552902,
+    "structure": 0.06451612903225806,
+    "headings": 0.2,
+    "tables": 0.0,
+    "emphasis": null,
+    "furniture": 0.0
+   },
+   "error": null,
+   "fields": [
+    2,
+    2,
+    9
+   ],
+   "extracted": {
+    "imo_number": "8841278",
+    "vessel_name": "MV HOLLIS STAR"
+   },
+   "words": 142,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "noon-13",
+   "format": "pdf",
+   "seconds": 0.489086599991424,
+   "scores": {
+    "text": 0.9311475409836065,
+    "structure": 0.7368421052631579,
+    "headings": 0.75,
+    "tables": 0.8888888888888888,
+    "emphasis": 1.0,
+    "furniture": 0.6666666666666666
+   },
+   "error": null,
+   "fields": [
+    1,
+    2,
+    10
+   ],
+   "extracted": {
+    "imo_number": "9461207",
+    "vessel_name": "SANTA ODALYS Nº"
+   },
+   "words": 156,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "nor-08",
+   "format": "pdf",
+   "seconds": 0.9323389999917708,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.896551724137931,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": null
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    6
+   ],
+   "extracted": {
+    "report_date": "2026-11-23",
+    "vessel_name": "M/V ANWEN BRIDGE",
+    "imo_number": "9075541",
+    "voyage_number": "14/2026"
+   },
+   "words": 279,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "nor-08",
+   "format": "scan",
+   "seconds": 8.584832099993946,
+   "scores": {
+    "text": 0.9230769230769231,
+    "structure": 0.42857142857142855,
+    "headings": 0.0,
+    "tables": 0.6666666666666666,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null,
+   "fields": [
+    2,
+    3,
+    6
+   ],
+   "extracted": {
+    "report_date": "2026-11-23",
+    "imo_number": "9075541",
+    "vessel_name": "M/V ANWEN BRIDGE Voyage-"
+   },
+   "words": 278
+  },
+  {
+   "parser": "shipdoc",
+   "id": "pda-11",
+   "format": "pdf",
+   "seconds": 1.0021228999830782,
+   "scores": {
+    "text": 0.9375,
+    "structure": 0.7058823529411765,
+    "headings": 1.0,
+    "tables": 0.8461538461538461,
+    "emphasis": 0.8695652173913043,
+    "furniture": 0.0
+   },
+   "error": null,
+   "fields": [
+    2,
+    2,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "MV ISLAY SPIRIT",
+    "voyage_number": "0912"
+   },
+   "words": 263,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "perf-12",
+   "format": "pdf",
+   "seconds": 1.7377516999840736,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    5,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "AVALON GRACE",
+    "voyage_number": "2026/18",
+    "report_date": "2026-11-18",
+    "distance_nm": 301.0,
+    "average_speed_kn": 13.2,
+    "imo_number": "9284934"
+   },
+   "words": 396,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "posrep-20",
+   "format": "pdf",
+   "seconds": 0.2134741999907419,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8695652173913043,
+    "headings": 1.0,
+    "tables": null,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    4,
+    7
+   ],
+   "extracted": {
+    "imo_number": "9550826",
+    "vessel_name": "EMBER SANDPIPER",
+    "latitude": "36 12.4 N",
+    "longitude": "014 58.7 E"
+   },
+   "words": 104,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "prearr-15",
+   "format": "pdf",
+   "seconds": 0.5338842000055593,
+   "scores": {
+    "text": 0.9884393063583815,
+    "structure": 0.36363636363636365,
+    "headings": 0.4,
+    "tables": 0.5217391304347826,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    4,
+    8
+   ],
+   "extracted": {
+    "vessel_name": "NAME",
+    "voyage_number": "FP-2611",
+    "report_date": "2026-11-24",
+    "latitude": "34°58.2'N"
+   },
+   "words": 173,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "protest-16",
+   "format": "pdf",
+   "seconds": 0.8926504999981262,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.9444444444444444,
+    "headings": 0.6666666666666666,
+    "tables": 1.0,
+    "emphasis": 0.88,
+    "furniture": null
+   },
+   "error": null,
+   "fields": [
+    3,
+    3,
+    6
+   ],
+   "extracted": {
+    "imo_number": "9273167",
+    "vessel_name": "TASMAN OSPREY",
+    "report_date": "2026-11-26"
+   },
+   "words": 262,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "protest-16",
+   "format": "scan",
+   "seconds": 9.127827700023772,
+   "scores": {
+    "text": 0.982725527831094,
+    "structure": 0.7777777777777778,
+    "headings": 0.6666666666666666,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null,
+   "fields": [
+    3,
+    3,
+    6
+   ],
+   "extracted": {
+    "imo_number": "9273167",
+    "vessel_name": "TASMAN OSPREY",
+    "report_date": "2026-11-26"
+   },
+   "words": 262
+  },
+  {
+   "parser": "shipdoc",
+   "id": "rob-14",
+   "format": "pdf",
+   "seconds": 0.797535899997456,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    3,
+    5
+   ],
+   "extracted": {
+    "vessel_name": "BOREAL CREST",
+    "report_date": "2026-11-30",
+    "imo_number": "9183570"
+   },
+   "words": 177,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "sailing-17",
+   "format": "pdf",
+   "seconds": 0.5655849000031594,
+   "scores": {
+    "text": 0.9941176470588236,
+    "structure": 0.7368421052631579,
+    "headings": 0.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 0.6666666666666666
+   },
+   "error": null,
+   "fields": [
+    6,
+    6,
+    8
+   ],
+   "extracted": {
+    "report_date": "2026-11-21",
+    "port_of_loading": "PARADIP.",
+    "vessel_name": "MV GANGA ENDEAVOUR",
+    "imo_number": "9852200",
+    "fuel_rob": {
+     "IFO 380": 788.4,
+     "MGO": 92.0
+    }
+   },
+   "words": 171,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "sof-07",
+   "format": "pdf",
+   "seconds": 1.6030133999884129,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    3,
+    3,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "M/V BARRA TIDE",
+    "voyage_number": "BT 19",
+    "imo_number": "9420758"
+   },
+   "words": 363,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "sof-07",
+   "format": "scan",
+   "seconds": 17.170391299994662,
+   "scores": {
+    "text": 0.9256661991584852,
+    "structure": 0.26666666666666666,
+    "headings": 0.4,
+    "tables": 0.7204301075268817,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    2,
+    2,
+    4
+   ],
+   "extracted": {
+    "vessel_name": "BARRA TIDE",
+    "imo_number": "9420758"
+   },
+   "words": 363
+  },
+  {
+   "parser": "shipdoc",
+   "id": "voyinstr-09",
+   "format": "pdf",
+   "seconds": 1.2408045000047423,
+   "scores": {
+    "text": 0.9928057553956835,
+    "structure": 0.6666666666666666,
+    "headings": 0.0,
+    "tables": 0.6666666666666666,
+    "emphasis": 0.6060606060606061,
+    "furniture": 0.5
+   },
+   "error": null,
+   "fields": [
+    2,
+    2,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "MV SAN VALERIO",
+    "imo_number": "9388168"
+   },
+   "words": 279,
+   "source_mismatches": 0
+  },
+  {
+   "parser": "shipdoc",
+   "id": "weather-23",
+   "format": "pdf",
+   "seconds": 1.181752400007099,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 1.0,
+    "furniture": 1.0
+   },
+   "error": null,
+   "fields": [
+    4,
+    6,
+    6
+   ],
+   "extracted": {
+    "vessel_name": "SEVERN COURAGE",
+    "voyage_number": "22/2026",
+    "report_date": "2026-11-21",
+    "imo_number": "9614373",
+    "latitude": "49°12.0'N",
+    "longitude": "028°40.3'W"
+   },
+   "words": 261,
+   "source_mismatches": 0
+  }
+ ]
+}

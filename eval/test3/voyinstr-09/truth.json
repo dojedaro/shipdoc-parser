@@ -1,0 +1,228 @@
+{
+ "id": "voyinstr-09",
+ "kind": "voyage instructions (e-mail)",
+ "origin": "reportlab",
+ "furniture": [
+  "20/11/2026, 16:07",
+  "RE: SAN VALERIO - Voyage Instructions - Voy 31",
+  "https://outlook.example/mail/id/AAMkAGI2T",
+  "1/1"
+ ],
+ "blocks": [
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Marlowe & Pryce Chartering Ltd",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Dry Cargo Desk, London",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "From",
+     "Helena Marsh"
+    ],
+    [
+     "Sent",
+     "Friday, 20 November 2026 15:58"
+    ],
+    [
+     "To",
+     "MV SAN VALERIO <sanvalerio@vessel-mail.example>; Fenwick Ship Mgmt <ops@fenwick-mgmt.example>"
+    ],
+    [
+     "Subject",
+     "RE: SAN VALERIO - Voyage Instructions - Voy 31/26"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Dear Captain, dear Owners,",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Further to our fixture recap of 9 November and subsequent to the vessel's completion of her prior employment, please find the voyage orders for the above vessel's next employment below. Kindly acknowledge receipt.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Vessel:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " MV SAN VALERIO, IMO 9388168, geared bulker, 55,800 mt dwt.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Cargo:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " about 55,000 mt soyabean meal in bulk, 1 grade.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Load port:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Santos, Brazil, one safe berth (Terminal TGG expected). ETA Santos 3 December 2026.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Discharge port:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " Rotterdam, one safe berth. Final instructions on berth to follow via Charterers' agents.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Speed and consumption:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " vessel to maintain about 13.5 kn on about 31 mt VLSFO per day in good weather, as per C/P. Please do not exceed 14.0 kn without our prior approval.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "list_item",
+   "ordered": false,
+   "runs": [
+    {
+     "t": "Bunkers:",
+     "b": true,
+     "i": false
+    },
+    {
+     "t": " do not bunker at Santos without Charterers' approval; confirm ROB on sailing from the load port.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The vessel's previous cargo was a full cargo of iron ore, discharged at Qingdao on 5 November; please make sure that holds are clean to grain-clean standard before arrival at Santos. Your sister vessel SAN OLIVIA is scheduled to load at the same terminal on 5 December and the Receivers' sampling rules will be applied as usual.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Please send daily noon reports and ETA updates to ops@marlowepryce.example, copying the Agents once appointed. The Owners' P&I Club representative in Brazil is Mr. Carvalho (contact on request).",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Best regards,",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Helena Marsh | Operator, Dry Cargo",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Marlowe & Pryce Chartering Ltd | +44 20 5550 1189",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "SAN VALERIO",
+  "imo_number": "9388168",
+  "voyage_number": "31/26",
+  "report_date": "2026-11-20",
+  "port_of_loading": "Santos",
+  "port_of_discharge": "Rotterdam"
+ }
+}

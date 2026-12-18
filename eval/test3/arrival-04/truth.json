@@ -1,0 +1,191 @@
+{
+ "id": "arrival-04",
+ "kind": "arrival report",
+ "origin": "reportlab",
+ "furniture": [
+  "MERIDIAN TANKER POOL LTD",
+  "Arrival Report (EOSP) - form MTP/AR/2",
+  "Page 1/1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "ARRIVAL REPORT  /  END OF SEA PASSAGE",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "VESSEL PARTICULARS",
+     ""
+    ],
+    [
+     "Vessel name",
+     "MT PELAGIA ROSE"
+    ],
+    [
+     "IMO number",
+     "9533103"
+    ],
+    [
+     "Voyage ref.",
+     "MP-0925"
+    ],
+    [
+     "Flag / Type",
+     "Marshall Islands / VLCC"
+    ],
+    [
+     "Master",
+     "Capt. S. Anand Rao"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "ARRIVAL DATA",
+     ""
+    ],
+    [
+     "EOSP (LT)",
+     "22/11/2026  06:42"
+    ],
+    [
+     "Pilot station",
+     "Maas Pilot Stn"
+    ],
+    [
+     "Position at EOSP",
+     "Lat 51°58.4'N  Long 003°43.9'E"
+    ],
+    [
+     "Berth ETA",
+     "22/11/2026 15:00 (tide)"
+    ],
+    [
+     "Tugs ordered",
+     "TUG ARDMORE, TUG ELDRIDGE"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Sea passage summary",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "COSP port / time",
+     "Distance sailed (nm)",
+     "Steaming time (h)",
+     "Average speed (kn)",
+     "Ordered speed (kn)",
+     "Distance to pilot stn at EOSP-24h (nm)"
+    ],
+    [
+     "Ras Tanura / 02-11-2026 21:10",
+     "6,820.5",
+     "509.0",
+     "13.4",
+     "13.0",
+     "322.0"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Fuel remaining on board at EOSP",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Grade",
+     "ROB at EOSP (MT)",
+     "Consumed since COSP (MT)",
+     "Sulphur"
+    ],
+    [
+     "HSFO (380 cSt)",
+     "1,102.6",
+     "712.4",
+     "3.5% max"
+    ],
+    [
+     "LSMGO",
+     "140.2",
+     "31.0",
+     "0.1% max"
+    ],
+    [
+     "VLSFO",
+     "206.9",
+     "88.2",
+     "0.5% max"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Cargo and remarks",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Cargo on board: 262,418 MT Arabian Light crude oil, loaded at Ras Tanura and for discharge at Rotterdam (Europoort) as per Charterers' voyage orders. NOR to be tendered on arrival at the berth. Previous vessel at the berth, MT NORDEN LARK, expected to sail by 10:00. Ship's tanks inerted, COW programme approved.",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "PELAGIA ROSE",
+  "imo_number": "9533103",
+  "voyage_number": "MP-0925",
+  "report_date": "2026-11-22",
+  "port_of_loading": "Ras Tanura",
+  "port_of_discharge": "Rotterdam",
+  "latitude": "51°58.4'N",
+  "longitude": "003°43.9'E",
+  "fuel_rob": {
+   "HSFO": 1102.6,
+   "LSMGO": 140.2,
+   "VLSFO": 206.9
+  },
+  "distance_nm": 6820.5,
+  "average_speed_kn": 13.4
+ }
+}

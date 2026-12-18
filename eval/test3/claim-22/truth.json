@@ -1,0 +1,189 @@
+{
+ "id": "claim-22",
+ "kind": "speed and consumption claim letter",
+ "origin": "reportlab",
+ "furniture": [
+  "Tideline Commodities Pte Ltd",
+  "Performance Claims",
+  "Our ref. TC/PC/2611/ACP",
+  "Page 1 of 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "Tideline Commodities Pte Ltd",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Chartering & Operations, 18 Anson Road, Singapore",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Date: 8 December 2026",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Messrs. Kallis & Danaos Shipping S.A. (Owners)",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "By e-mail only",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Re: MV AEGEAN COMPASS (IMO 9506681), voyage ACP-1126 - Speed and consumption claim",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Dear Sirs,",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "We refer to the above vessel's voyage from Richards Bay (loading port) to Mundra (discharge port) with a cargo of coal, completed on 7 December 2026, and to the vessel's logs and our weather routing analysis, which we enclose. On the basis of those records we hold that the vessel under-performed against the Charter Party warranty, as set out in the table below.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "",
+     "Charter Party",
+     "Actual",
+     "Difference"
+    ],
+    [
+     "Speed (knots)",
+     "14.0",
+     "12.1",
+     "-1.9"
+    ],
+    [
+     "Consumption VLSFO (mt/day)",
+     "29.0",
+     "27.6",
+     "-1.4"
+    ],
+    [
+     "Distance steamed (nm)",
+     "-",
+     "4,196.8",
+     "-"
+    ],
+    [
+     "Steaming time (days)",
+     "12.5",
+     "14.5",
+     "2.0"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "The vessel's performance was reviewed with the weather in mind. The logs show winds of Beaufort 4 or below for 78 percent of the passage and no weather days in excess of Beaufort 6. The Master's own remarks in the noon reports attribute the lower speed to fouling of the hull; the vessel's last dry-dock was in 2024. The ordered speed was 13.0 knots for the first three days, which we have excluded from the claim.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "We therefore claim the speed deficiency of 1.9 knots against the warranted speed, equal to about 2.0 days of additional time, valued at the daily hire rate of USD 14,250, which gives a claim of USD 28,500. Please let us have your comments within 14 days. The previous voyage ACP-1025 was settled in full on 12 October.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Yours faithfully,",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Priya Nambiar, Senior Operations Analyst",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Tideline Commodities Pte Ltd",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "AEGEAN COMPASS",
+  "imo_number": "9506681",
+  "voyage_number": "ACP-1126",
+  "report_date": "2026-12-08",
+  "port_of_loading": "Richards Bay",
+  "port_of_discharge": "Mundra",
+  "distance_nm": 4196.8,
+  "average_speed_kn": 12.1
+ }
+}

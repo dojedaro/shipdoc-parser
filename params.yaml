@@ -1,0 +1,9 @@
+data:
+  seed: 11
+  pool: 700   # generated documents: a few are used with labels, the rest without
+  val: 60     # generated documents, used to choose the confidence threshold
+train:
+  labelled: 30
+  samples: 5            # repeat with different random labelled documents
+  rounds: 3             # self-training rounds
+  thresholds: [0.6, 0.75, 0.9]

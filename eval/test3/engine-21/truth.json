@@ -1,0 +1,146 @@
+{
+ "id": "engine-21",
+ "kind": "engine department daily return",
+ "origin": "reportlab",
+ "furniture": [
+  "Terranova Maritime Services - Technical Dept.",
+  "ER-DR-01",
+  "Page 1/1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "ENGINE DEPARTMENT - DAILY FUEL AND PERFORMANCE RETURN",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Ship",
+     "TERRANOVA DUNE",
+     "IMO",
+     "8905749"
+    ],
+    [
+     "Log date",
+     "2026-11-26",
+     "Voy. ref.",
+     "2611"
+    ],
+    [
+     "Position at 1200",
+     "24°10.6'S",
+     "",
+     "038°46.2'W"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Fuel remaining and consumption (kg)",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Grade",
+     "Remaining on board (kg)",
+     "Consumed 24 h (kg)",
+     "Received (kg)",
+     "Density @15C"
+    ],
+    [
+     "HFO 380",
+     "412,600",
+     "34,900",
+     "0",
+     "0.9812"
+    ],
+    [
+     "MGO",
+     "58,900",
+     "1,150",
+     "0",
+     "0.8531"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Main engine and speed",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Engine distance (nm)",
+     "Observed distance (nm)",
+     "Mean RPM",
+     "Slip (%)",
+     "Running hours (h)"
+    ],
+    [
+     "318.4",
+     "312.0",
+     "74.2",
+     "-2.1",
+     "24.0"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "Remarks: No. 3 cylinder exhaust temperature deviation noted and monitored, within limits. Scavenge air cooler differential pressure 0.021 bar. Auxiliary engines no. 1 and 2 on load alternately; no. 3 on standby. Purifier no. 2 cleaned. Daily tank sounding comparison with flow meter: +0.3%.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Chief Engineer",
+     "M. Karagiannis",
+     "2nd Engineer",
+     "O. Bello"
+    ]
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "TERRANOVA DUNE",
+  "imo_number": "8905749",
+  "voyage_number": "2611",
+  "report_date": "2026-11-26",
+  "latitude": "24°10.6'S",
+  "longitude": "038°46.2'W",
+  "fuel_rob": {
+   "HFO 380": 412.6,
+   "MGO": 58.9
+  }
+ }
+}

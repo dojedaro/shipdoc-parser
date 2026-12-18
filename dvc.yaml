@@ -1,0 +1,13 @@
+stages:
+  data:
+    cmd: python ner/data.py
+    deps: [ner/data.py, vlm/make_data.py, src/shipdoc, eval/dev, eval/heldout, eval/test2]
+    params: [data]
+    outs: [ner/data]
+  train:
+    cmd: python ner/train.py
+    deps: [ner/train.py, ner/data, eval/score.py]
+    params: [train]
+    metrics:
+      - ner/results.json:
+          cache: false

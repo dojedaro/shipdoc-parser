@@ -1,0 +1,118 @@
+{
+ "id": "prearr-15",
+ "kind": "pre-arrival information",
+ "origin": "reportlab",
+ "furniture": [
+  "PRE-ARRIVAL INFORMATION / MSG 1 OF 1",
+  "TO: HARBOUR LINK AGENCIES",
+  "PAGE 1 OF 1"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "PRE-ARRIVAL INFORMATION FOR PORT STATE / TERMINAL",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "1",
+     "VESSEL NAME / IMO",
+     "FJORD PROVIDENCE / 9790438"
+    ],
+    [
+     "2",
+     "VOYAGE NO.",
+     "FP-2611"
+    ],
+    [
+     "3",
+     "MESSAGE DATE",
+     "24 NOV 2026 (TUESDAY)"
+    ],
+    [
+     "4",
+     "PRESENT POSITION (0800 LT)",
+     "LAT 34°58.2'N  LONG 129°22.7'E"
+    ],
+    [
+     "5",
+     "ETA PILOT STATION",
+     "25 NOV 2026 0900 LT (PREV. ETA 25 NOV 0600)"
+    ],
+    [
+     "6",
+     "LAST PORT / DEPARTED",
+     "PORT KLANG, 15 NOV 2026"
+    ],
+    [
+     "7",
+     "CARGO",
+     "36,100 MT CRUDE PALM OIL (RBD), LOADED PORT KLANG, TO BE DISCHARGED BUSAN"
+    ],
+    [
+     "8",
+     "ARRIVAL DRAFTS",
+     "FWD 9.8 M / AFT 10.4 M"
+    ],
+    [
+     "9",
+     "BUNKER / FW",
+     "NOT STATED IN THIS MESSAGE"
+    ],
+    [
+     "10",
+     "TUG REQUEST",
+     "2 TUGS, ADVISED: TUG SEO-HAE 3 AND TUG HANRYU 11"
+    ],
+    [
+     "11",
+     "CREW CHANGE / SHORE LEAVE",
+     "NO CREW CHANGE; 2 CREW FOR MEDICAL (DENTAL)"
+    ],
+    [
+     "12",
+     "NEXT PORT AFTER BUSAN",
+     "ULSAN (BALLAST), ETA 29 NOV"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "REMARKS: VESSEL HAS NO DEFECTS AFFECTING MANOEUVRABILITY. LAST PSC INSPECTION WAS AT KLANG ON 03 OCT 2026, ZERO DEFICIENCIES. PLEASE CONFIRM BERTH AND FIRST-LINE TIME. PREVIOUS VESSEL AT TERMINAL (MT BOSPHORUS DAWN) REPORTED UNDER DISCHARGE THROUGH 25 NOV.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "MASTER CAPT. E. TOLLEFSEN",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "FJORD PROVIDENCE",
+  "imo_number": "9790438",
+  "voyage_number": "FP-2611",
+  "report_date": "2026-11-24",
+  "latitude": "34°58.2'N",
+  "longitude": "129°22.7'E",
+  "port_of_loading": "PORT KLANG",
+  "port_of_discharge": "BUSAN"
+ }
+}

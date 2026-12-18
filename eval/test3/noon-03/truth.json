@@ -1,0 +1,107 @@
+{
+ "id": "noon-03",
+ "kind": "noon report (telex)",
+ "origin": "reportlab",
+ "furniture": [
+  "MV HOLLIS STAR - NOON REPORT"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "=== NOON POSITION REPORT ===",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "01. VSL / IMO",
+     "MV HOLLIS STAR / IMO 8841278"
+    ],
+    [
+     "02. DATE",
+     "19NOV2026"
+    ],
+    [
+     "03. POSN 1200 LT",
+     "LAT 03-45.2N  LON 105-12.8E"
+    ],
+    [
+     "04. CRS / SPD NOW",
+     "138 DEG / 13.9 KTS"
+    ],
+    [
+     "05. DIST LAST 24 HRS",
+     "340.8 NM"
+    ],
+    [
+     "06. AVG SPD 24 HRS",
+     "14.2 KTS"
+    ],
+    [
+     "07. DIST TO GO NEXT PORT",
+     "1,086 NM"
+    ],
+    [
+     "08. CP SPD / CONS",
+     "14.0 KTS ABT / 38.0 MT HSFO"
+    ],
+    [
+     "09. BUNKERS ROB 1200 LT",
+     "HSFO 1204.8 MT, LSMGO 118.3 MT"
+    ],
+    [
+     "10. CONS LAST 24 HRS",
+     "HSFO 38.4 MT, LSMGO 0.9 MT"
+    ],
+    [
+     "11. WEATHER",
+     "WIND SW 4, SEA 3, SWELL 1.0 M, VIS GOOD"
+    ],
+    [
+     "12. ETA NEXT PORT",
+     "SINGAPORE PILOT STN 21NOV2026 0400 LT"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "13. REMARKS : ALL WELL ON BOARD. MAIN ENGINE NORMAL. TRANSITED TSS WITH MV BERING ARROW ON PORT SIDE, CPA 1.8 NM. FUEL CHANGEOVER TO LSMGO PLANNED 2 HRS BEFORE ARRIVAL.",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "BRGDS / MASTER CAPT A. VOSS",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "HOLLIS STAR",
+  "imo_number": "8841278",
+  "report_date": "2026-11-19",
+  "latitude": "03-45.2N",
+  "longitude": "105-12.8E",
+  "fuel_rob": {
+   "HSFO": 1204.8,
+   "LSMGO": 118.3
+  },
+  "distance_nm": 340.8,
+  "average_speed_kn": 14.2
+ }
+}

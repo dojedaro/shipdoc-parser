@@ -1,0 +1,251 @@
+{
+ "split": "test3",
+ "summary": {
+  "pdf": {
+   "rules": {
+    "correct": 97,
+    "extracted": 111,
+    "expected": 168,
+    "f1": 0.695
+   },
+   "model": {
+    "correct": 129,
+    "extracted": 223,
+    "expected": 168,
+    "f1": 0.66
+   },
+   "rules + model": {
+    "correct": 113,
+    "extracted": 131,
+    "expected": 168,
+    "f1": 0.756
+   }
+  },
+  "scan": {
+   "rules": {
+    "correct": 21,
+    "extracted": 26,
+    "expected": 44,
+    "f1": 0.6
+   },
+   "model": {
+    "correct": 36,
+    "extracted": 53,
+    "expected": 44,
+    "f1": 0.742
+   },
+   "rules + model": {
+    "correct": 28,
+    "extracted": 33,
+    "expected": 44,
+    "f1": 0.727
+   }
+  }
+ },
+ "documents": [
+  {
+   "id": "agentmail-10",
+   "format": "pdf",
+   "added": {
+    "voyage_number": "07-2026"
+   }
+  },
+  {
+   "id": "arrival-04",
+   "format": "pdf",
+   "added": {
+    "report_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "arrival-04",
+   "format": "scan",
+   "added": {
+    "report_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "bunker-06",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "bunker-06",
+   "format": "scan",
+   "added": {}
+  },
+  {
+   "id": "claim-22",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "departure-05",
+   "format": "pdf",
+   "added": {
+    "fuel_rob": {
+     "VLSFO": 3415.2,
+     "LSMGO": 214.6
+    }
+   }
+  },
+  {
+   "id": "discharge-18",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "engine-21",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "mastermail-24",
+   "format": "pdf",
+   "added": {
+    "vessel_name": "Marie Katrin"
+   }
+  },
+  {
+   "id": "monthly-19",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "noon-01",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "noon-01",
+   "format": "scan",
+   "added": {
+    "report_date": "2026-11-17",
+    "fuel_rob": {
+     "VLSFO": 814.4,
+     "LSMGO": 94.7
+    }
+   }
+  },
+  {
+   "id": "noon-02",
+   "format": "pdf",
+   "added": {
+    "vessel_name": "TARRAGONA WAVE",
+    "voyage_number": "BT-11/26"
+   }
+  },
+  {
+   "id": "noon-03",
+   "format": "pdf",
+   "added": {
+    "report_date": "2026-11-19",
+    "fuel_rob": {
+     "HSFO": 118.3,
+     "LSMGO": 0.9
+    }
+   }
+  },
+  {
+   "id": "noon-13",
+   "format": "pdf",
+   "added": {
+    "voyage_number": "41/26",
+    "report_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "nor-08",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "nor-08",
+   "format": "scan",
+   "added": {
+    "voyage_number": "14/2026"
+   }
+  },
+  {
+   "id": "pda-11",
+   "format": "pdf",
+   "added": {
+    "report_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "perf-12",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "posrep-20",
+   "format": "pdf",
+   "added": {}
+  },
+  {
+   "id": "prearr-15",
+   "format": "pdf",
+   "added": {
+    "imo_number": "9790438"
+   }
+  },
+  {
+   "id": "protest-16",
+   "format": "pdf",
+   "added": {
+    "voyage_number": "3/26"
+   }
+  },
+  {
+   "id": "protest-16",
+   "format": "scan",
+   "added": {
+    "voyage_number": "3/26"
+   }
+  },
+  {
+   "id": "rob-14",
+   "format": "pdf",
+   "added": {
+    "fuel_rob": {
+     "VLSFO": 612.8,
+     "LSMGO": 71.4
+    }
+   }
+  },
+  {
+   "id": "sailing-17",
+   "format": "pdf",
+   "added": {
+    "voyage_number": "GE-26/09"
+   }
+  },
+  {
+   "id": "sof-07",
+   "format": "pdf",
+   "added": {
+    "report_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "sof-07",
+   "format": "scan",
+   "added": {
+    "voyage_number": "BT 19"
+   }
+  },
+  {
+   "id": "voyinstr-09",
+   "format": "pdf",
+   "added": {
+    "voyage_number": "31/26"
+   }
+  },
+  {
+   "id": "weather-23",
+   "format": "pdf",
+   "added": {}
+  }
+ ]
+}

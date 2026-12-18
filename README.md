@@ -13,7 +13,20 @@ noon-report.pdf ──> document.md       headings, lists, tables, bold and ital
 
 ## Results
 
-Sixteen documents, scored once. They were written by a separate AI model with its own generator, and the parser was frozen at commit `23bae43` before it saw them. Scores run from 0 to 1, and one scorer grades all three parsers.
+**Third hidden set (24 documents, the hardest):** written by another model with messier wording and layouts, scored once with all code frozen.
+
+| | shipdoc-parser | Docling 2.159 | PyMuPDF4LLM 2.2 |
+|---|---|---|---|
+| PDF structure | **0.806** | 0.764 | 0.668 |
+| PDF tables | **0.814** | 0.773 | 0.690 |
+| Scan structure (6) | 0.439 | **0.541** | 0.243 |
+| Scan tables | 0.606 | **0.722** | 0.402 |
+
+Field F1 on the same PDFs: rules alone **0.695**, rules plus the fine-tuned vision model **0.756** (scans: 0.600 to 0.727). See [the vision model](#fine-tuned-vision-model) below.
+
+### Second hidden set
+
+Sixteen documents, scored once before any tuning on them. They were written by a separate AI model with its own generator, and the parser was frozen at commit `23bae43` before it saw them. Scores run from 0 to 1, and one scorer grades all three parsers.
 
 | Files | Parser | Structure | Headings | Tables | Text | Bold, italic | Headers removed | Seconds |
 |---|---|---|---|---|---|---|---|---|
@@ -89,8 +102,30 @@ pip install -e ".[compare]" && python eval/run.py test2 --parsers docling pymupd
 
 [`eval/FORMAT.md`](eval/FORMAT.md) describes the ground truth and [`eval/score.py`](eval/score.py) the scoring. CI fails if the published PDF or Word scores drop. The saved outputs of all three parsers are in `eval/results`. Regenerating the Word documents needs Windows and Word; running the evaluation does not.
 
-## Next: a small vision model
+## Side experiment: learning from unlabelled documents
 
-[`vlm/`](vlm) holds code to fine-tune Qwen2-VL-2B with QLoRA to read the same fields straight from page images, on a free Colab GPU. Results will be added here when the run is complete, whichever way they come out.
+Labelling documents is slow, so [`ner/`](ner) asks how far 30 labelled ones can go. A small tagger (logistic regression on words and their surroundings) labels new documents itself and learns from the pieces it is sure about. F1 on the ten text and number fields, mean of five random choices of the 30:
+
+| Training data | Same generator as training | `test2`, another generator |
+|---|---|---|
+| 30 labelled | 0.934 | 0.555 |
+| + 670 unlabelled from the same generator | 0.955 | **0.645** |
+| + 24 unlabelled from the test's generator | 0.955 | 0.634 |
+| All 700 labelled (upper reference) | 0.984 | 0.675 |
+
+Self-training closed about three quarters of the gap to full labels, and helped in all five repeats. The 24 unlabelled documents from the test's own source added nothing. The tagger stays far below the hand-written rules, which scored 0.955 on the same fields in their frozen run, so the parser keeps the rules.
+
+The data and the run are versioned with DVC: `pip install -e ".[ner]" && dvc repro` rebuilds both, and a second run gave identical numbers.
+
+## Fine-tuned vision model
+
+[`vlm/`](vlm) fine-tunes Qwen2-VL-2B with QLoRA (4-bit base, LoRA rank 16) to read eleven fields from a page image. Training used 700 synthetic pages from its own generator, two epochs on a free Colab T4, about 2.5 hours. [`vlm/colab.ipynb`](vlm/colab.ipynb) repeats the whole run.
+
+| Field F1, 54 files of the first two hidden sets | Precision | Recall | F1 |
+|---|---|---|---|
+| Qwen2-VL-2B as published | 0.382 | 0.665 | 0.485 |
+| After fine-tuning | 0.637 | 0.837 | **0.723** |
+
+The model finds more fields than the rules but invents others, so [`vlm/combine.py`](vlm/combine.py) lets it fill only fields the rules left empty, only for vessel, voyage, date, IMO number and fuel on board, and only with a value printed in the document. Those choices were made on the first two sets (rules 0.908 to 0.964 and 0.838 to 0.915 there) and frozen at commit `91ac0a4` before the third set was scored, where rules plus model reached 0.756 against 0.695. On scans the model alone (0.742) beat both.
 
 MIT licence.
