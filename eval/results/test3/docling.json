@@ -1,0 +1,484 @@
+{
+ "split": "test3",
+ "parser": "docling",
+ "summary": [
+  {
+   "format": "pdf",
+   "parser": "docling",
+   "documents": 24,
+   "text": 0.986,
+   "structure": 0.764,
+   "headings": 0.788,
+   "tables": 0.773,
+   "emphasis": 0.0,
+   "furniture": 1.0,
+   "seconds_per_document": 12.31,
+   "errors": 0
+  },
+  {
+   "format": "scan",
+   "parser": "docling",
+   "documents": 6,
+   "text": 0.94,
+   "structure": 0.541,
+   "headings": 0.653,
+   "tables": 0.722,
+   "emphasis": 0.0,
+   "furniture": 0.938,
+   "seconds_per_document": 27.5,
+   "errors": 0
+  }
+ ],
+ "documents": [
+  {
+   "parser": "docling",
+   "id": "agentmail-10",
+   "format": "pdf",
+   "seconds": 42.77582829998573,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": null,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "arrival-04",
+   "format": "pdf",
+   "seconds": 14.511949100007769,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "arrival-04",
+   "format": "scan",
+   "seconds": 58.573751200019615,
+   "scores": {
+    "text": 0.918918918918919,
+    "structure": 0.5,
+    "headings": 0.75,
+    "tables": 0.8764044943820225,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "bunker-06",
+   "format": "pdf",
+   "seconds": 8.732584199984558,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "bunker-06",
+   "format": "scan",
+   "seconds": 16.291663100011647,
+   "scores": {
+    "text": 0.8783068783068783,
+    "structure": 0.14285714285714285,
+    "headings": 0.5,
+    "tables": 0.6304347826086957,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "claim-22",
+   "format": "pdf",
+   "seconds": 3.817915899999207,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.6923076923076923,
+    "headings": 0.6666666666666666,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "departure-05",
+   "format": "pdf",
+   "seconds": 17.543281299993396,
+   "scores": {
+    "text": 0.7692307692307693,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "discharge-18",
+   "format": "pdf",
+   "seconds": 6.917492000007769,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "engine-21",
+   "format": "pdf",
+   "seconds": 5.851029300014488,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8235294117647058,
+    "headings": 1.0,
+    "tables": 0.9459459459459459,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "mastermail-24",
+   "format": "pdf",
+   "seconds": 1.6857373999955598,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.6666666666666666,
+    "headings": null,
+    "tables": 0.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "monthly-19",
+   "format": "pdf",
+   "seconds": 6.741361299995333,
+   "scores": {
+    "text": 0.9879518072289156,
+    "structure": 0.5714285714285714,
+    "headings": 1.0,
+    "tables": 0.8947368421052632,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "noon-01",
+   "format": "pdf",
+   "seconds": 6.8396085999847855,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8888888888888888,
+    "headings": 1.0,
+    "tables": 0.9545454545454546,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "noon-01",
+   "format": "scan",
+   "seconds": 14.911922100000083,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.7777777777777778,
+    "headings": 1.0,
+    "tables": 0.9069767441860465,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "noon-02",
+   "format": "pdf",
+   "seconds": 3.1531673000135925,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.9,
+    "headings": 0.0,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "noon-03",
+   "format": "pdf",
+   "seconds": 1.6815175999945495,
+   "scores": {
+    "text": 0.9966555183946488,
+    "structure": 0.5714285714285714,
+    "headings": 1.0,
+    "tables": 0.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "noon-13",
+   "format": "pdf",
+   "seconds": 6.008044400019571,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "nor-08",
+   "format": "pdf",
+   "seconds": 8.174867499998072,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.8275862068965517,
+    "headings": 0.6666666666666666,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "nor-08",
+   "format": "scan",
+   "seconds": 13.65820549998898,
+   "scores": {
+    "text": 0.9820143884892086,
+    "structure": 0.37037037037037035,
+    "headings": 0.0,
+    "tables": 0.0,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "pda-11",
+   "format": "pdf",
+   "seconds": 69.0315922999871,
+   "scores": {
+    "text": 0.9518072289156626,
+    "structure": 0.5714285714285714,
+    "headings": 0.5,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "perf-12",
+   "format": "pdf",
+   "seconds": 10.91277049999917,
+   "scores": {
+    "text": 0.9974424552429667,
+    "structure": 0.7647058823529411,
+    "headings": 1.0,
+    "tables": 0.9428571428571428,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "posrep-20",
+   "format": "pdf",
+   "seconds": 1.6384276000026148,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.14285714285714285,
+    "headings": 1.0,
+    "tables": null,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "prearr-15",
+   "format": "pdf",
+   "seconds": 1.6095691999944393,
+   "scores": {
+    "text": 0.9826589595375722,
+    "structure": 0.1935483870967742,
+    "headings": 1.0,
+    "tables": 0.0,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "protest-16",
+   "format": "pdf",
+   "seconds": 9.205710799986264,
+   "scores": {
+    "text": 0.9885496183206107,
+    "structure": 0.8,
+    "headings": 0.5,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "protest-16",
+   "format": "scan",
+   "seconds": 30.1045124999946,
+   "scores": {
+    "text": 0.9885496183206107,
+    "structure": 0.7878787878787878,
+    "headings": 0.6666666666666666,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": null
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "rob-14",
+   "format": "pdf",
+   "seconds": 14.787124100024812,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "sailing-17",
+   "format": "pdf",
+   "seconds": 4.207277600013185,
+   "scores": {
+    "text": 0.9940828402366864,
+    "structure": 0.4166666666666667,
+    "headings": 0.0,
+    "tables": 0.11764705882352941,
+    "emphasis": null,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "sof-07",
+   "format": "pdf",
+   "seconds": 22.44601899999543,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.7272727272727273,
+    "headings": 1.0,
+    "tables": 0.9191919191919192,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "sof-07",
+   "format": "scan",
+   "seconds": 31.46358149999287,
+   "scores": {
+    "text": 0.8712328767123287,
+    "structure": 0.6666666666666666,
+    "headings": 1.0,
+    "tables": 0.9191919191919192,
+    "emphasis": 0.0,
+    "furniture": 0.75
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "voyinstr-09",
+   "format": "pdf",
+   "seconds": 20.532380799995735,
+   "scores": {
+    "text": 1.0,
+    "structure": 0.7777777777777778,
+    "headings": 0.0,
+    "tables": 0.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  },
+  {
+   "parser": "docling",
+   "id": "weather-23",
+   "format": "pdf",
+   "seconds": 6.707765500003006,
+   "scores": {
+    "text": 1.0,
+    "structure": 1.0,
+    "headings": 1.0,
+    "tables": 1.0,
+    "emphasis": 0.0,
+    "furniture": 1.0
+   },
+   "error": null
+  }
+ ]
+}

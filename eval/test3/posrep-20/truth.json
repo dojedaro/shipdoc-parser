@@ -1,0 +1,141 @@
+{
+ "id": "posrep-20",
+ "kind": "position report",
+ "origin": "reportlab",
+ "furniture": [
+  "INMARSAT-C  MSG REF 4417/0239",
+  "AUTO-FORWARDED"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "VESSEL DAILY POSITION REPORT",
+     "b": true,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "VSL: EMBER SANDPIPER   IMO: 9550826",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "DTG: 241200Z NOV 26",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "POSN: 36 12.4 N / 014 58.7 E",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "CRS: 092 DEG   SPD NOW: 15.8 KTS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "DIST LAST 24 HRS: 367.2 NM   AVG SPD LAST 24 HRS: 15.3 KTS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "NEXT WPT: 35 40.0 N 016 30.0 E, ETA WPT 241900Z",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "DEST ETA: PORT SAID PILOT STN 270500Z NOV",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "WX: WIND W 5, SEA MOD, SWELL W 1.5 M, VIS 8 NM",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "ENG: MAIN ENGINE 82 RPM, NO DEFECTS, FUEL CHANGEOVER NOT REQUIRED",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "OTHER: MV MARIGOLD BAY PASSED STBD SIDE CPA 1.2 NM AT 0930Z. NO PIRACY REPORTS",
+     "b": false,
+     "i": false
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "runs": [
+    {
+     "t": "BRGDS MASTER CAPT N. PETRAKIS",
+     "b": false,
+     "i": false
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "vessel_name": "EMBER SANDPIPER",
+  "imo_number": "9550826",
+  "report_date": "2026-11-24",
+  "latitude": "36 12.4 N",
+  "longitude": "014 58.7 E",
+  "distance_nm": 367.2,
+  "average_speed_kn": 15.3
+ }
+}
